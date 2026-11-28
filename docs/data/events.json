@@ -1,6 +1,536 @@
 [
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "approximately 11 kilometres from Pakistan’s coastline",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:02:54+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFpiN2V0R0FPX2VVcWg1cXY3OV85YWthQ3F2UzNUbGhOYWstQVY1ZnNuUkZOU3hiRFR6cGQyODNmcjc5TmRKajJ5T1FnZkpFZ2FtN0VZcVdwWVFGdzVORmNCZ1c4NFA4bXk0TUQ4V1hyZlRBMGxyV0pCUnVOU1ZtLW5ibEFsZG16N1BTcmdrT0NDcWRfSkNj?oc=5",
+    "event_uid": "evt_cf85f551395150983f52",
+    "evidence_urls": [
+      "https://dailytimes.com.pk/1588389/pakistans-internet-services-return-to-normal-after-repair/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "Earlier, the cable developed a fault several days ago, affecting international internet connectivity. Consequently, PTA had warned users about possible connection problems and reduced service quality. The fault occurred approximately 11 kilometres from Pakistan’s coastline. At the time, the authority began coordinating with relevant organisations to resolve the issue.",
+    "original_text_zh": "早些时候，电缆几天前出现故障，影响了国际互联网连接。因此，巴基斯坦电信管理局（PTA）警告用户可能会出现连接问题和降低的服务质量。故障发生在距离巴基斯坦海岸线约11公里的地方。当时，当局开始与相关组织协调解决该问题。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Pakistan’s internet services have returned to normal following repairs to the faulty SMW5 submarine cable. The Pakistan Telecommunication Authority (PTA) confirmed the restoration on Saturday. As a result, internet users nationwide can now access services at normal operating capacity. The SEA-ME-WE 5 (SMW5) international cable system is now fully operational. According to PTA, technical teams successfully identified and repaired the fault. Moreover, the authority credited Transworld Associates (TWA) and the international SMW5 Consortium. Their close coordination helped complete the restoration process. Read more: Pakistan paves way for satellite internet services as six companies Earlier, the cable developed a fault several days ago, affecting international internet connectivity. Consequently, PTA had warned users about possible connection problems and reduced service quality. The fault occurred approximately 11 kilometres from Pakistan’s coastline. At the time, the authority began coordinating with relevant organisations to resolve the issue. The Pakistan Telecommunication Authority (PTA) has confirmed the successful restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system following the rectification of the fault. The cable is now fully operational, and internet services across the country have returned to normal operating capacity. The restoration was achieved through swift coordination between Transworld Associates (TWA) and the international SMW5 Consortium. Technical teams worked round the clock to resolve the fault and restore connectivity. Meanwhile, temporary traffic rerouting through alternative international links helped minimise service disruptions during the outage. #PTA #SMW5 #SubmarineCableRestored #InternetRestored #InternetConnectivity #DigitalPakistan #TelecomPakistan #Pakistan #ConnectivityRestored #TransworldAssociates #TWA #InternetServices #Telecommunications #StayConnected #PTAUpdates — PTA (@PTAofficialpk) November 28, 2026 Meanwhile, technical teams worked continuously to repair the faulty cable. During the disruption, internet traffic moved through alternative international connections. As a result, this temporary arrangement helped maintain connectivity and reduce service interruptions. It also allowed internet services to continue throughout the repair process. Furthermore, Transworld Associates worked with the international SMW5 Consortium to address the technical problem. Both teams coordinated efforts to identify the fault and determine restoration timelines. Meanwhile, PTA monitored the situation and shared updates about possible disruptions. The authority later confirmed the return of normal connectivity. Read more: Pakistan targets 100pc digital payments system Submarine cables carry international internet traffic and support connectivity between countries. Damage to these systems can affect internet performance and service quality. Pakistan relies on international cable networks to maintain connections with global digital infrastructure. Therefore, restoring the SMW5 system helped bring services back to normal. With the fault now resolved, the SMW5 cable has resumed full operations. PTA has confirmed that internet services nationwide have returned to normal capacity. The restoration follows several days of technical work and coordination. Temporary traffic rerouting helped limit the impact on users during the outage.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFpiN2V0R0FPX2VVcWg1cXY3OV85YWthQ3F2UzNUbGhOYWstQVY1ZnNuUkZOU3hiRFR6cGQyODNmcjc5TmRKajJ5T1FnZkpFZ2FtN0VZcVdwWVFGdzVORmNCZ1c4NFA4bXk0TUQ4V1hyZlRBMGxyV0pCUnVOU1ZtLW5ibEFsZG16N1BTcmdrT0NDcWRfSkNj?oc=5",
+        "keyword": "submarine cable outage",
+        "published_date": "2026-11-28",
+        "queue_id": "c151d230785ba331b12eb90377ffe1a9",
+        "source": "Google News",
+        "title": "Pakistan’s internet services return to normal after repair Published on: November 28, 2026 5:00 PM",
+        "url": "https://dailytimes.com.pk/1588389/pakistans-internet-services-return-to-normal-after-repair/"
+      },
+      "extracted": {
+        "accident_location": "approximately 11 kilometres from Pakistan’s coastline",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "Earlier, the cable developed a fault several days ago",
+        "original_text": "Earlier, the cable developed a fault several days ago, affecting international internet connectivity. Consequently, PTA had warned users about possible connection problems and reduced service quality. The fault occurred approximately 11 kilometres from Pakistan’s coastline. At the time, the authority began coordinating with relevant organisations to resolve the issue.",
+        "original_text_zh": "早些时候，电缆几天前出现故障，影响了国际互联网连接。因此，巴基斯坦电信管理局（PTA）警告用户可能会出现连接问题和降低的服务质量。故障发生在距离巴基斯坦海岸线约11公里的地方。当时，当局开始与相关组织协调解决该问题。",
+        "reason": null,
+        "repair_date": "2026-11-26"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-26",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Pakistan’s internet services return to normal after repair Published on: November 28, 2026 5:00 PM",
+    "updated_at": "2026-11-28T17:02:54+00:00",
+    "url": "https://dailytimes.com.pk/1588389/pakistans-internet-services-return-to-normal-after-repair/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:03:56+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmdKZWoxWHhiSEp2TkwxNEZsM0t0QTlYUmJhUnVuZHVWdU5Ld29pb184d2FzVWdQVDNOQ3ZHd2Fhd00xRTRIYWg5OU0wR24yTVR4UXNJbGdiMW01U2R6MXdPazdlRTROWXRwTUJad0VEdTJ2bTNZaEc3TmxwQnlFaWJyand2SFh0cUdQeDQ2ZWlSMi1fdV9YanBwOXp3TXFPQkdDT1VXUzQ1Wk1fM2gtMkVTUGJKb01NUEF3OTFqY05saFVaYXI0?oc=5",
+    "event_uid": "evt_52a3f003e4458ebe6182",
+    "evidence_urls": [
+      "https://www.arabnews.pk/pakistan/pakistan-internet-services-return-to-normal-after-submarine-cable-fault-fixed-regulator-3008338"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "Internet services across Pakistan have returned to normal after a fault in the SEA-ME-WE 5 (SMW5) international submarine cable system was repaired, the Pakistan Telecommunication Authority (PTA) said on Saturday.",
+    "original_text_zh": "巴基斯坦电信管理局（PTA）周六表示，在SEA-ME-WE 5（SMW5）国际海底电缆系统的故障修复后，巴基斯坦各地的互联网服务已恢复正常。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "ISLAMABAD: Internet services across Pakistan have returned to normal after a fault in the SEA-ME-WE 5 (SMW5) international submarine cable system was repaired, the Pakistan Telecommunication Authority (PTA) said on Saturday. The SMW5 is an approximately 20,000-kilometer submarine fiber-optic cable system linking Southeast Asia, the Middle East, Africa, and Europe, and has a capacity of 36.6–38 terabits per second (Tbps). The PTA said on Saturday the restoration of the submarine cable was achieved through swift coordination between Transworld Associates (TWA) and the international SMW5 Consortium. “The cable is now fully operational, and Internet services across the country have returned to normal operating capacity,” the country’s telecom regulator said. Pakistan, which has more than 130 million broadband connections, relies on a network of international submarine cables to connect to the global Internet, making such systems critical to the country’s telecommunications infrastructure. Faults in these cables can slow Internet speeds and disrupt digital services for millions of users. “Technical teams worked round the clock to resolve the fault and restore connectivity,” the PTA said, adding that temporary traffic rerouting through alternative international links helped minimize service disruptions during the outage.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmdKZWoxWHhiSEp2TkwxNEZsM0t0QTlYUmJhUnVuZHVWdU5Ld29pb184d2FzVWdQVDNOQ3ZHd2Fhd00xRTRIYWg5OU0wR24yTVR4UXNJbGdiMW01U2R6MXdPazdlRTROWXRwTUJad0VEdTJ2bTNZaEc3TmxwQnlFaWJyand2SFh0cUdQeDQ2ZWlSMi1fdV9YanBwOXp3TXFPQkdDT1VXUzQ1Wk1fM2gtMkVTUGJKb01NUEF3OTFqY05saFVaYXI0?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "2b98c65d94905a365b1cd5186270c054",
+        "source": "Google News",
+        "title": "Pakistan Internet services return to normal after submarine cable fault fixed — regulator",
+        "url": "https://www.arabnews.pk/pakistan/pakistan-internet-services-return-to-normal-after-submarine-cable-fault-fixed-regulator-3008338"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Internet services across Pakistan have returned to normal after a fault in the SEA-ME-WE 5 (SMW5) international submarine cable system was repaired, the Pakistan Telecommunication Authority (PTA) said on Saturday.",
+        "original_text_zh": "巴基斯坦电信管理局（PTA）周六表示，在SEA-ME-WE 5（SMW5）国际海底电缆系统的故障修复后，巴基斯坦各地的互联网服务已恢复正常。",
+        "reason": null,
+        "repair_date": "2026-11-26"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-26",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Pakistan Internet services return to normal after submarine cable fault fixed — regulator",
+    "updated_at": "2026-11-28T17:03:56+00:00",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-internet-services-return-to-normal-after-submarine-cable-fault-fixed-regulator-3008338",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:04:13+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWTRYWEJ0MkN5cGQ2UDB3UU5YOUZ6Zk5QLTg5UDFudVJfWWl6VFBrZDRvOTFHMmxWaWM2cmdqYzVnVVFRaXVoYzFMblFzc3Y0V21xMVZ6U1k3UDlJOEYzMFhsMDJQM05wU1pYUzJIakM4bGpEUXFvbVlKSlBzTV83V0Itd21hRlBQSHM4dC1QbnRHYm9mUVJGRTFici0yYjZCVnlTTzVGYkZBVi1URW41NHRnS0NqQnpoS2tHNEVQaXh0RlVoVlE?oc=5",
+    "event_uid": "evt_d783395053d4ef44fa19",
+    "evidence_urls": [
+      "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "On July 3, it said that internet services across Pakistan had returned to normal after a fault was repaired in the cable system.",
+    "original_text_zh": "7月3日，PTA表示，在修复了电缆系统的故障后，巴基斯坦各地的互联网服务已恢复正常。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Home Pakistan PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan Says technical teams worked 'round the clock' to resolve fault, restore connectivity Web Desk November 28, 2026 1 min read facebook twitter whatsup linkded email FILE PHOTO The Pakistan Telecommunication Authority (PTA) on Saturday announced the restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system after repairing a fault, helping bring internet services and connectivity across Pakistan back to normal. On November 18, the PTA reported a fault in the SEA-ME-WE-5 (SMW-5), one of the international submarine cable systems, approximately 11 kilometres off Pakistan's coast. In a press release posted on X, the PTA confirmed the cable was now \"fully operational\" and reaffirmed that internet services across the country had returned to \"normal operating capacity\". Read : Submarine cable fault may disrupt internet The press release noted that Transworld Associates (TWA) and the international SMW5 Consortium worked closely to resolve the fault and restore connectivity, adding that technical teams worked round the clock to resolve the fault. The Pakistan Telecommunication Authority (PTA) has confirmed the successful restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system following the rectification of the fault. The cable is now fully operational, and internet services across the country have… pic.twitter.com/5FQvU9pBYd — PTA (@PTAofficialpk) November 28, 2026 The PTA added that temporary traffic rerouting through alternative international links had helped to minimise \"service disruptions\" during the outage. On July 1 this year, the PTA said it was monitoring disruption to internet traffic caused by a fault in the same SMW5 cable system, warning that some users may experience intermittent degradation in internet services. Read More : PTA warns of intermittent internet issues after submarine cable fault On July 3, it said that internet services across Pakistan had returned to normal after a fault was repaired in the cable system. facebook twitter whatsup linkded email COMMENTS Replying to X Saved ! Your comment will be displayed after the approval. Error ! Denied! You can post your comment in 10 minutes. Error! Invalid Email. Comments are moderated and generally will be posted if they are on-topic and not abusive. For more information, please see our Comments FAQ Join Us Pakistan Bilawal asks DPM Dar to review raid on Fazl's residence, treatment of family members Updated 1 hour ago 5 people rescued after cylinder blast causes building collapse in Karachi’s Mehmoodabad Updated 2 hours ago ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC Updated 3 hours ago Bilawal says PPP, PML-N have learned from 'past mistakes', urges continuity in development projects Updated 3 hours ago PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan Updated 4 hours ago MQM-P postpones Nov 29 rally, renews demand for smaller administrative units Updated 4 hours ago LATEST All 5 people rescued after cylinder blast causes building collapse in Karachi’s Mehmoodabad Bilawal asks DPM Dar to review raid on Fazl's residence, treatment of family members MQM-P postpones Nov 29 rally, renews demand for smaller administrative units PM Shehbaz condemns drone attack on Kuwait, assures support to injured Pakistani ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC Bilawal says PPP, PML-N have learned from 'past mistakes', urges continuity in development projects MOST READ Fazl warns of nationwide shutdown if convoy impeded as JUI takes out protests in multiple cities, blocks roads Islamabad revises timings for government educational institutions for winter Sanam Saeed asks audiences to be kinder with criticism as she makes a statement at Netflix event LPG price in Lahore nearly doubles official rate New tier introduced in PM youth loan scheme Govt revives Rs25b oil windfall tax OPINION Hate as a governance model The costume and the body Sweden turns the page: a lesson for Pakistan's classrooms From location to leverage Beyond utopia: designing a more humane world India - revisited Pakistan Business World Opinion Life & Style T.Edit Sports Blog Videos Prayer Timing Pakistan Ramazan Calendar Pakistan Weather Forecast Pakistan Karachi Weather Lahore Weather Islamabad Weather About Us Online Advertising RSS Feeds Subscribe to the Paper Contact Us Careers Cricket News Football News UFC News NBA News NFL News WWE News Style Guide Privacy Policy Copyright Code of ethics Mobile App FOLLOW US facebook twitter youtube linkedin Instagram This material may not be published, broadcast, rewritten, redistributed or derived from. Unless otherwise stated, all content is copyrighted © 2026 The Express Tribune.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWTRYWEJ0MkN5cGQ2UDB3UU5YOUZ6Zk5QLTg5UDFudVJfWWl6VFBrZDRvOTFHMmxWaWM2cmdqYzVnVVFRaXVoYzFMblFzc3Y0V21xMVZ6U1k3UDlJOEYzMFhsMDJQM05wU1pYUzJIakM4bGpEUXFvbVlKSlBzTV83V0Itd21hRlBQSHM4dC1QbnRHYm9mUVJGRTFici0yYjZCVnlTTzVGYkZBVi1URW41NHRnS0NqQnpoS2tHNEVQaXh0RlVoVlE?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "26bdacafc11f786e2a83f03d63a56b28",
+        "source": "Google News",
+        "title": "PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan",
+        "url": "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "On July 1 this year, the PTA said it was monitoring disruption to internet traffic caused by a fault in the same SMW5 cable system, warning that some users may experience intermittent degradation in internet services.",
+        "original_text": "On July 3, it said that internet services across Pakistan had returned to normal after a fault was repaired in the cable system.",
+        "original_text_zh": "7月3日，PTA表示，在修复了电缆系统的故障后，巴基斯坦各地的互联网服务已恢复正常。",
+        "reason": null,
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan",
+    "updated_at": "2026-11-28T17:04:13+00:00",
+    "url": "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "approximately 11 kilometres off Pakistan's coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5",
+    "created_at": "2026-11-28T17:04:30+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGlFSzk4UHZ6T0RpZUlVUWEyNndZQ05wUkoyNHFsRncySGdCUnJhLWFDUE95a19UU3VWcEpyWGJDUTV4eldFT2Y2WU1raUFCLXBoV2tObGNQRVFkSnI1eVZoSnJfN2FRTHBqT1RhLV8tVDJ3WVh6YU1COUJScUhTQXBxdHFGMTJTRkFUYloxSjhHaGxaLU01c0ZGTlZLaEJYVzlNSXBJSUY2QmlvRzMzadIBVkFVX3lxTE5MZ3ljd1hCR1d2QW5VSkxqOVZTSWIwM2h1V3FIcEZvMjd1Y3pTYkVROVByZThuTXB0TXEyODlxeXFRWFZrRk1zdkp6ZmkxY0lCdVM4ZEpn?oc=5",
+    "event_uid": "evt_5a191f5a02f80c9b8d1b",
+    "evidence_urls": [
+      "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The Pakistan Telecommunication Authority (PTA) on Saturday announced that the fault in the SEA-ME-WE 5 (SMW5) international submarine cable system had been repaired, restoring internet services across the country to normal levels. The fault, reported on November 18, was located approximately 11 kilometres off Pakistan's coast and had affected international connectivity.",
+    "original_text_zh": "巴基斯坦电信管理局（PTA）周六宣布，SEA-ME-WE 5（SMW5）国际海底电缆系统的故障已修复，全国互联网服务恢复至正常水平。该故障于11月18日报告，位于巴基斯坦海岸约11公里处，影响了国际连接。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Updated on 28 Nov 26, 15:29:24 PKT Summary The PTA confirmed that internet services had returned to normal operating capacity following the restoration of the cable ISLAMABAD (Dunya News) – The Pakistan Telecommunication Authority (PTA) on Saturday announced that the fault in the SEA-ME-WE 5 (SMW5) international submarine cable system had been repaired, restoring internet services across the country to normal levels. The fault, reported on November 18, was located approximately 11 kilometres off Pakistan's coast and had affected international connectivity. In a statement, the telecom regulator said the cable system was now fully operational following repair work carried out through coordination between Transworld Associates (TWA) and the international SMW5 consortium. Technical teams worked around the clock to fix the fault and restore connectivity, while internet traffic was temporarily rerouted through alternative international links to minimise disruptions during the outage. The PTA confirmed that internet services had returned to normal operating capacity following the restoration of the cable. Submarine cables serve as a critical part of global telecommunications infrastructure, carrying data between countries and continents. Faults in these systems can disrupt connectivity and affect internet speeds, particularly when traffic is diverted to alternative routes. Pakistan is connected to seven submarine cable systems, including AAE-1, SMW4 and IMEWE, operated by Pakistan Telecommunication Company Limited (PTCL); SMW5, SMW6 and TWA-1, operated by Transworld Associates; and PEACE, operated by Cyber Internet Services. A fault in the same SMW5 cable system had also caused widespread internet connectivity issues in Pakistan in July this year. The PTA had announced its repair on July 3, after the fault was detected on July 1.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGlFSzk4UHZ6T0RpZUlVUWEyNndZQ05wUkoyNHFsRncySGdCUnJhLWFDUE95a19UU3VWcEpyWGJDUTV4eldFT2Y2WU1raUFCLXBoV2tObGNQRVFkSnI1eVZoSnJfN2FRTHBqT1RhLV8tVDJ3WVh6YU1COUJScUhTQXBxdHFGMTJTRkFUYloxSjhHaGxaLU01c0ZGTlZLaEJYVzlNSXBJSUY2QmlvRzMzadIBVkFVX3lxTE5MZ3ljd1hCR1d2QW5VSkxqOVZTSWIwM2h1V3FIcEZvMjd1Y3pTYkVROVByZThuTXB0TXEyODlxeXFRWFZrRk1zdkp6ZmkxY0lCdVM4ZEpn?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "106e3361bfdba898f7319cfdbae02de8",
+        "source": "Google News",
+        "title": "PTA says submarine cable fault repaired, internet services restored nationwide",
+        "url": "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na"
+      },
+      "extracted": {
+        "accident_location": "approximately 11 kilometres off Pakistan's coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5",
+        "occurrence_date": "2026-11-18",
+        "occurrence_date_evidence": "reported on November 18",
+        "original_text": "The Pakistan Telecommunication Authority (PTA) on Saturday announced that the fault in the SEA-ME-WE 5 (SMW5) international submarine cable system had been repaired, restoring internet services across the country to normal levels. The fault, reported on November 18, was located approximately 11 kilometres off Pakistan's coast and had affected international connectivity.",
+        "original_text_zh": "巴基斯坦电信管理局（PTA）周六宣布，SEA-ME-WE 5（SMW5）国际海底电缆系统的故障已修复，全国互联网服务恢复至正常水平。该故障于11月18日报告，位于巴基斯坦海岸约11公里处，影响了国际连接。",
+        "reason": null,
+        "repair_date": "2026-11-26"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-26",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5",
+    "title": "PTA says submarine cable fault repaired, internet services restored nationwide",
+    "updated_at": "2026-11-28T17:04:30+00:00",
+    "url": "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5",
+    "created_at": "2026-11-28T17:04:30+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGlFSzk4UHZ6T0RpZUlVUWEyNndZQ05wUkoyNHFsRncySGdCUnJhLWFDUE95a19UU3VWcEpyWGJDUTV4eldFT2Y2WU1raUFCLXBoV2tObGNQRVFkSnI1eVZoSnJfN2FRTHBqT1RhLV8tVDJ3WVh6YU1COUJScUhTQXBxdHFGMTJTRkFUYloxSjhHaGxaLU01c0ZGTlZLaEJYVzlNSXBJSUY2QmlvRzMzadIBVkFVX3lxTE5MZ3ljd1hCR1d2QW5VSkxqOVZTSWIwM2h1V3FIcEZvMjd1Y3pTYkVROVByZThuTXB0TXEyODlxeXFRWFZrRk1zdkp6ZmkxY0lCdVM4ZEpn?oc=5",
+    "event_uid": "evt_5c67001d35f148677162",
+    "evidence_urls": [
+      "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "A fault in the same SMW5 cable system had also caused widespread internet connectivity issues in Pakistan in July this year. The PTA had announced its repair on July 3, after the fault was detected on July 1.",
+    "original_text_zh": "今年7月，同一SMW5电缆系统的故障也曾导致巴基斯坦广泛互联网连接问题。PTA于7月3日宣布修复，该故障于7月1日被发现。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Updated on 28 Nov 26, 15:29:24 PKT Summary The PTA confirmed that internet services had returned to normal operating capacity following the restoration of the cable ISLAMABAD (Dunya News) – The Pakistan Telecommunication Authority (PTA) on Saturday announced that the fault in the SEA-ME-WE 5 (SMW5) international submarine cable system had been repaired, restoring internet services across the country to normal levels. The fault, reported on November 18, was located approximately 11 kilometres off Pakistan's coast and had affected international connectivity. In a statement, the telecom regulator said the cable system was now fully operational following repair work carried out through coordination between Transworld Associates (TWA) and the international SMW5 consortium. Technical teams worked around the clock to fix the fault and restore connectivity, while internet traffic was temporarily rerouted through alternative international links to minimise disruptions during the outage. The PTA confirmed that internet services had returned to normal operating capacity following the restoration of the cable. Submarine cables serve as a critical part of global telecommunications infrastructure, carrying data between countries and continents. Faults in these systems can disrupt connectivity and affect internet speeds, particularly when traffic is diverted to alternative routes. Pakistan is connected to seven submarine cable systems, including AAE-1, SMW4 and IMEWE, operated by Pakistan Telecommunication Company Limited (PTCL); SMW5, SMW6 and TWA-1, operated by Transworld Associates; and PEACE, operated by Cyber Internet Services. A fault in the same SMW5 cable system had also caused widespread internet connectivity issues in Pakistan in July this year. The PTA had announced its repair on July 3, after the fault was detected on July 1.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGlFSzk4UHZ6T0RpZUlVUWEyNndZQ05wUkoyNHFsRncySGdCUnJhLWFDUE95a19UU3VWcEpyWGJDUTV4eldFT2Y2WU1raUFCLXBoV2tObGNQRVFkSnI1eVZoSnJfN2FRTHBqT1RhLV8tVDJ3WVh6YU1COUJScUhTQXBxdHFGMTJTRkFUYloxSjhHaGxaLU01c0ZGTlZLaEJYVzlNSXBJSUY2QmlvRzMzadIBVkFVX3lxTE5MZ3ljd1hCR1d2QW5VSkxqOVZTSWIwM2h1V3FIcEZvMjd1Y3pTYkVROVByZThuTXB0TXEyODlxeXFRWFZrRk1zdkp6ZmkxY0lCdVM4ZEpn?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "106e3361bfdba898f7319cfdbae02de8",
+        "source": "Google News",
+        "title": "PTA says submarine cable fault repaired, internet services restored nationwide",
+        "url": "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "detected on July 1",
+        "original_text": "A fault in the same SMW5 cable system had also caused widespread internet connectivity issues in Pakistan in July this year. The PTA had announced its repair on July 3, after the fault was detected on July 1.",
+        "original_text_zh": "今年7月，同一SMW5电缆系统的故障也曾导致巴基斯坦广泛互联网连接问题。PTA于7月3日宣布修复，该故障于7月1日被发现。",
+        "reason": null,
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5",
+    "title": "PTA says submarine cable fault repaired, internet services restored nationwide",
+    "updated_at": "2026-11-28T17:04:30+00:00",
+    "url": "https://dunyanews.tv/en/Technology/985354-pta-says-submarine-cable-fault-repaired-internet-services-restored-na",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "about 11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:04:59+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEU0ZWUFdMRFRzUmdFUS10TVhERGVIQlpaOHFaY1ZzdXc2dWpDT3R3Ym5CbmtCc3NXY0J0UWI2SVB2aW9rczRuRjVURmxWQjRX?oc=5",
+    "event_uid": "evt_a28151cc23c3cf966fa2",
+    "evidence_urls": [
+      "https://www.humenglish.com/news/1000070"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The restoration ends the disruption reported on November 18, when the PTA said a fault had developed in the SMW5 cable about 11 kilometres off Pakistan’s coast.",
+    "original_text_zh": "修复结束了11月18日报告的故障，当时巴基斯坦电信管理局表示，SMW5海底电缆在距离巴基斯坦海岸约11公里的地方出现了故障。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Pakistan internet services return to normal after submarine cable repair WEB DESK November 28, 2026 An internet cable is seen at a server room in this picture illustration taken in Warsaw on January 24, 2012. — REUTERS Facebook Twitter Whatsapp Internet services across Pakistan have returned to normal after the Pakistan Telecommunication Authority (PTA) confirmed that the fault affecting the SEA-ME-WE 5 (SMW5) international submarine cable system had been repaired. The telecom regulator said the cable was fully operational after technical teams from Transworld Associates (TWA) and the international SMW5 Consortium worked round the clock to restore connectivity. During the disruption, internet traffic was temporarily rerouted through alternative international links to minimise interruptions and maintain service continuity, the PTA said. The restoration ends the disruption reported on November 18, when the PTA said a fault had developed in the SMW5 cable about 11 kilometres off Pakistan’s coast. What caused the disruption? At the time, the authority warned that the fault could lead to intermittent connectivity problems and lower service quality for some internet users. TWA was coordinating with the international consortium to identify the cause of the fault and establish an estimated timeline for repairs. Faults in international submarine cables can affect browsing speeds and overall service quality, particularly when internet traffic has to be diverted through alternative routes. A similar fault involving the SMW5 cable was reported on July 1, 2026, causing widespread connectivity issues in Pakistan. The problem was resolved on July 3, with the PTA later confirming that internet services had returned to normal. The regulator’s latest statement confirms that the current fault has also been rectified and the cable system is fully operational. Topics: Pakistan PTA internet SEA ME WE 5 You May Also Like Javed Soomro WEB DESK Published November 28, 2026 Updated November 28, 2026 09:46pm Govt delegation meets Bilawal to discuss upcoming Parliament session, legislative agenda Shafiq Sharif Published November 28, 2026 Updated November 28, 2026 08:36pm Zardari, Naqvi hold talks on new provinces, political situation WEB DESK Published November 28, 2026 Updated November 28, 2026 06:04pm MQM-P calls off Nov 29 rally, says it will not let confrontation derail 'pure cause' WEB DESK Published November 28, 2026 Updated November 28, 2026 02:59pm 'Focus on people's issues': Bilawal calls for end to political vendettas Muhammad Faizan Khan Laiba Zainab Javed Soomro Published November 28, 2026 Updated November 28, 2026 05:44pm Islamabad Police deny arresting Fazlur Rehman's son after CDA seals JUI-F chief's residence WEB DESK Published November 28, 2026 Updated November 28, 2026 02:07pm Maryam Nawaz recalls jail ordeal, says experience strengthened her resolve WEB DESK Published November 28, 2026 Updated November 28, 2026 09:56pm 'A new beginning': PM Shehbaz, CDF Munir hail Pakistani astronaut's space mission WEB DESK Published November 28, 2026 Updated November 28, 2026 12:46pm From commitments to action: Makkah defence talks enter second day in Islamabad WEB DESK Faizan Jalees Published November 28, 2026 Updated November 28, 2026 09:49am Karachi building collapse: Two more bodies pulled from rubble as death toll climbs to 11 Monis Siraj Published November 28, 2026 Updated November 28, 2026 12:06am 54 hours under rubble: Karachi building collapse survivor rescued alive Javed Soomro Published November 27, 2026 Updated November 28, 2026 11:30am Makkah pact allies pledge intensified efforts for Saudi security amid Houthi attacks",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEU0ZWUFdMRFRzUmdFUS10TVhERGVIQlpaOHFaY1ZzdXc2dWpDT3R3Ym5CbmtCc3NXY0J0UWI2SVB2aW9rczRuRjVURmxWQjRX?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "b3f93fd798e73f428bccdcc81f9af71f",
+        "source": "Google News",
+        "title": "Pakistan internet services return to normal after submarine cable repair",
+        "url": "https://www.humenglish.com/news/1000070"
+      },
+      "extracted": {
+        "accident_location": "about 11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": "2026-11-18",
+        "occurrence_date_evidence": "The restoration ends the disruption reported on November 18, when the PTA said a fault had developed in the SMW5 cable about 11 kilometres off Pakistan’s coast.",
+        "original_text": "The restoration ends the disruption reported on November 18, when the PTA said a fault had developed in the SMW5 cable about 11 kilometres off Pakistan’s coast.",
+        "original_text_zh": "修复结束了11月18日报告的故障，当时巴基斯坦电信管理局表示，SMW5海底电缆在距离巴基斯坦海岸约11公里的地方出现了故障。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Pakistan internet services return to normal after submarine cable repair",
+    "updated_at": "2026-11-28T17:04:59+00:00",
+    "url": "https://www.humenglish.com/news/1000070",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "roughly 11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SMW5",
+    "created_at": "2026-11-28T17:05:26+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRG5GZURSazdCNGpQc2lURkR0MmtQeUxaLUdmQU9KWXJpRUxuMFJHb2NfUGlkdHFRRFVzYVY4cTJwYmhDOXoxWmxtR0tiT19tTkJwWEtlU0JmWkNTUlFWazZ2bHRnTEM2cnBDNC12UnYzajgyUEZ3dWJTYXJINEt2MzV0ZVRWdS14eG9TR19UQnFzZ1hXNUxPRW1oNGpROWJ6emVCTQ?oc=5",
+    "event_uid": "evt_03ea86b42961850e2c22",
+    "evidence_urls": [
+      "https://www.techjuice.pk/pta-confirms-restoration-of-the-smw5-submarine-cable-internet-back-to-normal/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The fault occurred roughly 11 kilometres off Pakistan’s coast. Transworld Associates, which operates the cable’s landing station in Karachi, worked with the international SEA-ME-WE 5 consortium to resolve it.",
+    "original_text_zh": "故障发生在距离巴基斯坦海岸约11公里的地方。运营卡拉奇登陆站的Transworld Associates与国际SEA-ME-WE 5联盟合作解决了这一问题。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "The Pakistan Telecommunication Authority (PTA) confirmed on Saturday, November 28, that the SMW5 submarine cable is fully operational again. In a statement issued from Islamabad, the regulator said internet services across Pakistan had returned to normal operating capacity. The announcement came eight days before Transworld Associates’ tentative repair date of December 6. PTA Confirms Restored the SMW5 Submarine Cable The fault occurred roughly 11 kilometres off Pakistan’s coast. Transworld Associates, which operates the cable’s landing station in Karachi, worked with the international SEA-ME-WE 5 consortium to resolve it. PTA credited the restoration to close coordination between the two and said technical teams worked around the clock. During the outage, operators diverted traffic through other international links to keep users connected. Those routes had limited spare capacity, which left users facing slower speeds, longer response times and occasional connection drops, especially at peak hours. PTA initially warned of intermittent service without giving a repair date. TechJuice covered that warning in its report on the cable fault off Pakistan’s coast . Internet monitoring organisation NetBlocks also recorded a decline in connectivity across Pakistan and said the pattern was consistent with the SMW5 fault. Repairs Finish Ahead of Transworld’s December Estimate In a customer email following its November 18 notice, Transworld said crews were carrying out repairs and gave December 6 as a tentative completion date. The company also arranged alternative routes for traffic during its maintenance window. Saturday’s confirmation brings that repair timeline to a close. SMW5 is one of seven submarine cables that connect Pakistan to international networks. It stretches about 20,000 kilometres from Singapore to France, linking 19 countries, including Pakistan through its Karachi landing station. November’s outage was the second disruption on the same cable in 2026. Operators detected the earlier fault on July 1, and PTA announced its repair on July 3.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRG5GZURSazdCNGpQc2lURkR0MmtQeUxaLUdmQU9KWXJpRUxuMFJHb2NfUGlkdHFRRFVzYVY4cTJwYmhDOXoxWmxtR0tiT19tTkJwWEtlU0JmWkNTUlFWazZ2bHRnTEM2cnBDNC12UnYzajgyUEZ3dWJTYXJINEt2MzV0ZVRWdS14eG9TR19UQnFzZ1hXNUxPRW1oNGpROWJ6emVCTQ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "3550414046481d965107132c462f1419",
+        "source": "Google News",
+        "title": "PTA Confirms Restoration of the SMW5 Submarine Cable, Internet Back to Normal",
+        "url": "https://www.techjuice.pk/pta-confirms-restoration-of-the-smw5-submarine-cable-internet-back-to-normal/"
+      },
+      "extracted": {
+        "accident_location": "roughly 11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SMW5",
+        "occurrence_date": "2026-11-18",
+        "occurrence_date_evidence": "Transworld said crews were carrying out repairs and gave December 6 as a tentative completion date. The company also arranged alternative routes for traffic during its maintenance window.",
+        "original_text": "The fault occurred roughly 11 kilometres off Pakistan’s coast. Transworld Associates, which operates the cable’s landing station in Karachi, worked with the international SEA-ME-WE 5 consortium to resolve it.",
+        "original_text_zh": "故障发生在距离巴基斯坦海岸约11公里的地方。运营卡拉奇登陆站的Transworld Associates与国际SEA-ME-WE 5联盟合作解决了这一问题。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "PTA Confirms Restoration of the SMW5 Submarine Cable, Internet Back to Normal",
+    "updated_at": "2026-11-28T17:05:26+00:00",
+    "url": "https://www.techjuice.pk/pta-confirms-restoration-of-the-smw5-submarine-cable-internet-back-to-normal/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SMW-5",
+    "created_at": "2026-11-28T17:05:47+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXY0VXhjWTVaNWtMV1lwWkY4TUR4SmVRUnBGaUxkbE9oemo0N1BPMlFPSU1HYlpHcEdya251aHhLMjBBWUIyU1ByQVRzQkxvUEdLb0RGTDVVSnhhMHdVZHFtbDZiTFdUVlR3RWVQNjF0TTNqUUVHSm05a1o0YkhFSUpuNjVhUU1QdTBSM0tPMmxQQnl1OW1ySW9NdUFYZTQ4ZjVNLVRjazFPd19QTW1UN3FDOTAzQQ?oc=5",
+    "event_uid": "evt_898059144af860780dc4",
+    "evidence_urls": [
+      "https://en.dailypakistan.com.pk/28-Nov-2026/pakistans-faulty-undersea-internet-cable-finally-restored-after-10-days"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The latest repair comes months after another fault affected the same SMW-5 cable in July this year. That incident was reported on July 1 and was resolved by July 3, after which connectivity was restored.",
+    "original_text_zh": "此次修复是在今年7月同一条SMW-5电缆发生另一起故障数月后进行的。该事件于7月1日报告，并于7月3日解决，之后连接恢复。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "ISLAMABAD – Internet users across Pakistan can expect normal connectivity again as PTA confirmed successful repair of a major international submarine cable that had been affecting the country’s internet infrastructure. The telecom regulator announced complete restoration of SMW-5 submarine cable, bringing an end to the disruption linked to the damaged international connection. PTA confirmed that the underwater cable is fully operational again following repair work carried out through coordinated efforts by Transworld Associates and the international cable consortium. The restoration is major development for Pakistan’s internet infrastructure, as submarine cables serve as major channels for international data traffic, connecting the country with networks across the world. Despite the fault, internet connectivity was maintained through alternative international submarine cable systems. According to PTA, internet traffic was redirected through available backup routes during the repair process, helping limit the impact on consumers and businesses. Technical teams continued working to identify and resolve the issue before successfully restoring the damaged connection. With the repair now complete, the authority says internet services nationwide have returned to their normal operating capacity. The disruption was initially reported by the PTA on November 18, when officials disclosed a fault in the SMW-5 cable approximately 11 kilometres off Pakistan’s coastline. The incident once again highlighted the country’s reliance on international submarine infrastructure for uninterrupted internet connectivity. Pakistan currently connects to global internet through seven submarine cable systems. These networks are supported by operators including Pakistan Telecommunication Company Limited (PTCL), Transworld Associates and Cyber Internet Services. Submarine cables carry enormous volumes of international data, supporting everything from everyday browsing and social media to banking, business operations and digital communications. Damage to even one major connection can put additional pressure on the remaining networks and potentially affect internet performance. The latest repair comes months after another fault affected the same SMW-5 cable in July this year. That incident was reported on July 1 and was resolved by July 3, after which connectivity was restored. The repeated faults underline the importance of maintaining reliable international cable infrastructure and ensuring sufficient backup capacity to protect Pakistan’s internet services from future disruptions. Internet Slowdown hits Pakistan again as SEA-ME-WE 5 Cable develops Fault",
+        "discovered_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXY0VXhjWTVaNWtMV1lwWkY4TUR4SmVRUnBGaUxkbE9oemo0N1BPMlFPSU1HYlpHcEdya251aHhLMjBBWUIyU1ByQVRzQkxvUEdLb0RGTDVVSnhhMHdVZHFtbDZiTFdUVlR3RWVQNjF0TTNqUUVHSm05a1o0YkhFSUpuNjVhUU1QdTBSM0tPMmxQQnl1OW1ySW9NdUFYZTQ4ZjVNLVRjazFPd19QTW1UN3FDOTAzQQ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "1cd1707dfad25808db48c5fa1f7958d9",
+        "source": "Google News",
+        "title": "Pakistan’s Faulty Undersea Internet Cable finally Restored after 10 Days",
+        "url": "https://en.dailypakistan.com.pk/28-Nov-2026/pakistans-faulty-undersea-internet-cable-finally-restored-after-10-days"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SMW-5",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "That incident was reported on July 1 and was resolved by July 3",
+        "original_text": "The latest repair comes months after another fault affected the same SMW-5 cable in July this year. That incident was reported on July 1 and was resolved by July 3, after which connectivity was restored.",
+        "original_text_zh": "此次修复是在今年7月同一条SMW-5电缆发生另一起故障数月后进行的。该事件于7月1日报告，并于7月3日解决，之后连接恢复。",
+        "reason": null,
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW-5",
+    "title": "Pakistan’s Faulty Undersea Internet Cable finally Restored after 10 Days",
+    "updated_at": "2026-11-28T17:05:47+00:00",
+    "url": "https://en.dailypakistan.com.pk/28-Nov-2026/pakistans-faulty-undersea-internet-cable-finally-restored-after-10-days",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "about 11 KM from Pakistan shore",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:05:59+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXBHTEh3YXBfX05sYU80eV9xX2lxTll5ZzctWGF4Z0dYU2g0dzhXQjJWWGw1X0ZISWNvRDJnVkV3cVd5bUdZbkduYV9BMHVpTW90MUZEY04tdXZxTzJUcEZTUXdTMmZtSEdRTVRyS3c0Z2FBVzh1WEdld0dXVFVDdVA4UWtwTGF1MFhWVzhkTi1LVy1Id1kxZlFDNzhpcDQtT0E?oc=5",
+    "event_uid": "evt_3f8c2f4c4c7dd37e047e",
+    "evidence_urls": [
+      "https://pakobserver.net/internet-services-return-to-normal-across-pakistan-as-submarine-cable-fixed/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "Earlier this month, PTA revealed that one of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), had reported a fault at about 11 KM from Pakistan shore which caused some internet users to experience intermittent connectivity issues and a decline in service quality.",
+    "original_text_zh": "本月早些时候，巴基斯坦电信管理局（PTA）透露，其中一个国际海底电缆系统SEA-ME-WE 5（SMW5）在距离巴基斯坦海岸约11公里处报告故障，导致部分互联网用户出现间歇性连接问题和服务质量下降。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Internet services return to normal across Pakistan as submarine cable fixed By Muhammad Mahmood | Nov 28, 2026 | Updated 14 minutes ago Follow us ISLAMABAD – The Pakistan Telecommunication Authority (PTA) has confirmed the successful restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system following the rectification of the fault. The cable is now fully operational, and internet services across the country have returned to normal operating capacity. The restoration was achieved through swift coordination between Transworld Associates (TWA) and the international SMW5 Consortium. Technical teams worked round the clock to resolve the fault and restore connectivity. Meanwhile, temporary traffic rerouting through alternative international links helped minimise service disruptions during the outage. Earlier this month, PTA revealed that one of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), had reported a fault at about 11 KM from Pakistan shore which caused some internet users to experience intermittent connectivity issues and a decline in service quality. WeChat Muhammad Mahmood",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXBHTEh3YXBfX05sYU80eV9xX2lxTll5ZzctWGF4Z0dYU2g0dzhXQjJWWGw1X0ZISWNvRDJnVkV3cVd5bUdZbkduYV9BMHVpTW90MUZEY04tdXZxTzJUcEZTUXdTMmZtSEdRTVRyS3c0Z2FBVzh1WEdld0dXVFVDdVA4UWtwTGF1MFhWVzhkTi1LVy1Id1kxZlFDNzhpcDQtT0E?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "2b372e4f366508c7d6acb32cdccd70a0",
+        "source": "Google News",
+        "title": "Internet services return to normal across Pakistan as submarine cable fixed",
+        "url": "https://pakobserver.net/internet-services-return-to-normal-across-pakistan-as-submarine-cable-fixed/"
+      },
+      "extracted": {
+        "accident_location": "about 11 KM from Pakistan shore",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "Earlier this month",
+        "original_text": "Earlier this month, PTA revealed that one of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), had reported a fault at about 11 KM from Pakistan shore which caused some internet users to experience intermittent connectivity issues and a decline in service quality.",
+        "original_text_zh": "本月早些时候，巴基斯坦电信管理局（PTA）透露，其中一个国际海底电缆系统SEA-ME-WE 5（SMW5）在距离巴基斯坦海岸约11公里处报告故障，导致部分互联网用户出现间歇性连接问题和服务质量下降。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Internet services return to normal across Pakistan as submarine cable fixed",
+    "updated_at": "2026-11-28T17:05:59+00:00",
+    "url": "https://pakobserver.net/internet-services-return-to-normal-across-pakistan-as-submarine-cable-fixed/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:06:15+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzRpak5qVVhMa1M2cjFFRFIzMFpHUXZsYlYxLWlmNWJXUGE0WTFvVzI0clpwZ0VBQmVoT3ZRMXpNYnJ6Zm84ZWs0bDRrcGdTNGtwWUVqcmZBUE5pdzYzYXN2WUkyWDFWdV9OU0Z1dHJDa0ZFTi1XVVlfNXJRamctN3BiTmwyQzd6ak5JaUFzZzhsVlBTQ2RtT2REVnpEYjZSd3R6dVhXdG1QWlVJRlFFVVdWallPTE5tUDZRbWM2aFVDd3Y2bTg4?oc=5",
+    "event_uid": "evt_6dad2eacd3f57a7bcb33",
+    "evidence_urls": [
+      "https://www.phoneworld.com.pk/pta-confirms-restoration-of-smw5-submarine-cable-internet-services-are-now-normal-across-pakistan/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The fault in the submarine cable had affected international connectivity, prompting telecom operators and internet service providers to rely on alternative routes to manage traffic.",
+    "original_text_zh": "海底电缆的故障影响了国际连通性，促使电信运营商和互联网服务提供商依靠替代路线来管理流量。",
+    "published_date": "2026-11-28",
+    "raw_data": {
+      "article": {
+        "content": "Share Facebook X LinkedIn Pinterest WhatsApp Share via Email The Pakistan Telecommunication Authority (PTA) has confirmed the complete restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system after technical teams successfully repaired the fault. The cable is now fully operational, and internet services across Pakistan have returned to normal operating capacity. The fault in the submarine cable had affected international connectivity, prompting telecom operators and internet service providers to rely on alternative routes to manage traffic. The PTA said Transworld Associates (TWA) coordinated with the international SMW5 Consortium to resolve the issue and restore the cable’s operation. PTA Confirms Restoration of SMW5 Submarine Cable, Internet Services Are Now Normal Across Pakistan Technical teams worked round the clock to complete the repair work and bring the affected system back online. Meanwhile, temporary traffic rerouting through alternative international links helped minimise the impact of the outage on internet users across the country. These alternative routes allowed service providers to continue handling internet traffic while repair work on the submarine cable was underway. Although rerouting helped reduce disruptions, restoring the SMW5 system was important for bringing international connectivity back to its normal operating capacity. With the fault now rectified, the SEA-ME-WE 5 cable has resumed full operations. The PTA has confirmed that internet services across Pakistan have returned to normal, following coordinated efforts by Transworld Associates and the international consortium to restore connectivity. See Also: PTA Intensifies Nationwide Field Monitoring to Improve Quality and Reliability of Telecom Services Mobile Phone Taxes Portal Find the PTA Taxes on All Phones on a Single Page using our Taxes Portal. Note: Mobile phone tax rates and calculations fall under the jurisdiction of the Federal Board of Revenue (FBR) , not the Pakistan Telecommunication Authority (PTA) . Explore Now Follow us on Google News! Onsa Mustafa Last Updated: Nov 28, 2026 Share Facebook X LinkedIn Pinterest WhatsApp Share via Email Share Facebook X LinkedIn Pinterest Reddit WhatsApp Share via Email",
+        "discovered_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzRpak5qVVhMa1M2cjFFRFIzMFpHUXZsYlYxLWlmNWJXUGE0WTFvVzI0clpwZ0VBQmVoT3ZRMXpNYnJ6Zm84ZWs0bDRrcGdTNGtwWUVqcmZBUE5pdzYzYXN2WUkyWDFWdV9OU0Z1dHJDa0ZFTi1XVVlfNXJRamctN3BiTmwyQzd6ak5JaUFzZzhsVlBTQ2RtT2REVnpEYjZSd3R6dVhXdG1QWlVJRlFFVVdWallPTE5tUDZRbWM2aFVDd3Y2bTg4?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-28",
+        "queue_id": "3eda8eff6cb7e5f4c59586fba69a660c",
+        "source": "Google News",
+        "title": "PTA Confirms Restoration of SMW5 Submarine Cable, Internet Services Are Now Normal Across Pakistan",
+        "url": "https://www.phoneworld.com.pk/pta-confirms-restoration-of-smw5-submarine-cable-internet-services-are-now-normal-across-pakistan/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "The fault in the submarine cable had affected international connectivity, prompting telecom operators and internet service providers to rely on alternative routes to manage traffic.",
+        "original_text_zh": "海底电缆的故障影响了国际连通性，促使电信运营商和互联网服务提供商依靠替代路线来管理流量。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "PTA Confirms Restoration of SMW5 Submarine Cable, Internet Services Are Now Normal Across Pakistan",
+    "updated_at": "2026-11-28T17:06:15+00:00",
+    "url": "https://www.phoneworld.com.pk/pta-confirms-restoration-of-smw5-submarine-cable-internet-services-are-now-normal-across-pakistan/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "about 11 kilometres from Pakistan’s coast",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
@@ -272,9 +802,11 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-21T12:51:31+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Xa3lVbUtyLWUwR3J6REtnLWxibFNEdmplMDBZWVU1aWRIWnRsc1dRUzFBcENJcHJVUEcxRkJjOFlvdkdmUzB5Sg?oc=5",
+    "duplicate_count": 1,
     "event_uid": "evt_8c0e09082036ac2aceaa",
     "evidence_urls": [
-      "https://www.dawn.com/news/2046093"
+      "https://www.dawn.com/news/2046093",
+      "https://www.dawn.com/news/2047668"
     ],
     "normalized_cable_id": "SEA-ME-WE 5",
     "occurrence_date": null,
@@ -313,7 +845,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "Internet provider expects submarine cable repairs to be completed by Dec 6 - Pakistan - DAWN.COM",
-    "updated_at": "2026-11-21T12:51:31+00:00",
+    "updated_at": "2026-11-28T17:02:31+00:00",
     "url": "https://www.dawn.com/news/2046093",
     "verification_status": "rule_verified"
   },
@@ -1657,14 +2189,17 @@
     "accident_location": "approximately 11 kilometres off Pakistan’s coast",
     "accident_type": "Fluctuate",
     "affected_area": "Pakistan",
-    "cable_name": "SEA-ME-WE 5",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-19T13:35:18+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFAtcTZSaG95Y3dYMFNfdnNHNHNwRXBJel9RczlXYnFMTTcwQUZGLU1JRFdDbC1PNzIzeUlxaGhoRUVwWC1sLUZMSGRyRkJQclEwb3RPZjlHek54OVNldFo3OThWZ2JhZlpiX1JGaTdfLTY5UzlSdTRFdk53Zml4U0c3NDNTY3BFQ2d0YWxsN2g4eEk?oc=5",
-    "duplicate_count": 4,
+    "duplicate_count": 7,
     "event_uid": "evt_6944432b8d7601d044fe",
     "evidence_urls": [
       "https://deeparrival.com/news/pakistan-embassy-london-nadra-suspension-november-2026/",
       "https://enews.hamariweb.com/science-and-technology-news/undersea-cable-fault-disrupts-internet-connectivity-across-pakistan/",
+      "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
+      "https://wenewsenglish.com/pakistans-internet-services-return-to-normal/",
+      "https://www.dawn.com/news/2047668",
       "https://www.neoteo.com/en/pakistan-submarine-cable-fault-what-the-pta-reported",
       "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
       "https://www.urdupoint.com/technology/en/detail/pakistan-tech/transworld-expects-smw5-cable-repairs-to-finish-by-december-6-7797.html"
@@ -1699,14 +2234,14 @@
       }
     },
     "reason": "",
-    "repair_date": null,
+    "repair_date": "2026-11-28",
     "source": "Google News",
     "sources": [
       "Google News"
     ],
-    "submarine_name": "SEA-ME-WE 5",
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA Shares Fresh Update on Internet Disruption and Submarine Cable Restoration",
-    "updated_at": "2026-11-24T15:04:09+00:00",
+    "updated_at": "2026-11-28T17:04:44+00:00",
     "url": "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
     "verification_status": "rule_verified"
   },
@@ -1718,10 +2253,11 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-18T17:25:49+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW9YTWZBNmtkYVd0NEpfcEh1Q0NBQXhwWXV5VW4xNzAyWG14Sm83YW9Bb3RHT0VocEJEaXc0SlhUMURTVTQxUmROcVhSOHkxdVk3cVJkaVBlX2FCOS1sMEhYX0g1ay1lTWt3T0pNVjFyck1zd0JfUmZBUGxPOHdCb2hhU2RFRGg0ZEQxNVg5ZkRsVjBickpnZVpVV2lNX1NsYUI1Szh3?oc=5",
-    "duplicate_count": 1,
+    "duplicate_count": 2,
     "event_uid": "evt_a72425a340f1a5a9d431",
     "evidence_urls": [
-      "https://www.dawn.com/news/2045448/pta-says-submarine-cable-fault-may-cause-internet-connectivity-issues"
+      "https://www.dawn.com/news/2045448/pta-says-submarine-cable-fault-may-cause-internet-connectivity-issues",
+      "https://www.humenglish.com/news/186070"
     ],
     "normalized_cable_id": "SEA-ME-WE 5",
     "occurrence_date": null,
@@ -1760,7 +2296,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA says submarine cable fault may cause internet connectivity issues - Tech - DAWN.COM",
-    "updated_at": "2026-11-19T01:59:19+00:00",
+    "updated_at": "2026-11-28T17:06:48+00:00",
     "url": "https://www.dawn.com/news/2045448/pta-says-submarine-cable-fault-may-cause-internet-connectivity-issues",
     "verification_status": "rule_verified"
   },
@@ -3151,6 +3687,59 @@
     "title": "Pakistan Embassy in London Suspends NADRA, Passport and Visa Services Indefinitely",
     "updated_at": "2026-11-26T00:39:17+00:00",
     "url": "https://propakistani.pk/2026/11/19/pakistan-embassy-london-suspends-nadra-passport-visa-services/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "about 11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-11-28T17:06:48+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zMG9LTUFxT0tzWl9ZWFZKMjZiX2hjTUZjb2Q3WXNhWUc5WmxhYVpNQzFKWkR3OVJ3Vm02MEhQQ2Q0SWJ5eDZOdUlJNjhzTzA?oc=5",
+    "event_uid": "evt_81a60f56adbdc4794545",
+    "evidence_urls": [
+      "https://www.humenglish.com/news/186070"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "“One of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), has reported a fault about 11 kilometres off Pakistan’s coast, which may cause some internet users to experience intermittent connectivity issues and a decline in service quality,” the authority said in a press release.",
+    "original_text_zh": "巴基斯坦电信管理局在一份新闻稿中表示：“国际海底电缆系统之一，SEA-ME-WE 5（SMW5），在巴基斯坦海岸约11公里处报告出现故障，这可能导致部分互联网用户遇到间歇性连接问题和服务质量下降。",
+    "published_date": "2026-11-18",
+    "raw_data": {
+      "article": {
+        "content": "PTA warns of possible internet disruptions after submarine cable fault WEB DESK November 18, 2026 An internet cable is seen at a server room in this picture illustration taken in Warsaw on January 24, 2012. — Reuters/File Facebook Twitter Whatsapp The Pakistan Telecommunication Authority (PTA) on Wednesday warned of possible internet connectivity issues across the country after a fault developed in one of Pakistan’s international submarine cable systems. “One of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), has reported a fault about 11 kilometres off Pakistan’s coast, which may cause some internet users to experience intermittent connectivity issues and a decline in service quality,” the authority said in a press release. Transworld Associates (TWA) is coordinating with the SMW5 consortium to identify the root cause of the fault and determine the estimated time for restoration, it added. In the meantime, internet traffic is “being rerouted through alternative international links to minimise the impact and ensure service continuity to the greatest extent possible”, the PTA said. The authority added that it was in close coordination with relevant stakeholders and would “continue to monitor the situation to facilitate the earliest possible restoration of normal internet services across the country”. A similar fault in the SMW5 international submarine cable system on July 1 caused widespread connectivity issues in Pakistan. The fault was resolved on July 3. You May Also Like Javed Soomro WEB DESK Published November 28, 2026 Updated November 28, 2026 09:46pm Govt delegation meets Bilawal to discuss upcoming Parliament session, legislative agenda Shafiq Sharif Published November 28, 2026 Updated November 28, 2026 08:36pm Zardari, Naqvi hold talks on new provinces, political situation WEB DESK Published November 28, 2026 Updated November 28, 2026 06:04pm MQM-P calls off Nov 29 rally, says it will not let confrontation derail 'pure cause' WEB DESK Published November 28, 2026 Updated November 28, 2026 02:59pm 'Focus on people's issues': Bilawal calls for end to political vendettas Muhammad Faizan Khan Laiba Zainab Javed Soomro Published November 28, 2026 Updated November 28, 2026 05:44pm Islamabad Police deny arresting Fazlur Rehman's son after CDA seals JUI-F chief's residence WEB DESK Published November 28, 2026 Updated November 28, 2026 04:47pm Pakistan internet services return to normal after submarine cable repair WEB DESK Published November 28, 2026 Updated November 28, 2026 02:07pm Maryam Nawaz recalls jail ordeal, says experience strengthened her resolve WEB DESK Published November 28, 2026 Updated November 28, 2026 09:56pm 'A new beginning': PM Shehbaz, CDF Munir hail Pakistani astronaut's space mission WEB DESK Published November 28, 2026 Updated November 28, 2026 12:46pm From commitments to action: Makkah defence talks enter second day in Islamabad WEB DESK Faizan Jalees Published November 28, 2026 Updated November 28, 2026 09:49am Karachi building collapse: Two more bodies pulled from rubble as death toll climbs to 11 Monis Siraj Published November 28, 2026 Updated November 28, 2026 12:06am 54 hours under rubble: Karachi building collapse survivor rescued alive",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zMG9LTUFxT0tzWl9ZWFZKMjZiX2hjTUZjb2Q3WXNhWUc5WmxhYVpNQzFKWkR3OVJ3Vm02MEhQQ2Q0SWJ5eDZOdUlJNjhzTzA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-11-18",
+        "queue_id": "923bab5711e6875459d8595126fd944c",
+        "source": "Google News",
+        "title": "PTA warns of possible internet disruptions after submarine cable fault",
+        "url": "https://www.humenglish.com/news/186070"
+      },
+      "extracted": {
+        "accident_location": "about 11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "“One of the international submarine cable systems, the SEA-ME-WE 5 (SMW5), has reported a fault about 11 kilometres off Pakistan’s coast, which may cause some internet users to experience intermittent connectivity issues and a decline in service quality,” the authority said in a press release.",
+        "original_text_zh": "巴基斯坦电信管理局在一份新闻稿中表示：“国际海底电缆系统之一，SEA-ME-WE 5（SMW5），在巴基斯坦海岸约11公里处报告出现故障，这可能导致部分互联网用户遇到间歇性连接问题和服务质量下降。”",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "PTA warns of possible internet disruptions after submarine cable fault",
+    "updated_at": "2026-11-28T17:06:48+00:00",
+    "url": "https://www.humenglish.com/news/186070",
     "verification_status": "rule_verified"
   },
   {
@@ -11774,11 +12363,12 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-08-10T03:49:53+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50b3RFZXN2b3FodGdoN0ZjcmY3TnJuRjczZlZBVk1mZkZZZFd1M25odTllUzVQUTRYbmQyWkIyMk04QXNINktncw?oc=5",
-    "duplicate_count": 1,
+    "duplicate_count": 2,
     "event_uid": "evt_6025cd5de3bb42b382c2",
     "evidence_urls": [
       "https://www.brandsynario.com/news/pakistan-internet-problems/",
-      "https://www.dawn.com/news/2012491"
+      "https://www.dawn.com/news/2012491",
+      "https://www.humenglish.com/news/1000070"
     ],
     "normalized_cable_id": "SEA-ME-WE 5",
     "occurrence_date": "2026-07-01",
@@ -11815,7 +12405,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "Submarine cable fault may cause intermittent internet disruption: PTA - Pakistan - DAWN.COM",
-    "updated_at": "2026-11-19T13:34:30+00:00",
+    "updated_at": "2026-11-28T17:04:59+00:00",
     "url": "https://www.dawn.com/news/2012491",
     "verification_status": "verified"
   },
