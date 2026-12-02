@@ -2,6 +2,59 @@
   {
     "TrustWorthy": "rule_verified",
     "accident_location": "",
+    "accident_type": "Maintenance",
+    "affected_area": "",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-02T21:48:48+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUl9POXJTVTlqZlpuT0ZMalFNckV4Z3dKalhxVnI3YndxRGdaaHNNZkU5dG9BSTJ3c1dZM0JyNnJ2X2J6ZGMtR2RBa2dSYzJ2bmtVQkJzVHFramp0dFh4VXhKcTVuWEV2M0I2NW5IVlhDVGVaZDV6ek4tUGEyU01QRTRhTVZLX3hJYXdDeWtadVZZa2E5UTFTaURKWnU3a3EzblNpUA?oc=5",
+    "event_uid": "evt_50c75a33d0b79665d7f1",
+    "evidence_urls": [
+      "https://islamabadpost.com.pk/pta-reports-fresh-submarine-cable-fault-repair-work-to-last-until-dec-10/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": "2026-12-01",
+    "original_text": "The maintenance activity on the PEACE submarine cable to rectify a shunt fault beginning from December 1, the regulator said, informing consumers about the scheduled work.",
+    "original_text_zh": "监管机构表示，从12月1日开始在PEACE海底电缆上进行维护活动以纠正分流故障，并通知消费者有关预定工作的信息。",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "ISLAMABAD, DEC 1: The Pakistan Telecommunication Authority (PTA) has reported a fault on another submarine cable, with repair work to continue until December 10. The maintenance activity on the PEACE submarine cable to rectify a shunt fault beginning from December 1, the regulator said, informing consumers about the scheduled work. The authority said Cybernet has arranged additional capacity through alternative submarine cable systems to maintain internet and telecommunications services during the repair period. Network and engineering teams will closely monitor performance to ensure maximum service availability, while the PTA will coordinate with relevant operators to maintain uninterrupted connectivity throughout the maintenance period, it added. It may be noted that a fault in SMW5 cable was reported 10 days earlier, but was fixed on November 28, restoring internet services across the country to normal.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUl9POXJTVTlqZlpuT0ZMalFNckV4Z3dKalhxVnI3YndxRGdaaHNNZkU5dG9BSTJ3c1dZM0JyNnJ2X2J6ZGMtR2RBa2dSYzJ2bmtVQkJzVHFramp0dFh4VXhKcTVuWEV2M0I2NW5IVlhDVGVaZDV6ek4tUGEyU01QRTRhTVZLX3hJYXdDeWtadVZZa2E5UTFTaURKWnU3a3EzblNpUA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "396db6018f82d232d6b567cbe8eeb521",
+        "source": "Google News",
+        "title": "PTA reports fresh submarine cable fault, repair work to last until Dec 10",
+        "url": "https://islamabadpost.com.pk/pta-reports-fresh-submarine-cable-fault-repair-work-to-last-until-dec-10/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": null,
+        "cable_name": "PEACE",
+        "occurrence_date": "2026-12-01",
+        "occurrence_date_evidence": "The maintenance activity on the PEACE submarine cable to rectify a shunt fault beginning from December 1",
+        "original_text": "The maintenance activity on the PEACE submarine cable to rectify a shunt fault beginning from December 1, the regulator said, informing consumers about the scheduled work.",
+        "original_text_zh": "监管机构表示，从12月1日开始在PEACE海底电缆上进行维护活动以纠正分流故障，并通知消费者有关预定工作的信息。",
+        "reason": "shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA reports fresh submarine cable fault, repair work to last until Dec 10",
+    "updated_at": "2026-12-02T21:48:48+00:00",
+    "url": "https://islamabadpost.com.pk/pta-reports-fresh-submarine-cable-fault-repair-work-to-last-until-dec-10/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
     "cable_name": "PEACE",
@@ -222,9 +275,10 @@
     "cable_name": "PEACE",
     "created_at": "2026-12-01T22:55:19+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQXzBkSDV4R0Mwcm45Q0I3YnBJdXU2VjZkNTV5OEZiaVRHQUJ5bjNJQVQxcWRJR3gwRExzMm9rYVNlbElMZzBxeGpGR0RDMXctUTByU00xY1k3SldvZzRMNlRCWlJyZ3JBRy1SOUlmZFl4QXVVdl9rWEI0Zlg3a3lSQzBtaw?oc=5",
-    "duplicate_count": 1,
+    "duplicate_count": 2,
     "event_uid": "evt_2ec2c8653fbca4b914ff",
     "evidence_urls": [
+      "https://minutemirror.com.pk/peace-submarine-cable-repairs-to-continue-until-december-10-667881/",
       "https://www.humenglish.com/news/1000136/pta-announces-10-day-repair-work-on-faulty-submarine-cable",
       "https://www.thenews.pk/story/1451840-another-submarine-cable-hit-by-fault-pta"
     ],
@@ -258,14 +312,14 @@
       }
     },
     "reason": "shunt fault",
-    "repair_date": null,
+    "repair_date": "2026-12-10",
     "source": "Google News",
     "sources": [
       "Google News"
     ],
     "submarine_name": "PEACE",
     "title": "Another submarine cable hit by fault: PTA",
-    "updated_at": "2026-12-01T22:56:39+00:00",
+    "updated_at": "2026-12-02T21:49:10+00:00",
     "url": "https://www.thenews.pk/story/1451840-another-submarine-cable-hit-by-fault-pta",
     "verification_status": "rule_verified"
   },
@@ -532,6 +586,59 @@
     "title": "PTA reports fault on another submarine cable",
     "updated_at": "2026-12-01T22:56:59+00:00",
     "url": "https://www.dialoguepakistan.com/en/pakistan/pta-reports-fault-on-another-submarine-cable",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "around 11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "",
+    "cable_name": "SEA-ME-WE-5",
+    "created_at": "2026-12-02T21:49:10+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmRnTWhrdk1DOWxEMWZnNnlQZmI2SWoya2RvR2V6VEVjbnpENkRrdXc0WjIxV2xlSFpzTEdhb2ZnOFNaRTVKZk5ORWt2VUhnNmZDSjlyQXhDWXpiMGV1eDFvVDM1WEowUWZoYmRVWDNReEEzRmtTZVJxNTlxcXJnamVYZ0M4N0ZMbVExbTJYRzNUbXNzNkJWc2F2OA?oc=5",
+    "event_uid": "evt_a2a22a4e8369db8360a2",
+    "evidence_urls": [
+      "https://minutemirror.com.pk/peace-submarine-cable-repairs-to-continue-until-december-10-667881/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "More recently, the PTA reported a fault in the SEA-ME-WE-5 submarine cable in November, located around 11 kilometres off Pakistan’s coast. The fault raised concerns about intermittent connectivity issues and a decline in internet service quality for some users.",
+    "original_text_zh": "最近，PTA在11月报告了位于巴基斯坦海岸约11公里处的SEA-ME-WE-5海底电缆的故障。这一故障引发了人们对间歇性连接问题和部分用户互联网服务质量下降的担忧。",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "Summary The Pakistan Telecommunication Authority (PTA) has announced scheduled repair work on the PEACE submarine cable to fix a technical fault, with maintenance expected to continue until December 10. The PTA said Cybernet had arranged additional capacity through alternative submarine cable systems to maintain internet and telecommunications services during the maintenance period. In May 2026, Pakistan Telecommunication Company Limited (PTCL) warned customers about possible deterioration in internet services during evening hours from May 11 to 18 due to scheduled cable maintenance. AI Generated Summary The Pakistan Telecommunication Authority (PTA) has announced scheduled repair work on the PEACE submarine cable to fix a technical fault, with maintenance expected to continue until December 10. In a statement on Tuesday, the regulator said the repair activity began on December 1 to rectify a shunt fault in the undersea cable. The PTA said Cybernet had arranged additional capacity through alternative submarine cable systems to maintain internet and telecommunications services during the maintenance period. It added that network and engineering teams would closely monitor performance throughout the repair work to ensure maximum service availability. The regulator said it would remain in coordination with relevant operators to minimise disruptions and maintain connectivity across the country. Pakistan has experienced repeated internet disruptions due to faults and maintenance activities involving international submarine cables. Iran earns $1 billion from petroleum exports despite US blockade Iran has earned approximately $1 billion by exporting fuel and petroleum products despite a US naval blockade, according to a report by the American newspaper The Wall Street Journal. Pakistan weather update: Northern areas likely to receive rain and snow Pakistan’s upper regions are expected to receive rain accompanied by strong winds and thunderstorms on December 4 and 5, while snowfall is also forecast in mountainous areas, according to the Pakistan Meteorological Department. Hajj 2027 registration opens in Saudi Arabia through Nusuk platform Saudi Arabia has launched online registration for Hajj 2027 under its Direct Hajj Programme, allowing pilgrims from eligible countries to register, select packages and make payments through the official Nusuk Hajj platform without using agents or intermediaries. Will Governor’s rule continue in KP after December 11? Faisal Kundi responds Khyber Pakhtunkhwa Governor Faisal Karim Kundi has said the federal government will decide whether to extend or end governor’s rule in the province, which is currently scheduled to remain in place until December 11. In May 2026, Pakistan Telecommunication Company Limited (PTCL) warned customers about possible deterioration in internet services during evening hours from May 11 to 18 due to scheduled cable maintenance. A similar notice was issued for maintenance work between April 14 and 20. More recently, the PTA reported a fault in the SEA-ME-WE-5 submarine cable in November, located around 11 kilometres off Pakistan’s coast. The fault raised concerns about intermittent connectivity issues and a decline in internet service quality for some users. At the time, internet traffic was rerouted through alternative international cable links to minimise the impact of the disruption. We welcome your contributions! Submit your blogs, opinion pieces, press releases, news story pitches, and news features to opinion@minutemirror.com.pk and minutemirrormail@gmail.com",
+        "discovered_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmRnTWhrdk1DOWxEMWZnNnlQZmI2SWoya2RvR2V6VEVjbnpENkRrdXc0WjIxV2xlSFpzTEdhb2ZnOFNaRTVKZk5ORWt2VUhnNmZDSjlyQXhDWXpiMGV1eDFvVDM1WEowUWZoYmRVWDNReEEzRmtTZVJxNTlxcXJnamVYZ0M4N0ZMbVExbTJYRzNUbXNzNkJWc2F2OA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "b6e0f2aa3c11ae28d790ee3ddf0e162b",
+        "source": "Google News",
+        "title": "PEACE submarine cable repairs to continue until December 10, PTA says",
+        "url": "https://minutemirror.com.pk/peace-submarine-cable-repairs-to-continue-until-december-10-667881/"
+      },
+      "extracted": {
+        "accident_location": "around 11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": null,
+        "cable_name": "SEA-ME-WE-5",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "More recently, the PTA reported a fault in the SEA-ME-WE-5 submarine cable in November, located around 11 kilometres off Pakistan’s coast. The fault raised concerns about intermittent connectivity issues and a decline in internet service quality for some users.",
+        "original_text_zh": "最近，PTA在11月报告了位于巴基斯坦海岸约11公里处的SEA-ME-WE-5海底电缆的故障。这一故障引发了人们对间歇性连接问题和部分用户互联网服务质量下降的担忧。",
+        "reason": "fault",
+        "repair_date": null
+      }
+    },
+    "reason": "fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE-5",
+    "title": "PEACE submarine cable repairs to continue until December 10, PTA says",
+    "updated_at": "2026-12-02T21:49:10+00:00",
+    "url": "https://minutemirror.com.pk/peace-submarine-cable-repairs-to-continue-until-december-10-667881/",
     "verification_status": "rule_verified"
   },
   {
