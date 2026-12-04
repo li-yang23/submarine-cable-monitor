@@ -3,6 +3,113 @@
     "TrustWorthy": "rule_verified",
     "accident_location": "",
     "accident_type": "Maintenance",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-04T01:25:14+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC1ISUtSRVc4S0lBY0lrdVNyNnhMekctRHpzWV9LSksxTGtCcEs1Y28wa0NJWkd6S21KVEtHWDNVblV2SXpoSmhkTGkwaEItblFEczVVMXZxdU9FM09qUkhBX09tRzBZbUpIa2ZXVC1Kd3o1YnVHa2g3akhvS1BCYWJjOGxaZEQ2aTNoTWZ3?oc=5",
+    "event_uid": "evt_2c83f7db254c9625dc70",
+    "evidence_urls": [
+      "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "the PTA and Cybernet confirmed that repair work would address a shunt fault, an electrical short circuit affecting the submarine cable. The maintenance activity is expected to continue until December 10.",
+    "original_text_zh": "PTA和Cybernet确认维修工作将解决一个分流故障，这是一种影响海底电缆的电气短路。维护活动预计将持续到12月10日。",
+    "published_date": "2026-12-02",
+    "raw_data": {
+      "article": {
+        "content": "JazzWorld to Bring Global Investors Together for ‘Invest in Pakistan NOW!’ Symposium in London December 1, 2026 IT Ministry Rejects PTA Child Safety Bill December 2, 2026 PTA Assures Internet Stability During PEACE Cable Repairs Published by Ayesha Noor Khan on December 2, 2026 Categories ESG Tags The PTA says internet services will be maintained during PEACE submarine cable repairs scheduled until December 10, with Cybernet securing additional capacity through alternative networks. The Pakistan Telecommunication Authority (PTA) has assured consumers that internet and telecommunications services across the country are expected to remain operational during scheduled maintenance of the Pakistan and East Africa Connecting Europe (PEACE) submarine cable, with service provider Cybernet arranging additional network capacity to minimize potential disruptions. In separate statements issued on Tuesday, the PTA and Cybernet confirmed that repair work would address a shunt fault, an electrical short circuit affecting the submarine cable. The maintenance activity is expected to continue until December 10. Cybernet said it had secured additional capacity through alternative submarine cable systems to maintain service availability throughout the repair period. The company said its network and engineering teams would continuously monitor performance during maintenance and issue updates if developments significantly affected service delivery. PEACE is one of seven international submarine cable systems currently supporting Pakistan’s internet connectivity. The remaining six include Asia-Africa-Europe 1 (AAE-1), South East Asia-Middle East-West Europe 4 (SMW4), India-Middle East-Western Europe (IMEWE), South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW-1). PTCL operates AAE-1, SMW4 and IMEWE, while Transworld Associates operates SEA-ME-WE 6, SMW5 and TW-1. The latest maintenance announcement follows another cable disruption involving SMW5. On November 28, the PTA confirmed that a fault reported earlier that month had been repaired, restoring internet connectivity to normal levels across Pakistan. The same cable system experienced another fault on July 1, which caused widespread connectivity problems nationwide before repairs were completed on July 3. The latest arrangements are intended to reduce the risk of similar service interruptions while work continues on the PEACE cable. Share 0 Ayesha Noor Khan A Clinical Dietitian with an unhinged humour who writes quirky/pun intended content and makes jokes at all the wrong moments. PS. I laugh the loudest at my own jokes too",
+        "discovered_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC1ISUtSRVc4S0lBY0lrdVNyNnhMekctRHpzWV9LSksxTGtCcEs1Y28wa0NJWkd6S21KVEtHWDNVblV2SXpoSmhkTGkwaEItblFEczVVMXZxdU9FM09qUkhBX09tRzBZbUpIa2ZXVC1Kd3o1YnVHa2g3akhvS1BCYWJjOGxaZEQ2aTNoTWZ3?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-02",
+        "queue_id": "a5509b5878ffeddcf1a6b8643b3e53ac",
+        "source": "Google News",
+        "title": "PTA Assures Internet Stability During PEACE Cable Repairs",
+        "url": "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "the PTA and Cybernet confirmed that repair work would address a shunt fault, an electrical short circuit affecting the submarine cable. The maintenance activity is expected to continue until December 10.",
+        "original_text_zh": "PTA和Cybernet确认维修工作将解决一个分流故障，这是一种影响海底电缆的电气短路。维护活动预计将持续到12月10日。",
+        "reason": "shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA Assures Internet Stability During PEACE Cable Repairs",
+    "updated_at": "2026-12-04T01:25:14+00:00",
+    "url": "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SMW5",
+    "created_at": "2026-12-04T01:25:14+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC1ISUtSRVc4S0lBY0lrdVNyNnhMekctRHpzWV9LSksxTGtCcEs1Y28wa0NJWkd6S21KVEtHWDNVblV2SXpoSmhkTGkwaEItblFEczVVMXZxdU9FM09qUkhBX09tRzBZbUpIa2ZXVC1Kd3o1YnVHa2g3akhvS1BCYWJjOGxaZEQ2aTNoTWZ3?oc=5",
+    "duplicate_count": 1,
+    "event_uid": "evt_45c945e57fc41fbc7a61",
+    "evidence_urls": [
+      "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "On November 28, the PTA confirmed that a fault reported earlier that month had been repaired, restoring internet connectivity to normal levels across Pakistan.",
+    "original_text_zh": "11月28日，PTA确认早些时候报告的那个月故障已修复，巴基斯坦全国的互联网连接恢复正常水平。",
+    "published_date": "2026-12-02",
+    "raw_data": {
+      "article": {
+        "content": "JazzWorld to Bring Global Investors Together for ‘Invest in Pakistan NOW!’ Symposium in London December 1, 2026 IT Ministry Rejects PTA Child Safety Bill December 2, 2026 PTA Assures Internet Stability During PEACE Cable Repairs Published by Ayesha Noor Khan on December 2, 2026 Categories ESG Tags The PTA says internet services will be maintained during PEACE submarine cable repairs scheduled until December 10, with Cybernet securing additional capacity through alternative networks. The Pakistan Telecommunication Authority (PTA) has assured consumers that internet and telecommunications services across the country are expected to remain operational during scheduled maintenance of the Pakistan and East Africa Connecting Europe (PEACE) submarine cable, with service provider Cybernet arranging additional network capacity to minimize potential disruptions. In separate statements issued on Tuesday, the PTA and Cybernet confirmed that repair work would address a shunt fault, an electrical short circuit affecting the submarine cable. The maintenance activity is expected to continue until December 10. Cybernet said it had secured additional capacity through alternative submarine cable systems to maintain service availability throughout the repair period. The company said its network and engineering teams would continuously monitor performance during maintenance and issue updates if developments significantly affected service delivery. PEACE is one of seven international submarine cable systems currently supporting Pakistan’s internet connectivity. The remaining six include Asia-Africa-Europe 1 (AAE-1), South East Asia-Middle East-West Europe 4 (SMW4), India-Middle East-Western Europe (IMEWE), South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW-1). PTCL operates AAE-1, SMW4 and IMEWE, while Transworld Associates operates SEA-ME-WE 6, SMW5 and TW-1. The latest maintenance announcement follows another cable disruption involving SMW5. On November 28, the PTA confirmed that a fault reported earlier that month had been repaired, restoring internet connectivity to normal levels across Pakistan. The same cable system experienced another fault on July 1, which caused widespread connectivity problems nationwide before repairs were completed on July 3. The latest arrangements are intended to reduce the risk of similar service interruptions while work continues on the PEACE cable. Share 0 Ayesha Noor Khan A Clinical Dietitian with an unhinged humour who writes quirky/pun intended content and makes jokes at all the wrong moments. PS. I laugh the loudest at my own jokes too",
+        "discovered_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC1ISUtSRVc4S0lBY0lrdVNyNnhMekctRHpzWV9LSksxTGtCcEs1Y28wa0NJWkd6S21KVEtHWDNVblV2SXpoSmhkTGkwaEItblFEczVVMXZxdU9FM09qUkhBX09tRzBZbUpIa2ZXVC1Kd3o1YnVHa2g3akhvS1BCYWJjOGxaZEQ2aTNoTWZ3?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-02",
+        "queue_id": "a5509b5878ffeddcf1a6b8643b3e53ac",
+        "source": "Google News",
+        "title": "PTA Assures Internet Stability During PEACE Cable Repairs",
+        "url": "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SMW5",
+        "occurrence_date": "2026-11-28",
+        "occurrence_date_evidence": "On November 28, the PTA confirmed that a fault reported earlier that month had been repaired, restoring internet connectivity to normal levels across Pakistan.",
+        "original_text": "On November 28, the PTA confirmed that a fault reported earlier that month had been repaired, restoring internet connectivity to normal levels across Pakistan.",
+        "original_text_zh": "11月28日，PTA确认早些时候报告的那个月故障已修复，巴基斯坦全国的互联网连接恢复正常水平。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "PTA Assures Internet Stability During PEACE Cable Repairs",
+    "updated_at": "2026-12-04T01:25:14+00:00",
+    "url": "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Maintenance",
     "affected_area": "",
     "cable_name": "PEACE",
     "created_at": "2026-12-02T21:48:48+00:00",
@@ -166,11 +273,12 @@
     "cable_name": "PEACE",
     "created_at": "2026-12-01T22:55:04+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFhSdG5IcGU1R3J1S3NGNnJNMERZa3JGa1JuZV9maVNQRUp6RkhiemZTVG9jU0VESmtFZlZILThxNFVBTERQRXVtRG1yZUFRN0FMckJ2UUVpZ24ySHFGTlVvSlVmRnhVa1dTaWJRT3ljQzJaRG1Zb3FSMURUU095X2VkYmg4aWd4a2pITzEzeEhEWnc?oc=5",
-    "duplicate_count": 1,
+    "duplicate_count": 2,
     "event_uid": "evt_6243b9783955bcdfb1b4",
     "evidence_urls": [
       "https://propakistani.pk/2026/12/01/pta-shares-bad-news-for-pakistan-internet/",
-      "https://wenewsenglish.com/new-submarine-cable-fault-hits-pakistans-internet-connectivity/"
+      "https://wenewsenglish.com/new-submarine-cable-fault-hits-pakistans-internet-connectivity/",
+      "https://www.app.com.pk/national/pta-announces-peace-submarine-cable-repair-alternative-capacity-arranged-to-maintain-services/"
     ],
     "normalized_cable_id": "PEACE",
     "occurrence_date": null,
@@ -209,7 +317,7 @@
     ],
     "submarine_name": "PEACE",
     "title": "New Submarine Cable Fault Hits Pakistan’s Internet Connectivity",
-    "updated_at": "2026-12-01T22:56:21+00:00",
+    "updated_at": "2026-12-04T01:26:01+00:00",
     "url": "https://wenewsenglish.com/new-submarine-cable-fault-hits-pakistans-internet-connectivity/",
     "verification_status": "rule_verified"
   },
@@ -331,9 +439,11 @@
     "cable_name": "PEACE",
     "created_at": "2026-12-01T22:55:37+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWm9yby10UzUxUFI4Y3A1S2ktQmgxMDU0bTI3OVlwMWJWU1BtUi1pMXZtZ1BJWDFDaVJ1b25qa0U2bkJVYV82WkJpNnRqRmFpcHRYRDZxc0VVRDcyVTBqRm5mYkZ3Yk9US0VXMFRuclhvdEJfNXhUQ181Y0NLTkVWSzhfOEIzSklaZ1dfcm1hY1hJWkNuWC1NS0I0a2tzdGs?oc=5",
+    "duplicate_count": 1,
     "event_uid": "evt_c2578195fc46e729b4f5",
     "evidence_urls": [
-      "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta"
+      "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta",
+      "https://tribune.com.pk/story/2643405/peace-cable-repairs-to-continue-until-dec-10"
     ],
     "normalized_cable_id": "PEACE",
     "occurrence_date": null,
@@ -372,7 +482,7 @@
     ],
     "submarine_name": "PEACE",
     "title": "PEACE submarine cable to undergo repairs until Dec 10 to rectify fault: PTA",
-    "updated_at": "2026-12-01T22:55:37+00:00",
+    "updated_at": "2026-12-04T01:27:38+00:00",
     "url": "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta",
     "verification_status": "rule_verified"
   },
@@ -639,6 +749,272 @@
     "title": "PEACE submarine cable repairs to continue until December 10, PTA says",
     "updated_at": "2026-12-02T21:49:10+00:00",
     "url": "https://minutemirror.com.pk/peace-submarine-cable-repairs-to-continue-until-december-10-667881/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-04T01:27:08+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZjZkODVIcDIySHc3MmhzeHJDOWxNUzF2MDh5bVZRRENCNWw4eHRrMEY0VlJCMW5BOTM2M1ZIQms4Ty1DclhJZ01KRE1lTDNqcUY4ODdB0gFWQVVfeXFMUHlmNmQ4NUhwMjJIdzcyaHN4ckM5bE1TMXYwOHltVlFEQ0I1bDh4dGswRjRWUkIxbkE5MzYzVkhCazhPLUNyWElnTUpETWVMM2pxRjg4N0E?oc=5",
+    "event_uid": "evt_1d2d7073b9f4152e94a7",
+    "evidence_urls": [
+      "https://www.brecorder.com/news/amp/40451544"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "In a statement, the regulator said repair work to rectify a shunt fault in the cable began on Tuesday and was expected to continue until December 10.",
+    "original_text_zh": "监管机构在一份声明中表示，修复电缆中的分流故障的工作于周二开始，预计将持续到12月10日。",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "Pakistan PTA announces scheduled submarine cable maintenance Says will coordinate with operators to ensure uninterrupted connectivity Published December 1, 2026 Updated December 1, 2026 03:08pm 2 min Summary new Comments AI Overview (with editorial review) Brief AI Generated summary The PTA has secured alternative capacity for internet services during scheduled repairs to the PEACE submarine cable (Dec 1-10), ensuring continuity after recent SEA-ME-WE 5 restoration. Read the full article for: PEACE submarine cable repair schedule and duration. Steps taken to maintain internet service continuity. Recent restoration of the SEA-ME-WE 5 cable system. By BR Web Desk Add BRecorder as a trusted source on Google The Pakistan Telecommunication Authority (PTA) on Tuesday said additional capacity had been arranged on alternative submarine cable systems to maintain continuity of internet and telecommunications services during scheduled repairs to the PEACE submarine cable. In a statement, the regulator said repair work to rectify a shunt fault in the cable began on Tuesday and was expected to continue until December 10. Cybernet has arranged additional capacity on alternative submarine cable systems to maintain services during the repair period, the PTA said. It added that network and engineering teams would closely monitor performance throughout the maintenance activity to ensure maximum service availability. The PTA said it would coordinate with relevant operators to ensure uninterrupted connectivity during the scheduled repair work. The announcement came three days after the restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system, following the rectification of a fault. On November 28, the PTA confirmed that the SMW5 cable was fully operational and that internet services across the country had returned to normal operating capacity. The authority said the restoration was achieved through coordination between Transworld Associates (TWA) and the international SMW5 Consortium, with technical teams working round the clock to resolve the fault. It added that temporary rerouting of internet traffic through alternative international links had helped minimise service disruptions during the outage. On November 18, the PTA had reported a fault in the SMW5 system about 11 kilometres off Pakistan’s coast, saying it could affect internet connectivity and service quality for some users. TWA was coordinating with the SMW5 Consortium to identify the cause of the fault and determine the estimated time for restoration. Read Comments Read Also Internet users may face connectivity issues as submarine cable develops fault: PTA Internet in Pakistan back to normal after SMW5 cable restored: PTA Pakistan PTA internet Transworld Associates SEA ME WE 5 PEACE cable",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZjZkODVIcDIySHc3MmhzeHJDOWxNUzF2MDh5bVZRRENCNWw4eHRrMEY0VlJCMW5BOTM2M1ZIQms4Ty1DclhJZ01KRE1lTDNqcUY4ODdB0gFWQVVfeXFMUHlmNmQ4NUhwMjJIdzcyaHN4ckM5bE1TMXYwOHltVlFEQ0I1bDh4dGswRjRWUkIxbkE5MzYzVkhCazhPLUNyWElnTUpETWVMM2pxRjg4N0E?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "702ed617f787cce08b1ffb3bd1040ac3",
+        "source": "Google News",
+        "title": "PTA announces scheduled submarine cable maintenance",
+        "url": "https://www.brecorder.com/news/amp/40451544"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": null,
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "In a statement, the regulator said repair work to rectify a shunt fault in the cable began on Tuesday and was expected to continue until December 10.",
+        "original_text_zh": "监管机构在一份声明中表示，修复电缆中的分流故障的工作于周二开始，预计将持续到12月10日。",
+        "reason": "shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA announces scheduled submarine cable maintenance",
+    "updated_at": "2026-12-04T01:27:08+00:00",
+    "url": "https://www.brecorder.com/news/amp/40451544",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan internet services",
+    "cable_name": "PEACE submarine cable",
+    "created_at": "2026-12-04T01:27:30+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWVodjJ0bU40Y1VaQ05JdzFWMGdPcGU4MUJHU1dGR2tyVXQzOS1IZ1hRelRNUl9wS1dvLXdxLWlIekZRWExBZV91aHhKd3lMMUlWb2l5SWlYU1ZHUU1YR1Y5Z3NaeXJlU0Q3NUZORkJxakpyRlVXaWp3aFpzRW1qS24wUndqUHpaVlJYdG5tZW9HdzgtSGFibzlXVlloVFlqTUJPcTR6TQ?oc=5",
+    "event_uid": "evt_545f74ddc4d4b1c30e97",
+    "evidence_urls": [
+      "https://tnnenglish.com/peace-submarine-cable-repair-begins-as-pta-arranges-alternative-internet-capacity"
+    ],
+    "normalized_cable_id": "PEACE SUBMARINE CABLE",
+    "occurrence_date": null,
+    "original_text": "repair work on the PEACE submarine cable to fix a technical fault",
+    "original_text_zh": "对PEACE海底电缆进行维修工作以解决技术故障",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "The Pakistan Telecommunication Authority (PTA) has announced the start of repair work on the PEACE submarine cable to fix a technical fault, with maintenance expected to continue until December 10, 2026. According to the PTA, additional capacity has been allocated on alternative cable systems to maintain internet services during the repair work. The authority said network performance would be continuously monitored and it was in contact with relevant operators to ensure uninterrupted internet and telecommunications services.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWVodjJ0bU40Y1VaQ05JdzFWMGdPcGU4MUJHU1dGR2tyVXQzOS1IZ1hRelRNUl9wS1dvLXdxLWlIekZRWExBZV91aHhKd3lMMUlWb2l5SWlYU1ZHUU1YR1Y5Z3NaeXJlU0Q3NUZORkJxakpyRlVXaWp3aFpzRW1qS24wUndqUHpaVlJYdG5tZW9HdzgtSGFibzlXVlloVFlqTUJPcTR6TQ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "13ad49a486008602e3fef2d2b3a0874b",
+        "source": "Google News",
+        "title": "PEACE Submarine Cable Repair Begins as PTA Arranges Alternative Internet Capacity",
+        "url": "https://tnnenglish.com/peace-submarine-cable-repair-begins-as-pta-arranges-alternative-internet-capacity"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan internet services",
+        "cable_name": "PEACE submarine cable",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "repair work on the PEACE submarine cable to fix a technical fault",
+        "original_text_zh": "对PEACE海底电缆进行维修工作以解决技术故障",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE submarine cable",
+    "title": "PEACE Submarine Cable Repair Begins as PTA Arranges Alternative Internet Capacity",
+    "updated_at": "2026-12-04T01:27:30+00:00",
+    "url": "https://tnnenglish.com/peace-submarine-cable-repair-begins-as-pta-arranges-alternative-internet-capacity",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "across Pakistan",
+    "cable_name": "SMW5",
+    "created_at": "2026-12-04T01:28:01+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOG9zN0hQQ1JqdERKSjNMMGxkX1FMdUpJVXVlVW9hLUMzZGtOWEhhd2hyb1BlVlFYdXBieGlvb1M3aWhidGJObDUzSy1hMTlrMmtkSlRHdnlJTzZ6cElpNUJmYm1PVm82LWlNX21uWGp2QTJEb2RGekJjSVRjMEtYcnlYMDhjRFlHSkNoVW5LbG5qeUlXMTNrVW9BOGxBMFRZTDNaQUpSbVNQc3ZYS015YmxBd2dveDdtaDUyUnNBNnFmLW96TklPOVBmWnpocmQ3MEJtMXBCX1U?oc=5",
+    "event_uid": "evt_cd99821999456998db91",
+    "evidence_urls": [
+      "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "An earlier fault in the same cable caused widespread connectivity disruptions across Pakistan on July 1, before services were restored on July 3.",
+    "original_text_zh": "同一电缆的早期故障在7月1日导致巴基斯坦全境大范围连接中断，随后服务于7月3日恢复",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "Headlines PTA assures internet service continuity during PEACE submarine cable repairs until December 10 Cybernet secures additional bandwidth through alternative submarine cable systems to maintain connectivity; network performance to be closely monitored throughout maintenance period Web Desk December 1, 2026 1 min read Size A A A A A A A A Font Sans Serif Serif Classic Modern Full screen The Pakistan Telecommunication Authority (PTA) on Tuesday assured consumers that arrangements had been made to maintain internet and telecommunications services across Pakistan during repairs to the PEACE submarine cable system, which are expected to continue until December 10. The regulator said Cybernet, the cable operator, had secured additional capacity on alternative submarine cable networks to minimise potential service disruptions while repair teams address a shunt fault, a type of electrical short circuit. Network and engineering teams will closely monitor service performance throughout the maintenance period to ensure maximum service availability. The Pakistan and East Africa Connecting Europe (PEACE) cable is one of seven submarine cable systems providing international internet connectivity to Pakistan. Three of the remaining six cable systems — Asia-Africa-Europe 1 (AAE-1), South East Asia-Middle East-West Europe 4 (SMW4) and India-Middle East-Western Europe (IMEWE) — are operated by PTCL. Transworld Associates operates the other three systems: South East Asia-Middle East-West Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW-1). The latest maintenance activity comes days after PTA confirmed on November 28 that repairs to the SMW5 submarine cable had been completed and internet services across Pakistan had returned to normal. The fault was initially reported on November 18. An earlier fault in the same cable caused widespread connectivity disruptions across Pakistan on July 1, before services were restored on July 3. Share: Facebook Twitter WhatsApp Email Copy Link 2 Comments Follow Sort by: Newest Oldest Most Liked Supports: **bold** *italic* [link](url) > quote @mention 0 /2000 Post Comment Guest comments require moderation No comments yet. Be the first to join the discussion!",
+        "discovered_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOG9zN0hQQ1JqdERKSjNMMGxkX1FMdUpJVXVlVW9hLUMzZGtOWEhhd2hyb1BlVlFYdXBieGlvb1M3aWhidGJObDUzSy1hMTlrMmtkSlRHdnlJTzZ6cElpNUJmYm1PVm82LWlNX21uWGp2QTJEb2RGekJjSVRjMEtYcnlYMDhjRFlHSkNoVW5LbG5qeUlXMTNrVW9BOGxBMFRZTDNaQUpSbVNQc3ZYS015YmxBd2dveDdtaDUyUnNBNnFmLW96TklPOVBmWnpocmQ3MEJtMXBCX1U?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "31f6f657e157a2357152da4dd685dfb9",
+        "source": "Google News",
+        "title": "PTA assures internet service continuity during PEACE submarine cable repairs until December 10",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10"
+      },
+      "extracted": {
+        "accident_location": "",
+        "accident_type": "Limit",
+        "affected_area": "across Pakistan",
+        "cable_name": "SMW5",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "caused widespread connectivity disruptions across Pakistan on July 1",
+        "original_text": "An earlier fault in the same cable caused widespread connectivity disruptions across Pakistan on July 1, before services were restored on July 3.",
+        "original_text_zh": "同一电缆的早期故障在7月1日导致巴基斯坦全境大范围连接中断，随后服务于7月3日恢复",
+        "reason": null,
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "PTA assures internet service continuity during PEACE submarine cable repairs until December 10",
+    "updated_at": "2026-12-04T01:28:01+00:00",
+    "url": "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan’s international internet traffic",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-04T01:28:22+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVZVZ1FQUkVnYjdKa1dUUUk3VThEYnNtVGUtaEVGaG85Nk1iOXEtN1dLSTM0aVpSc0hYbC1rU0VxeDJkR292d3JUTVpJcVBGb3g4WldFUmpibU43dlYxVFVvNWc0YUV3OVoyYjRqVDdqN2tqM0lyZzVWekw4ZmZQeERrLTN5SkZib3YzR1J1djM0WnViaVVBeWRLamNGNnBwZ1d0MThDQXZDaXp5eDNuaWtBNGZFOXRFbGtqaUk3M1BWeENmeWtiOA?oc=5",
+    "event_uid": "evt_7dd64c6c1ad789754fcf",
+    "evidence_urls": [
+      "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "The Pakistan Telecommunication Authority said on 1 December 2026 that repair work has begun on the PEACE submarine cable, which is one of the links carrying Pakistan’s international internet traffic, and that the work is expected to continue until 10 December. According to the authority, the aim is to rectify a shunt fault, which it described as an electrical short circuit.",
+    "original_text_zh": "巴基斯坦电信管理局于2026年12月1日表示，已经开始对PEACE海底电缆进行维修工作，该电缆是承载巴基斯坦国际互联网流量的链路之一，预计维修工作将持续到12月10日。据该机构称，维修的目的是纠正一个分路故障，他们将其描述为电气短路。",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "Undersea fibre-optic cable on the ocean floor (Representative image) The Pakistan Telecommunication Authority says repair work to fix a shunt fault on the PEACE submarine cable is expected to continue until 10 December 2026. Operator Cybernet has arranged extra capacity on other cable systems. The Pakistan Telecommunication Authority said on 1 December 2026 that repair work has begun on the PEACE submarine cable, which is one of the links carrying Pakistan’s international internet traffic, and that the work is expected to continue until 10 December. According to the authority, the aim is to rectify a shunt fault, which it described as an electrical short circuit. PEACE is one of seven submarine cables that connect the country to the rest of the internet. A fault or a long repair on any of them can matter for users nationwide, especially if another cable is under strain at the same time. On this occasion PTA said alternative capacity has already been arranged so that services can keep running. How services are meant to keep running In Pakistan the PEACE cable is operated by Cybernet. PTA said the company has arranged additional capacity on other submarine cable systems so that internet and telecom services can continue while the repair is under way. Network and engineering teams will monitor performance throughout the maintenance period to keep services available as far as possible. The authority also said it will coordinate with the relevant operators to help maintain connectivity. A shunt fault is an electrical problem inside the cable, in which current leaves its intended path and short-circuits. Fibre cables on the seabed are heavily armoured, but if the internal path is damaged, the signal can weaken or that section may be unable to carry a full load until it is repaired. PTA described the work as a scheduled activity, starting on 1 December and expected to last until 10 December. For users, the practical point is that the authority has not announced a nationwide slowdown. It has instead said traffic can be carried on other cables. That does not guarantee that speeds will be unchanged everywhere, because some traffic is shifted onto other routes during a repair. PTA’s position is that extra capacity has been put in place and that teams will watch performance closely. What the PEACE cable is, and how it serves Pakistan PEACE stands for Pakistan and East Africa Connecting Europe. PTA counted it among the seven submarine cables that provide Pakistan’s international connectivity. The other six are AAE-1, SMW4 and IMEWE, operated by PTCL; and SEA-ME-WE 6, SMW5 and TW-1, operated by Transworld Associates. The value of having several cables is that traffic can be moved if one route is weakened by a fault or by repair work. That is why Cybernet’s backup capacity matters: even if PEACE cannot carry a full load for a few days, the other systems remain in service. That capacity is not unlimited, so some busy hours may feel slower, but the authority says arrangements have been made to keep services going. Pakistan now relies on seven international cables rather than a single path, and PTA named each system and its operator so that it is clear PEACE is only one of them. The other six, split between PTCL and Transworld Associates, are the routes on which Cybernet has arranged the extra capacity mentioned in the notice. Most of Pakistan’s international internet travels through these undersea cables. Mobile data, home broadband, video calls and banking apps all depend on them once traffic leaves the country. When PTA issues a notice about a cable repair, it therefore concerns not only one operator but anyone who relies on the internet day to day. A recent fault on SMW5 This notice is about the PEACE cable, which is a separate system from SMW5. On 28 November 2026 PTA said a fault on SMW5, reported about ten days earlier, had been repaired and that internet services across the country were back to normal. Earlier in the year, a fault on the same SMW5 system on 1 July also affected connectivity, and was cleared on 3 July. Those earlier incidents showed how much Pakistan’s internet depends on a small number of undersea cables, which come up for repair or suffer faults from time to time. The present work is different because it involves PEACE, because it is scheduled to last until 10 December, and because PTA mentioned backup capacity and monitoring from the outset. If services are affected in the coming days, the authoritative account will again be whatever PTA issues. For now, the facts that matter for users are that the repair may run until 10 December 2026, that Cybernet operates the PEACE cable, and that, according to the authority, extra capacity has been arranged on other systems. The work is described as maintenance to clear a shunt fault, not as a shutdown of internet services. If speeds dip somewhere, it is worth checking messages from your own operator, because this work sits on the country’s international links rather than on a single local tower. PTA said network teams will monitor performance throughout the period to keep services available as far as possible.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVZVZ1FQUkVnYjdKa1dUUUk3VThEYnNtVGUtaEVGaG85Nk1iOXEtN1dLSTM0aVpSc0hYbC1rU0VxeDJkR292d3JUTVpJcVBGb3g4WldFUmpibU43dlYxVFVvNWc0YUV3OVoyYjRqVDdqN2tqM0lyZzVWekw4ZmZQeERrLTN5SkZib3YzR1J1djM0WnViaVVBeWRLamNGNnBwZ1d0MThDQXZDaXp5eDNuaWtBNGZFOXRFbGtqaUk3M1BWeENmeWtiOA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "d5a09bfd5d2670e81bbac81f95296abb",
+        "source": "Google News",
+        "title": "PTA Says PEACE Cable Repairs to Continue Until 10 December",
+        "url": "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan’s international internet traffic",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "The Pakistan Telecommunication Authority said on 1 December 2026 that repair work has begun on the PEACE submarine cable, which is one of the links carrying Pakistan’s international internet traffic, and that the work is expected to continue until 10 December. According to the authority, the aim is to rectify a shunt fault, which it described as an electrical short circuit.",
+        "original_text_zh": "巴基斯坦电信管理局于2026年12月1日表示，已经开始对PEACE海底电缆进行维修工作，该电缆是承载巴基斯坦国际互联网流量的链路之一，预计维修工作将持续到12月10日。据该机构称，维修的目的是纠正一个分路故障，他们将其描述为电气短路。",
+        "reason": "shunt fault",
+        "repair_date": "2026-12-10"
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": "2026-12-10",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA Says PEACE Cable Repairs to Continue Until 10 December",
+    "updated_at": "2026-12-04T01:28:22+00:00",
+    "url": "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "internet services across the country",
+    "cable_name": "SMW5",
+    "created_at": "2026-12-04T01:28:22+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVZVZ1FQUkVnYjdKa1dUUUk3VThEYnNtVGUtaEVGaG85Nk1iOXEtN1dLSTM0aVpSc0hYbC1rU0VxeDJkR292d3JUTVpJcVBGb3g4WldFUmpibU43dlYxVFVvNWc0YUV3OVoyYjRqVDdqN2tqM0lyZzVWekw4ZmZQeERrLTN5SkZib3YzR1J1djM0WnViaVVBeWRLamNGNnBwZ1d0MThDQXZDaXp5eDNuaWtBNGZFOXRFbGtqaUk3M1BWeENmeWtiOA?oc=5",
+    "duplicate_count": 1,
+    "event_uid": "evt_17b19c5de250a169d89d",
+    "evidence_urls": [
+      "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "On 28 November 2026 PTA said a fault on SMW5, reported about ten days earlier, had been repaired and that internet services across the country were back to normal.",
+    "original_text_zh": "2026年11月28日，PTA表示，大约十天前报告的SMW5故障已经修复，全国互联网服务恢复正常。",
+    "published_date": "2026-12-01",
+    "raw_data": {
+      "article": {
+        "content": "Undersea fibre-optic cable on the ocean floor (Representative image) The Pakistan Telecommunication Authority says repair work to fix a shunt fault on the PEACE submarine cable is expected to continue until 10 December 2026. Operator Cybernet has arranged extra capacity on other cable systems. The Pakistan Telecommunication Authority said on 1 December 2026 that repair work has begun on the PEACE submarine cable, which is one of the links carrying Pakistan’s international internet traffic, and that the work is expected to continue until 10 December. According to the authority, the aim is to rectify a shunt fault, which it described as an electrical short circuit. PEACE is one of seven submarine cables that connect the country to the rest of the internet. A fault or a long repair on any of them can matter for users nationwide, especially if another cable is under strain at the same time. On this occasion PTA said alternative capacity has already been arranged so that services can keep running. How services are meant to keep running In Pakistan the PEACE cable is operated by Cybernet. PTA said the company has arranged additional capacity on other submarine cable systems so that internet and telecom services can continue while the repair is under way. Network and engineering teams will monitor performance throughout the maintenance period to keep services available as far as possible. The authority also said it will coordinate with the relevant operators to help maintain connectivity. A shunt fault is an electrical problem inside the cable, in which current leaves its intended path and short-circuits. Fibre cables on the seabed are heavily armoured, but if the internal path is damaged, the signal can weaken or that section may be unable to carry a full load until it is repaired. PTA described the work as a scheduled activity, starting on 1 December and expected to last until 10 December. For users, the practical point is that the authority has not announced a nationwide slowdown. It has instead said traffic can be carried on other cables. That does not guarantee that speeds will be unchanged everywhere, because some traffic is shifted onto other routes during a repair. PTA’s position is that extra capacity has been put in place and that teams will watch performance closely. What the PEACE cable is, and how it serves Pakistan PEACE stands for Pakistan and East Africa Connecting Europe. PTA counted it among the seven submarine cables that provide Pakistan’s international connectivity. The other six are AAE-1, SMW4 and IMEWE, operated by PTCL; and SEA-ME-WE 6, SMW5 and TW-1, operated by Transworld Associates. The value of having several cables is that traffic can be moved if one route is weakened by a fault or by repair work. That is why Cybernet’s backup capacity matters: even if PEACE cannot carry a full load for a few days, the other systems remain in service. That capacity is not unlimited, so some busy hours may feel slower, but the authority says arrangements have been made to keep services going. Pakistan now relies on seven international cables rather than a single path, and PTA named each system and its operator so that it is clear PEACE is only one of them. The other six, split between PTCL and Transworld Associates, are the routes on which Cybernet has arranged the extra capacity mentioned in the notice. Most of Pakistan’s international internet travels through these undersea cables. Mobile data, home broadband, video calls and banking apps all depend on them once traffic leaves the country. When PTA issues a notice about a cable repair, it therefore concerns not only one operator but anyone who relies on the internet day to day. A recent fault on SMW5 This notice is about the PEACE cable, which is a separate system from SMW5. On 28 November 2026 PTA said a fault on SMW5, reported about ten days earlier, had been repaired and that internet services across the country were back to normal. Earlier in the year, a fault on the same SMW5 system on 1 July also affected connectivity, and was cleared on 3 July. Those earlier incidents showed how much Pakistan’s internet depends on a small number of undersea cables, which come up for repair or suffer faults from time to time. The present work is different because it involves PEACE, because it is scheduled to last until 10 December, and because PTA mentioned backup capacity and monitoring from the outset. If services are affected in the coming days, the authoritative account will again be whatever PTA issues. For now, the facts that matter for users are that the repair may run until 10 December 2026, that Cybernet operates the PEACE cable, and that, according to the authority, extra capacity has been arranged on other systems. The work is described as maintenance to clear a shunt fault, not as a shutdown of internet services. If speeds dip somewhere, it is worth checking messages from your own operator, because this work sits on the country’s international links rather than on a single local tower. PTA said network teams will monitor performance throughout the period to keep services available as far as possible.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVZVZ1FQUkVnYjdKa1dUUUk3VThEYnNtVGUtaEVGaG85Nk1iOXEtN1dLSTM0aVpSc0hYbC1rU0VxeDJkR292d3JUTVpJcVBGb3g4WldFUmpibU43dlYxVFVvNWc0YUV3OVoyYjRqVDdqN2tqM0lyZzVWekw4ZmZQeERrLTN5SkZib3YzR1J1djM0WnViaVVBeWRLamNGNnBwZ1d0MThDQXZDaXp5eDNuaWtBNGZFOXRFbGtqaUk3M1BWeENmeWtiOA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-01",
+        "queue_id": "d5a09bfd5d2670e81bbac81f95296abb",
+        "source": "Google News",
+        "title": "PTA Says PEACE Cable Repairs to Continue Until 10 December",
+        "url": "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "internet services across the country",
+        "cable_name": "SMW5",
+        "occurrence_date": "2026-11-18",
+        "occurrence_date_evidence": "a fault on SMW5, reported about ten days earlier, had been repaired and that internet services across the country were back to normal",
+        "original_text": "On 28 November 2026 PTA said a fault on SMW5, reported about ten days earlier, had been repaired and that internet services across the country were back to normal.",
+        "original_text_zh": "2026年11月28日，PTA表示，大约十天前报告的SMW5故障已经修复，全国互联网服务恢复正常。",
+        "reason": null,
+        "repair_date": "2026 11 28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "PTA Says PEACE Cable Repairs to Continue Until 10 December",
+    "updated_at": "2026-12-04T01:28:22+00:00",
+    "url": "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pta-says-peace-cable-repairs-to-continue-until-10-december-7972.html",
     "verification_status": "rule_verified"
   },
   {
@@ -3315,13 +3691,14 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-19T13:35:18+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFAtcTZSaG95Y3dYMFNfdnNHNHNwRXBJel9RczlXYnFMTTcwQUZGLU1JRFdDbC1PNzIzeUlxaGhoRUVwWC1sLUZMSGRyRkJQclEwb3RPZjlHek54OVNldFo3OThWZ2JhZlpiX1JGaTdfLTY5UzlSdTRFdk53Zml4U0c3NDNTY3BFQ2d0YWxsN2g4eEk?oc=5",
-    "duplicate_count": 12,
+    "duplicate_count": 13,
     "event_uid": "evt_6944432b8d7601d044fe",
     "evidence_urls": [
       "https://deeparrival.com/news/pakistan-embassy-london-nadra-suspension-november-2026/",
       "https://enews.hamariweb.com/science-and-technology-news/undersea-cable-fault-disrupts-internet-connectivity-across-pakistan/",
       "https://newsalert.com.pk/pta-fixes-smw5-submarine-cable-fault-internet-restored-pakistan/",
       "https://newztodays.com/internet-outage-disrupts-operations-at-district-accounts-office/",
+      "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10",
       "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
       "https://wenewsenglish.com/pakistans-internet-services-return-to-normal/",
       "https://www.bolnews.com/technology/pta-restores-normal-internet-services-across-pakistan",
@@ -3369,7 +3746,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA Shares Fresh Update on Internet Disruption and Submarine Cable Restoration",
-    "updated_at": "2026-12-01T22:56:39+00:00",
+    "updated_at": "2026-12-04T01:28:01+00:00",
     "url": "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
     "verification_status": "rule_verified"
   },
@@ -26260,6 +26637,112 @@
     "verification_status": "Mentioned"
   },
   {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "28km outside of Penang, Malaysia",
+    "accident_type": "Limit",
+    "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+    "cable_name": "FLAG Europe-Asia (FEA)",
+    "created_at": "2026-12-04T01:22:35+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "event_uid": "evt_39ecaf4ec2b9097ed57c",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
+    "normalized_cable_id": "FLAG EUROPE-ASIA (FEA)",
+    "occurrence_date": "2008-02-05",
+    "original_text": "February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia",
+    "original_text_zh": "2008年2月5日，马来西亚槟城28公里外的FLAG Europe-Asia (FEA)电缆被切断。",
+    "published_date": "2011-03-18",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean Details By Webmaster Webmaster Category: News 18 March 2011 In January-February 2008, multiple submarine cable cuts occured in the Persian Gulf and the Mediterranean regions. The cable cuts caused internet disruptions and slowdowns, affecting at least 60 million users in India, 12 million in Pakistan, six million in Egypt and 4.7 million in Saudi Arabia. The cable cuts called into doubt the safety of the undersea portion of the Internet cable system. The list of cable cuts are belows: January 23, 2008, FALCON submarine cable cut in the Persian Gulf January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt. January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. January 30, 2008, SEA-ME-WE 4 submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman. February 1, 2008, FALCON submarine cable cut between the Suez and Sri Lanka. February 1, 2008, FALCON , the second cut outside of Bandar Abbas, Iran. \"FALCON Segment 7a - Fault 1st February between BND (Bandar Abbas, Iran) and KWI (Kuwait), we are waiting for ship to go out and it maybe fixed before going out the fault on 7b - to be confirmed. \" February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE. February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia View The 2008 Submarine Cable Cuts in a larger map Click here for a complete story about the 2008 Sumbarine Cable Cuts Latest Articles Stavian Hightech Receives Submarine Cable License for Vietnam’s First Privately Owned International System (MViSTA) Megaport Extends into SASE with US$84M Aryaka Networks Acquisition: Valuation, Financial Analysis & Strategic Synergies LS Marine Solution and SK Broadband Strengthen SJC2 Submarine Cable Emergency Repairs Off Busan The First U.S. Ban on BGP Peering and Routing: U.S. Prohibits RETN Over Security Risks Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan Vietnam–Thailand–Singapore (VTS) Consortium Inks Commercial and Construction Contracts Exclusive: How IPS, Inc. Engineered a Zero-Net-CapEx Subsea Trunk Play on Candle—and Replicates Keppel’s Bifrost Blueprint",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+        "keyword": "cross_source",
+        "published_date": "2011-03-18",
+        "queue_id": "8a3d45e6eef191897135c5d4706b33ed",
+        "source": "Google News",
+        "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+      },
+      "extracted": {
+        "accident_location": "28km outside of Penang, Malaysia",
+        "accident_type": "Cut",
+        "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+        "cable_name": "FLAG Europe-Asia (FEA)",
+        "occurrence_date": "2008-02-05",
+        "occurrence_date_evidence": "February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia",
+        "original_text": "February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia",
+        "original_text_zh": "2008年2月5日，马来西亚槟城28公里外的FLAG Europe-Asia (FEA)电缆被切断。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FLAG Europe-Asia (FEA)",
+    "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+    "updated_at": "2026-12-04T01:22:35+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "between the Qatari island of Haloul and the UAE island of Das",
+    "accident_type": "Cut",
+    "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+    "cable_name": "DOHA-HALOUL",
+    "created_at": "2026-12-04T01:22:35+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "event_uid": "evt_7c0eb7209f8b57b170f6",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
+    "normalized_cable_id": "DOHA-HALOUL",
+    "occurrence_date": "2008-02-03",
+    "original_text": "February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE.",
+    "original_text_zh": "2008年2月3日，卡塔尔哈卢尔岛和阿联酋达斯岛之间的DOHA-HALOUL海底电缆被切断。DOHA-HALOUL是连接卡塔尔和阿拉伯联合酋长国的电缆。这成为5天内第四条受损的电缆。问题据称与卡塔尔哈卢尔岛和阿联酋奥马斯达斯岛之间的电力系统海底电缆切断有关。",
+    "published_date": "2011-03-18",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean Details By Webmaster Webmaster Category: News 18 March 2011 In January-February 2008, multiple submarine cable cuts occured in the Persian Gulf and the Mediterranean regions. The cable cuts caused internet disruptions and slowdowns, affecting at least 60 million users in India, 12 million in Pakistan, six million in Egypt and 4.7 million in Saudi Arabia. The cable cuts called into doubt the safety of the undersea portion of the Internet cable system. The list of cable cuts are belows: January 23, 2008, FALCON submarine cable cut in the Persian Gulf January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt. January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. January 30, 2008, SEA-ME-WE 4 submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman. February 1, 2008, FALCON submarine cable cut between the Suez and Sri Lanka. February 1, 2008, FALCON , the second cut outside of Bandar Abbas, Iran. \"FALCON Segment 7a - Fault 1st February between BND (Bandar Abbas, Iran) and KWI (Kuwait), we are waiting for ship to go out and it maybe fixed before going out the fault on 7b - to be confirmed. \" February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE. February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia View The 2008 Submarine Cable Cuts in a larger map Click here for a complete story about the 2008 Sumbarine Cable Cuts Latest Articles Stavian Hightech Receives Submarine Cable License for Vietnam’s First Privately Owned International System (MViSTA) Megaport Extends into SASE with US$84M Aryaka Networks Acquisition: Valuation, Financial Analysis & Strategic Synergies LS Marine Solution and SK Broadband Strengthen SJC2 Submarine Cable Emergency Repairs Off Busan The First U.S. Ban on BGP Peering and Routing: U.S. Prohibits RETN Over Security Risks Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan Vietnam–Thailand–Singapore (VTS) Consortium Inks Commercial and Construction Contracts Exclusive: How IPS, Inc. Engineered a Zero-Net-CapEx Subsea Trunk Play on Candle—and Replicates Keppel’s Bifrost Blueprint",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+        "keyword": "cross_source",
+        "published_date": "2011-03-18",
+        "queue_id": "8a3d45e6eef191897135c5d4706b33ed",
+        "source": "Google News",
+        "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+      },
+      "extracted": {
+        "accident_location": "between the Qatari island of Haloul and the UAE island of Das",
+        "accident_type": "Cut",
+        "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+        "cable_name": "DOHA-HALOUL",
+        "occurrence_date": "2008-02-03",
+        "occurrence_date_evidence": "February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das.",
+        "original_text": "February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE.",
+        "original_text_zh": "2008年2月3日，卡塔尔哈卢尔岛和阿联酋达斯岛之间的DOHA-HALOUL海底电缆被切断。DOHA-HALOUL是连接卡塔尔和阿拉伯联合酋长国的电缆。这成为5天内第四条受损的电缆。问题据称与卡塔尔哈卢尔岛和阿联酋奥马斯达斯岛之间的电力系统海底电缆切断有关。",
+        "reason": "problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE",
+        "repair_date": null
+      }
+    },
+    "reason": "problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "DOHA-HALOUL",
+    "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+    "updated_at": "2026-12-04T01:22:35+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
+  },
+  {
     "TrustWorthy": "Mentioned",
     "accident_location": "Oregon cable route",
     "accident_type": "Limit",
@@ -26316,30 +26799,88 @@
     "verification_status": "imported"
   },
   {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman",
+    "accident_type": "Cut",
+    "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+    "cable_name": "FALCON",
+    "created_at": "2026-12-04T01:22:35+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "duplicate_count": 2,
+    "event_uid": "evt_8ae0c00c7334df3509aa",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
+    "normalized_cable_id": "FALCON",
+    "occurrence_date": "2008-02-01",
+    "original_text": "February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman.",
+    "original_text_zh": "2008年2月1日，迪拜海岸56公里处连接迪拜和阿曼的FALCON电缆被切断。",
+    "published_date": "2011-03-18",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean Details By Webmaster Webmaster Category: News 18 March 2011 In January-February 2008, multiple submarine cable cuts occured in the Persian Gulf and the Mediterranean regions. The cable cuts caused internet disruptions and slowdowns, affecting at least 60 million users in India, 12 million in Pakistan, six million in Egypt and 4.7 million in Saudi Arabia. The cable cuts called into doubt the safety of the undersea portion of the Internet cable system. The list of cable cuts are belows: January 23, 2008, FALCON submarine cable cut in the Persian Gulf January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt. January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. January 30, 2008, SEA-ME-WE 4 submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman. February 1, 2008, FALCON submarine cable cut between the Suez and Sri Lanka. February 1, 2008, FALCON , the second cut outside of Bandar Abbas, Iran. \"FALCON Segment 7a - Fault 1st February between BND (Bandar Abbas, Iran) and KWI (Kuwait), we are waiting for ship to go out and it maybe fixed before going out the fault on 7b - to be confirmed. \" February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE. February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia View The 2008 Submarine Cable Cuts in a larger map Click here for a complete story about the 2008 Sumbarine Cable Cuts Latest Articles Stavian Hightech Receives Submarine Cable License for Vietnam’s First Privately Owned International System (MViSTA) Megaport Extends into SASE with US$84M Aryaka Networks Acquisition: Valuation, Financial Analysis & Strategic Synergies LS Marine Solution and SK Broadband Strengthen SJC2 Submarine Cable Emergency Repairs Off Busan The First U.S. Ban on BGP Peering and Routing: U.S. Prohibits RETN Over Security Risks Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan Vietnam–Thailand–Singapore (VTS) Consortium Inks Commercial and Construction Contracts Exclusive: How IPS, Inc. Engineered a Zero-Net-CapEx Subsea Trunk Play on Candle—and Replicates Keppel’s Bifrost Blueprint",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+        "keyword": "cross_source",
+        "published_date": "2011-03-18",
+        "queue_id": "8a3d45e6eef191897135c5d4706b33ed",
+        "source": "Google News",
+        "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+      },
+      "extracted": {
+        "accident_location": "56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman",
+        "accident_type": "Cut",
+        "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+        "cable_name": "FALCON",
+        "occurrence_date": "2008-02-01",
+        "occurrence_date_evidence": "February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman.",
+        "original_text": "February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman.",
+        "original_text_zh": "2008年2月1日，迪拜海岸56公里处连接迪拜和阿曼的FALCON电缆被切断。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FALCON",
+    "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+    "updated_at": "2026-12-04T01:22:35+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
+  },
+  {
     "TrustWorthy": "imported",
     "accident_location": "Mediterranean Sea",
     "accident_type": "Fluctuate",
     "affected_area": "Middle East, Indian subcontinent",
     "cable_name": "Sea-Me-We4(SMW-4)",
     "created_at": "2026-07-07T12:58:06+00:00",
-    "discovered_url": "",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "duplicate_count": 2,
     "event_uid": "evt_074c76984968ce93e8c6",
-    "evidence_urls": [],
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
     "normalized_cable_id": "seamewe-4",
     "occurrence_date": "2008-01-30",
-    "original_text": "",
-    "original_text_zh": "",
+    "original_text": "January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt.",
+    "original_text_zh": "2008年1月30日，埃及亚历山大海岸12公里处的SEA-ME-WE 4海底电缆被切断。",
     "published_date": "2008-02-03",
     "raw_data": {},
     "reason": "Damage from ship's anchor near Alexandria",
     "repair_date": "2008-12-29",
     "source": "history",
     "sources": [
+      "Google News",
       "history"
     ],
     "submarine_name": "Sea-Me-We4(SMW-4)",
     "title": "./wiki/fibre-optic-link-around-the-globe.txt",
-    "updated_at": "2026-10-13T08:57:51+00:00",
+    "updated_at": "2026-12-04T01:22:35+00:00",
     "url": "./wiki/fibre-optic-link-around-the-globe.txt",
     "verification_status": "imported"
   },
@@ -26370,6 +26911,112 @@
     "updated_at": "2026-10-13T08:57:51+00:00",
     "url": "./wiki/fibre-optic-link-around-the-globe.txt",
     "verification_status": "imported"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "8.3km off the Coast of Alexandria, Egypt",
+    "accident_type": "Cut",
+    "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+    "cable_name": "FLAG Europe-Asia (FEA)",
+    "created_at": "2026-12-04T01:22:35+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "event_uid": "evt_c387bc5d77f5d15edfd1",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
+    "normalized_cable_id": "FLAG EUROPE-ASIA (FEA)",
+    "occurrence_date": "2008-01-30",
+    "original_text": "January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt.",
+    "original_text_zh": "2008年1月30日，埃及亚历山大海岸8.3公里处的FLAG Europe-Asia (FEA)海底电缆被切断。",
+    "published_date": "2011-03-18",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean Details By Webmaster Webmaster Category: News 18 March 2011 In January-February 2008, multiple submarine cable cuts occured in the Persian Gulf and the Mediterranean regions. The cable cuts caused internet disruptions and slowdowns, affecting at least 60 million users in India, 12 million in Pakistan, six million in Egypt and 4.7 million in Saudi Arabia. The cable cuts called into doubt the safety of the undersea portion of the Internet cable system. The list of cable cuts are belows: January 23, 2008, FALCON submarine cable cut in the Persian Gulf January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt. January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. January 30, 2008, SEA-ME-WE 4 submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman. February 1, 2008, FALCON submarine cable cut between the Suez and Sri Lanka. February 1, 2008, FALCON , the second cut outside of Bandar Abbas, Iran. \"FALCON Segment 7a - Fault 1st February between BND (Bandar Abbas, Iran) and KWI (Kuwait), we are waiting for ship to go out and it maybe fixed before going out the fault on 7b - to be confirmed. \" February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE. February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia View The 2008 Submarine Cable Cuts in a larger map Click here for a complete story about the 2008 Sumbarine Cable Cuts Latest Articles Stavian Hightech Receives Submarine Cable License for Vietnam’s First Privately Owned International System (MViSTA) Megaport Extends into SASE with US$84M Aryaka Networks Acquisition: Valuation, Financial Analysis & Strategic Synergies LS Marine Solution and SK Broadband Strengthen SJC2 Submarine Cable Emergency Repairs Off Busan The First U.S. Ban on BGP Peering and Routing: U.S. Prohibits RETN Over Security Risks Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan Vietnam–Thailand–Singapore (VTS) Consortium Inks Commercial and Construction Contracts Exclusive: How IPS, Inc. Engineered a Zero-Net-CapEx Subsea Trunk Play on Candle—and Replicates Keppel’s Bifrost Blueprint",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+        "keyword": "cross_source",
+        "published_date": "2011-03-18",
+        "queue_id": "8a3d45e6eef191897135c5d4706b33ed",
+        "source": "Google News",
+        "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+      },
+      "extracted": {
+        "accident_location": "8.3km off the Coast of Alexandria, Egypt",
+        "accident_type": "Cut",
+        "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+        "cable_name": "FLAG Europe-Asia (FEA)",
+        "occurrence_date": "2008-01-30",
+        "occurrence_date_evidence": "January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt.",
+        "original_text": "January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt.",
+        "original_text_zh": "2008年1月30日，埃及亚历山大海岸8.3公里处的FLAG Europe-Asia (FEA)海底电缆被切断。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FLAG Europe-Asia (FEA)",
+    "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+    "updated_at": "2026-12-04T01:22:35+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Persian Gulf",
+    "accident_type": "Cut",
+    "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+    "cable_name": "FALCON",
+    "created_at": "2026-12-04T01:22:35+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "event_uid": "evt_84eab56ab976597cb497",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+    ],
+    "normalized_cable_id": "FALCON",
+    "occurrence_date": "2008-01-23",
+    "original_text": "January 23, 2008, FALCON submarine cable cut in the Persian Gulf",
+    "original_text_zh": "2008年1月23日，波斯湾的FALCON海底电缆被切断。",
+    "published_date": "2011-03-18",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean Details By Webmaster Webmaster Category: News 18 March 2011 In January-February 2008, multiple submarine cable cuts occured in the Persian Gulf and the Mediterranean regions. The cable cuts caused internet disruptions and slowdowns, affecting at least 60 million users in India, 12 million in Pakistan, six million in Egypt and 4.7 million in Saudi Arabia. The cable cuts called into doubt the safety of the undersea portion of the Internet cable system. The list of cable cuts are belows: January 23, 2008, FALCON submarine cable cut in the Persian Gulf January 30, 2008, SEA-ME-WE 4 submarine cable cut at 12km of the Coast of Alexandria, Egypt. January 30, 2008, FLAG Europe-Asia ( FEA ) submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. January 30, 2008, SEA-ME-WE 4 submarine cable cut at 8.3km off the Coast of Alexandria, Egypt. February 1, 2008, FALCON submarine cable cut at 56km off the coast of Dubai on the stretch of FALCON that connects Dubai to Oman. February 1, 2008, FALCON submarine cable cut between the Suez and Sri Lanka. February 1, 2008, FALCON , the second cut outside of Bandar Abbas, Iran. \"FALCON Segment 7a - Fault 1st February between BND (Bandar Abbas, Iran) and KWI (Kuwait), we are waiting for ship to go out and it maybe fixed before going out the fault on 7b - to be confirmed. \" February 3, 2008 , DOHA-HALOUL submarine cable cut between the Qatari island of Haloul and the UAE island of Das. DOHA-HALOUL is a cable connecting Qatar to the United Arab Emirates. It became the fourth cable to be damaged in 5 days. The problem is said to be related to the power system submarine cable cut between Haloul Island, Qatar and Omas Das Island, UAE. February 5, 2008, FLAG Europe-Asia ( FEA cut at 28km outside of Penang, Malaysia View The 2008 Submarine Cable Cuts in a larger map Click here for a complete story about the 2008 Sumbarine Cable Cuts Latest Articles Stavian Hightech Receives Submarine Cable License for Vietnam’s First Privately Owned International System (MViSTA) Megaport Extends into SASE with US$84M Aryaka Networks Acquisition: Valuation, Financial Analysis & Strategic Synergies LS Marine Solution and SK Broadband Strengthen SJC2 Submarine Cable Emergency Repairs Off Busan The First U.S. Ban on BGP Peering and Routing: U.S. Prohibits RETN Over Security Risks Telecom Egypt Advances Egypt’s Eastern Digital Corridor with Sharm El Sheikh–Taba Subsea Cable EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan Vietnam–Thailand–Singapore (VTS) Consortium Inks Commercial and Construction Contracts Exclusive: How IPS, Inc. Engineered a Zero-Net-CapEx Subsea Trunk Play on Candle—and Replicates Keppel’s Bifrost Blueprint",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+        "keyword": "cross_source",
+        "published_date": "2011-03-18",
+        "queue_id": "8a3d45e6eef191897135c5d4706b33ed",
+        "source": "Google News",
+        "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008"
+      },
+      "extracted": {
+        "accident_location": "Persian Gulf",
+        "accident_type": "Cut",
+        "affected_area": "India, Pakistan, Egypt, Saudi Arabia",
+        "cable_name": "FALCON",
+        "occurrence_date": "2008-01-23",
+        "occurrence_date_evidence": "January 23, 2008, FALCON submarine cable cut in the Persian Gulf",
+        "original_text": "January 23, 2008, FALCON submarine cable cut in the Persian Gulf",
+        "original_text_zh": "2008年1月23日，波斯湾的FALCON海底电缆被切断。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FALCON",
+    "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
+    "updated_at": "2026-12-04T01:22:35+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
   },
   {
     "TrustWorthy": "imported",
