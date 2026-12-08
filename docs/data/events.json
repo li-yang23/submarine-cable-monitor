@@ -1,6 +1,435 @@
 [
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "around 11 kilometres off Pakistan's coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SMW5",
+    "created_at": "2026-12-08T02:26:00+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWZIM1VXdXdmUEdmZzBXY1UwQlVpZWNvSXNPR2FKTmZyWmowUEhDN0ZPbGVYb0l2dGtxY3AzR1hXVnRXQm9ZdUI1TjBFOXJVYlJHcEI2MlBkLTNZak4xQkpFeVNobEFnM1BwOS1fcDE4SEFuQVpLdFNudHpKTzhCaUM3V1NKdkhQWFpERHR6T0RuUDRFT3pRQlhlSGVEZGtrWEJUajZR?oc=5",
+    "duplicate_count": 1,
+    "event_uid": "evt_d5143af01db0f9864ff1",
+    "evidence_urls": [
+      "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+      "https://www.thenews.pk/story/1453091-pta-announces-maintenance-of-tw1-undersea-cable-from-december-8-to-19"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "Another disruption was reported in November when a fault developed in the South East Asia-Middle East-West Europe 5 (SMW5) cable system, around 11 kilometres off Pakistan's coast. On November 28, the PTA announced that the fault had been repaired and internet connectivity across the country had returned to normal.",
+    "original_text_zh": "11月，另一个中断发生在距离巴基斯坦海岸约11公里的东南亚-中东-西欧5（SMW5）电缆系统中。11月28日，PTA宣布故障已修复，全国互联网连接恢复正常。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "Home latest pakistan world sports showbiz entertainment Royal business health Sci-Tech Food Fact Check Sci-Tech Videos shows Watch Sci-tech TW1 undersea cable maintenance announced as Pakistan faces internet disruptions PTA says that additional capacity arranged through alternative international links to maintain internet availability By Web Desk | Published December 08, 2026 The C-Lion1 submarine telecommunications cable is being laid to the bottom of the Baltic Sea by the cable ship Ile de Brehat on the shore of Helsinki, Finland, on October 12, 2015. — Reuters PTA says it will monitor network operations throughout maintenance. PEACE cable repair expected to be completed by December 10. Recent faults affected internet services across Pakistan. ISLAMABAD: Pakistan's internet infrastructure is set for another round of undersea cable maintenance, with the Pakistan Telecommunication Authority (PTA) announcing scheduled work on the TW1 system from December 8 to 19. The cable, operated by Transworld Associates (TWA), will undergo maintenance over the 12 days, the regulator said on Monday. To minimise the impact on connectivity, TWA has arranged additional capacity through alternative international links to maintain the availability of internet services during the work, according to the PTA. \"The maintenance work is being carried out in coordination with relevant stakeholders and international partners to ensure efficient execution and maintain smooth network operations,\" the authority said. It added that it would remain in contact with relevant operators and monitor the situation throughout the maintenance period to help ensure uninterrupted services. The announcement comes as Pakistan has experienced intermittent internet disruptions in recent weeks following faults in several international submarine cable systems. Last week, the PTA reported repair work on a \"shunt fault\" affecting the Pakistan and East Africa Connecting Europe (PEACE) undersea cable, with the maintenance expected to be completed by December 10. Another disruption was reported in November when a fault developed in the South East Asia-Middle East-West Europe 5 (SMW5) cable system, around 11 kilometres off Pakistan's coast. On November 28, the PTA announced that the fault had been repaired and internet connectivity across the country had returned to normal. Pakistan relies on several international submarine cable systems for its internet connectivity. These include Asia-Africa-Europe 1 (AAE-1), South East Asia-Middle East-West Europe 4 (SMW4) and India-Middle East-Western Europe (IMEWE), operated by Pakistan Telecommunication Company Limited (PTCL). Other systems serving the country include South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW1). Make us preferred on Google Brazil scientists map world's largest tropical marine forest off its coast US NSA weighing restrictions on AI-powered cryptography work AI can be new beginning for science, say Nobel medicine laureates UK spy chief urges collective action over AI 'peril' Google, Mozilla move to ditch widely used cryptographic standard after NSA warning Trump backs Nvidia's Jensen Huang despite bipartisan grilling Anthropic's AI advances raise fears over future of online encryption Nvidia's top lawyer faces Congress after CEO shifts scrutiny onto him OpenAI models crack 'hardest' UK cybersecurity test China 'tested new space weapon' in orbit in October Dubai to launch WhatsApp visa renewal service, promising one-minute processing PTA reports fresh submarine cable fault, repair work to last until Dec 10",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWZIM1VXdXdmUEdmZzBXY1UwQlVpZWNvSXNPR2FKTmZyWmowUEhDN0ZPbGVYb0l2dGtxY3AzR1hXVnRXQm9ZdUI1TjBFOXJVYlJHcEI2MlBkLTNZak4xQkpFeVNobEFnM1BwOS1fcDE4SEFuQVpLdFNudHpKTzhCaUM3V1NKdkhQWFpERHR6T0RuUDRFT3pRQlhlSGVEZGtrWEJUajZR?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-08",
+        "queue_id": "3eade1351d4ebd23272209edab4069e5",
+        "source": "Google News",
+        "title": "TW1 undersea cable maintenance announced as Pakistan faces internet disruptions",
+        "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions"
+      },
+      "extracted": {
+        "accident_location": "around 11 kilometres off Pakistan's coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SMW5",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Another disruption was reported in November when a fault developed in the South East Asia-Middle East-West Europe 5 (SMW5) cable system, around 11 kilometres off Pakistan's coast. On November 28, the PTA announced that the fault had been repaired and internet connectivity across the country had returned to normal.",
+        "original_text_zh": "11月，另一个中断发生在距离巴基斯坦海岸约11公里的东南亚-中东-西欧5（SMW5）电缆系统中。11月28日，PTA宣布故障已修复，全国互联网连接恢复正常。",
+        "reason": "fault developed",
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "fault developed",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "TW1 undersea cable maintenance announced as Pakistan faces internet disruptions",
+    "updated_at": "2026-12-08T02:26:24+00:00",
+    "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Maintenance",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T02:26:24+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3Z5eXNHZjhWdkpNcUFNLW8xbEc3Y2FmWlpweUdEZ09NZFNvQ1NJalpPNGZDMkN2NERNUUxuTXpUZWxsd0hDaDR2Mlo5MkR6eEx1TmxXNUdyS2pSV2FqZWV1bXJqeDMxV3RnZjRUY0djM0RJU21QaFJ0dGtEWGRHSHlJRXpISk1CSXlmby05ZndVcEl5bGRSeVkyRVhUNGJPdVNWZldMaUNKQQ?oc=5",
+    "duplicate_count": 2,
+    "event_uid": "evt_8c87a3a0b8e766b3e58a",
+    "evidence_urls": [
+      "https://english.aaj.tv/news/330483837/pta-announces-tw1-submarine-cable-maintenance-from-dec-8-to-19",
+      "https://minutemirror.com.pk/pta-announces-undersea-cable-maintenance-from-december-8-670743/",
+      "https://www.thenews.pk/story/1453091-pta-announces-maintenance-of-tw1-undersea-cable-from-december-8-to-19"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "Last week, the PTA reported repair work on a \"shunt fault\" affecting the Pakistan and East Africa Connecting Europe (PEACE) undersea cable, with the maintenance expected to be completed by December 10.",
+    "original_text_zh": "上周，PTA报告了对巴基斯坦和东非连接欧洲（PEACE）海底电缆的“分流故障”进行维修工作，预计维护将在12月10日完成。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "Just In Pakistan Opinion World Business Sports Tech Life & Style Health Today's Paper e-paper Tue December 08, 2026 Magazines TNS Instep Money Matters YOU US PTA announces maintenance of TW1 undersea cable from December 8 to 19 Additional capacity arranged through alternative international links to maintain internet availability, says PTA Tech By Web Desk December 08, 2026 The C-Lion1 submarine telecommunications cable is being laid to the bottom of the Baltic Sea by the cable ship Ile de Brehat off the shore of Helsinki, Finland, on October 12, 2015. — Reuters ISLAMABAD: Pakistan's internet infrastructure is set for another round of undersea cable maintenance, with the Pakistan Telecommunication Authority (PTA) announcing scheduled work on the TW1 system from December 8 to 19. The cable, operated by Transworld Associates (TWA), will undergo maintenance over the 12 days, the regulator said on Monday. To minimise the impact on connectivity, TWA has arranged additional capacity through alternative international links to maintain the availability of internet services during the work, according to the PTA. \"The maintenance work is being carried out in coordination with relevant stakeholders and international partners to ensure efficient execution and maintain smooth network operations,\" the authority said. It added that it would remain in contact with relevant operators and monitor the situation throughout the maintenance period to help ensure uninterrupted services. The announcement comes as Pakistan has experienced intermittent internet disruptions in recent weeks following faults in several international submarine cable systems. Last week, the PTA reported repair work on a \"shunt fault\" affecting the Pakistan and East Africa Connecting Europe (PEACE) undersea cable, with the maintenance expected to be completed by December 10. Another disruption was reported in November when a fault developed in the South East Asia-Middle East-West Europe 5 (SMW5) cable system, around 11 kilometres off Pakistan's coast. On November 28, the PTA announced that the fault had been repaired and internet connectivity across the country had returned to normal. Pakistan relies on several international submarine cable systems for its internet connectivity. These include Asia-Africa-Europe 1 (AAE-1), South East Asia-Middle East-West Europe 4 (SMW4) and India-Middle East-Western Europe (IMEWE), operated by Pakistan Telecommunication Company Limited (PTCL). Other systems serving the country include South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW1). Hackers inject malicious code into websites of Zoom, HSBC, CNN, and IKEA Jensen Huang's return to Nvidia gains strong Trump, Musk backing; reinstatement unlikely Microsoft denies any link between its global service outage, US aviation shutdown Nvidia seeks UK chipmaker Arm's boss to fill leadership vacuum after Huang's exit OpenAI staff warned of security vulnerabilities long before spy device discovery, say sources Hackers strike supermarket refrigeration systems across Europe, triggering food losses Pakistan issues high alert over WhatsApp phishing, malware threats New Mexico judge orders Meta to pay $25bn over misleading Facebook users Govt websites go dark after AI-discovered flaw sparks security scramble Starlink slowdown disrupted Ukraine's attack and air defence drones: report Pakistan’s first astronaut to embark on space journey next month: minister Google boosts news links in AI search results as publishers warn of falling traffic",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3Z5eXNHZjhWdkpNcUFNLW8xbEc3Y2FmWlpweUdEZ09NZFNvQ1NJalpPNGZDMkN2NERNUUxuTXpUZWxsd0hDaDR2Mlo5MkR6eEx1TmxXNUdyS2pSV2FqZWV1bXJqeDMxV3RnZjRUY0djM0RJU21QaFJ0dGtEWGRHSHlJRXpISk1CSXlmby05ZndVcEl5bGRSeVkyRVhUNGJPdVNWZldMaUNKQQ?oc=5",
+        "keyword": "submarine cable outage",
+        "published_date": "2026-12-08",
+        "queue_id": "8284e41ad6fca0a37ba140c32c50bcab",
+        "source": "Google News",
+        "title": "PTA announces maintenance of TW1 undersea cable from December 8 to 19",
+        "url": "https://www.thenews.pk/story/1453091-pta-announces-maintenance-of-tw1-undersea-cable-from-december-8-to-19"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "Last week, the PTA reported repair work on a \"shunt fault\" affecting the Pakistan and East Africa Connecting Europe (PEACE) undersea cable, with the maintenance expected to be completed by December 10.",
+        "original_text_zh": "上周，PTA报告了对巴基斯坦和东非连接欧洲（PEACE）海底电缆的“分流故障”进行维修工作，预计维护将在12月10日完成。",
+        "reason": "shunt fault",
+        "repair_date": "2026-12-10"
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": "2026-12-10",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA announces maintenance of TW1 undersea cable from December 8 to 19",
+    "updated_at": "2026-12-08T02:27:03+00:00",
+    "url": "https://www.thenews.pk/story/1453091-pta-announces-maintenance-of-tw1-undersea-cable-from-december-8-to-19",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Maintenance",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T02:25:33+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
+    "event_uid": "evt_a6b696f1a36e98e58be0",
+    "evidence_urls": [
+      "https://www.dawn.com/news/2049670"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "Last week, the PTA also announced that work was being carried out to repair a “shunt fault” on the Pak­istan and East Africa Connecting Europe (PEACE) undersea cable, with maintenance expected to be completed by Dec 10.",
+    "original_text_zh": "上周，巴基斯坦电信管理局还宣布，正在对巴基斯坦和东非连接欧洲（PEACE）海底电缆进行“旁路故障”修复工作，预计维护将在12月10日前完成。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "PTA announces maintenance of undersea internet cable system from Dec 8 News Desk Published December 7, 2026 Updated December 7, 2026 08:00pm Email Story Your Name * Recipient Email * Send Email Cancel 0 An internet cable is seen at a server room in this picture illustration taken in Warsaw on January 24, 2012. — Reuters Listen to article 1x 1.2x 1.5x comments Join our Whatsapp Channel The Pakistan Telecommunication Authority (PTA) on Monday said that maintenance work was planned on the TW1 undersea cable system, operated by Transworld Associates (TWA), from Dec 8. The maintenance activity was expected to continue until Dec 19, the PTA statement said. While it did not explicitly mention any potential disruption to internet services during the maintenance activity, it said TWA had arranged additional capacity through alternative international links to ensure internet service availability during the maintenance period. “The maintenance work is being carried out in coordination with relevant stakeholders and international partners to ensure efficient execution and maintain smooth network operations,” the statement said, adding that the PTA would coordinate with the relevant operators and monitor the situation throughout the maintenance period to facilitate service continuity. Internet services in Pakistan have been intermittently affected by faults in submarine cables since last month. Last week, the PTA also announced that work was being carried out to repair a “shunt fault” on the Pak­istan and East Africa Connecting Europe (PEACE) undersea cable, with maintenance expected to be completed by Dec 10. In November, a fault had also been reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, approximately 11 kilometres from Pakistan’s coast. On Nov 28, the PTA said the fault had been fixed and internet services across the country had returned to normal. Pakistan has several undersea internet cable systems: Asia-Africa-Europe 1 ( AAE-1 ), South East Asia-Middle East-West Europe 4 (SMW4) and India-Middle East-Western Europe (IMEWE), operated by PTCL; and South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW-1).",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "9843ce9c99913e1849f2e9afbd19180a",
+        "source": "Google News",
+        "title": "PTA announces maintenance of undersea internet cable system from Dec 8 - Tech - DAWN.COM",
+        "url": "https://www.dawn.com/news/2049670"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "Last week, the PTA also announced that work was being carried out to repair a “shunt fault” on the Pak­istan and East Africa Connecting Europe (PEACE) undersea cable, with maintenance expected to be completed by Dec 10.",
+        "original_text_zh": "上周，巴基斯坦电信管理局还宣布，正在对巴基斯坦和东非连接欧洲（PEACE）海底电缆进行“旁路故障”修复工作，预计维护将在12月10日前完成。",
+        "reason": "shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "PTA announces maintenance of undersea internet cable system from Dec 8 - Tech - DAWN.COM",
+    "updated_at": "2026-12-08T02:25:33+00:00",
+    "url": "https://www.dawn.com/news/2049670",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "approximately 11 kilometres from Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-12-08T02:25:33+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
+    "event_uid": "evt_73418b01fa5e174f68ca",
+    "evidence_urls": [
+      "https://www.dawn.com/news/2049670"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "In November, a fault had also been reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, approximately 11 kilometres from Pakistan’s coast. On Nov 28, the PTA said the fault had been fixed and internet services across the country had returned to normal.",
+    "original_text_zh": "11月，距离巴基斯坦海岸约11公里的SEA-ME-WE 5（SMW5）国际海底电缆系统也报告了故障。11月28日，巴基斯坦电信管理局表示，故障已修复，全国互联网服务恢复正常。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "PTA announces maintenance of undersea internet cable system from Dec 8 News Desk Published December 7, 2026 Updated December 7, 2026 08:00pm Email Story Your Name * Recipient Email * Send Email Cancel 0 An internet cable is seen at a server room in this picture illustration taken in Warsaw on January 24, 2012. — Reuters Listen to article 1x 1.2x 1.5x comments Join our Whatsapp Channel The Pakistan Telecommunication Authority (PTA) on Monday said that maintenance work was planned on the TW1 undersea cable system, operated by Transworld Associates (TWA), from Dec 8. The maintenance activity was expected to continue until Dec 19, the PTA statement said. While it did not explicitly mention any potential disruption to internet services during the maintenance activity, it said TWA had arranged additional capacity through alternative international links to ensure internet service availability during the maintenance period. “The maintenance work is being carried out in coordination with relevant stakeholders and international partners to ensure efficient execution and maintain smooth network operations,” the statement said, adding that the PTA would coordinate with the relevant operators and monitor the situation throughout the maintenance period to facilitate service continuity. Internet services in Pakistan have been intermittently affected by faults in submarine cables since last month. Last week, the PTA also announced that work was being carried out to repair a “shunt fault” on the Pak­istan and East Africa Connecting Europe (PEACE) undersea cable, with maintenance expected to be completed by Dec 10. In November, a fault had also been reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, approximately 11 kilometres from Pakistan’s coast. On Nov 28, the PTA said the fault had been fixed and internet services across the country had returned to normal. Pakistan has several undersea internet cable systems: Asia-Africa-Europe 1 ( AAE-1 ), South East Asia-Middle East-West Europe 4 (SMW4) and India-Middle East-Western Europe (IMEWE), operated by PTCL; and South-East Asia-Middle East-Western Europe 6 (SEA-ME-WE 6), South East Asia-Middle East-West Europe 5 (SMW5) and Transworld Associates 1 (TW-1).",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "9843ce9c99913e1849f2e9afbd19180a",
+        "source": "Google News",
+        "title": "PTA announces maintenance of undersea internet cable system from Dec 8 - Tech - DAWN.COM",
+        "url": "https://www.dawn.com/news/2049670"
+      },
+      "extracted": {
+        "accident_location": "approximately 11 kilometres from Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "In November, a fault had also been reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, approximately 11 kilometres from Pakistan’s coast. On Nov 28, the PTA said the fault had been fixed and internet services across the country had returned to normal.",
+        "original_text_zh": "11月，距离巴基斯坦海岸约11公里的SEA-ME-WE 5（SMW5）国际海底电缆系统也报告了故障。11月28日，巴基斯坦电信管理局表示，故障已修复，全国互联网服务恢复正常。",
+        "reason": "fault",
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "fault",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "PTA announces maintenance of undersea internet cable system from Dec 8 - Tech - DAWN.COM",
+    "updated_at": "2026-12-08T02:25:33+00:00",
+    "url": "https://www.dawn.com/news/2049670",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "about 11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-12-08T02:26:44+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVdCM2Vrbm02bFJvd1lKUGNaRy1oeU1pNjBCQlZDbFZLaTRBd0VveTlSNHk4UTd4c1Y4LWw0d2Q0YzZYd3Jnc2RVMlRPajNSSWRnTGlzbFM5RV9FalJXRnRMbUZ4d0dzVzNWRXhvOEphVFBDY0E2SU16VU1DenQySG43ZzVOWlhKbDNGbkVKT0Nuemt3V3VLYzJqbUVNR0ZyZ0HSAVNBVV95cUxONDJGTWNDU0ZMMEtqc01RcXd1dTlyNHlmeEJyWFVaOUI4a3dIWEdDaGFvYmZYc0FzOE5DOE92NFh6Y2Q5cFpyaUcwUUMwSDZQYmFBMA?oc=5",
+    "event_uid": "evt_e10d860646a9373ae6a3",
+    "evidence_urls": [
+      "https://english.aaj.tv/news/330483837/pta-announces-tw1-submarine-cable-maintenance-from-dec-8-to-19"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "In November, a fault was also reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, about 11 kilometres off Pakistan’s coast. The PTA announced on November 28 that the fault had been repaired and internet services had returned to normal.",
+    "original_text_zh": "11 月，据报道，距离巴基斯坦海岸约 11 公里的 SEA-ME-WE 5（SMW5）国际海底电缆系统出现故障。PTA 于 11 月 28 日宣布故障已修复，互联网服务已恢复正常。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "Pakistan PTA announces TW1 submarine cable maintenance from Dec 8 to 19 Published 07 Dec, 2026 09:57pm 2 min read Web Desk Published 07 Dec, 2026 09:57pm 2 min read Web Desk Araghchi says ball is in US court over Strait of Hormuz Petition filed seeking Bushra Bibi’s transfer to hospital Pakistan reports no cases of new Covid subvariant PJ.2.1 The Pakistan Telecommunication Authority (PTA) on Monday announced scheduled maintenance of the TW1 international submarine cable system from December 8 to 19, 2026, saying additional capacity had been arranged to maintain internet service availability. In a statement, the regulator said Transworld Associates (TWA), which operates the cable system, had secured additional capacity through alternative international links to ensure maximum possible service availability during the maintenance period. “The maintenance work is being carried out in coordination with relevant stakeholders and international partners to ensure efficient execution and maintain smooth network operations,” the PTA said. The regulator did not explicitly warn of internet disruptions but said it would remain in close coordination with relevant operators and continuously monitor the situation to facilitate uninterrupted services. The announcement comes amid a series of submarine cable faults that have affected internet connectivity in Pakistan in recent weeks. Last week, the PTA said repair work was underway on a shunt fault in the Pakistan and East Africa Connecting Europe (PEACE) submarine cable, with maintenance expected to be completed by December 10. In November, a fault was also reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, about 11 kilometres off Pakistan’s coast. The PTA announced on November 28 that the fault had been repaired and internet services had returned to normal. Pakistan relies on several international submarine cable systems for internet connectivity, including AAE-1, SMW4, IMEWE, SMW5, SMW6 and TW1. For the latest news, follow us on Twitter @Aaj_Urdu . We are also on Facebook , Instagram and YouTube . Pakistan PTA Transworld Associates TW1 submarine cable Live TV Popular Riyadh's Faisaliah Tower struck by Houthi drone attack Reko Diq operation completed, over 1,000 rescued Rain, snowfall intensify cold across Pakistan's northern areas Barrick suspends Reko Diq operations after attack US F-16 pilot rescued after jet goes down near Hormuz Gold price in Pakistan jumps Rs14,500 per tola Latest Govt raises petrol price, keeps diesel rate unchanged Naqvi says India’s role in Reko Diq attack ‘very clear’ Shehbaz reaffirms unwavering resolve to counter terrorism Iran nuclear chief says supreme leader has not allowed nuclear talks China strongly condemns Reko Diq attack, backs Pakistan’s anti-terrorism efforts French holdout student protesters risk losing a year as they keep up the struggle",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVdCM2Vrbm02bFJvd1lKUGNaRy1oeU1pNjBCQlZDbFZLaTRBd0VveTlSNHk4UTd4c1Y4LWw0d2Q0YzZYd3Jnc2RVMlRPajNSSWRnTGlzbFM5RV9FalJXRnRMbUZ4d0dzVzNWRXhvOEphVFBDY0E2SU16VU1DenQySG43ZzVOWlhKbDNGbkVKT0Nuemt3V3VLYzJqbUVNR0ZyZ0HSAVNBVV95cUxONDJGTWNDU0ZMMEtqc01RcXd1dTlyNHlmeEJyWFVaOUI4a3dIWEdDaGFvYmZYc0FzOE5DOE92NFh6Y2Q5cFpyaUcwUUMwSDZQYmFBMA?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "ed8222da7fa75f93699278679a1e1c43",
+        "source": "Google News",
+        "title": "Aaj News",
+        "url": "https://english.aaj.tv/news/330483837/pta-announces-tw1-submarine-cable-maintenance-from-dec-8-to-19"
+      },
+      "extracted": {
+        "accident_location": "about 11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "In November",
+        "original_text": "In November, a fault was also reported in the SEA-ME-WE 5 (SMW5) international submarine cable system, about 11 kilometres off Pakistan’s coast. The PTA announced on November 28 that the fault had been repaired and internet services had returned to normal.",
+        "original_text_zh": "11 月，据报道，距离巴基斯坦海岸约 11 公里的 SEA-ME-WE 5（SMW5）国际海底电缆系统出现故障。PTA 于 11 月 28 日宣布故障已修复，互联网服务已恢复正常。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Aaj News",
+    "updated_at": "2026-12-08T02:26:44+00:00",
+    "url": "https://english.aaj.tv/news/330483837/pta-announces-tw1-submarine-cable-maintenance-from-dec-8-to-19",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T02:27:53+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGtMQTlULVhHRm04SEZJODdmX2pnMGZ0Tlljc29zRFlVak1ZSGlfSHhJdmdwVFcwR016RC03UkJaZUVnQUFzTXF0dDZqZVRYSGZpUWpzRDUtZkdHMF85ejNwZFhHTGF0T2pHdTcyOUg0OEo2VnQ3aTI2d2xUMVZMeGtZdERMNlA0Z1M5N0pONXJ4aXJXV0xzR1h4ZV_SAaIBQVVfeXFMTjhRZnJLXzdzbmlNNDFaOS1ZOVV3Ym8tWG1yUW5JTVl5SE9mUGZDVmNDZkFuVWVENHQ5VnJSWG81WEN1clRPTW5rcnczdWNyaHA1eUFUUGE0dERyenc2cmY2aXlfV3BlN1ljNS1iQWhqYmgtVUZFZy01ZTNpVmVYbmFfWjU3Z3gtdDR4eXZTQk1aNm9LMXdJTnBBLUNQblRQSTJB?oc=5",
+    "event_uid": "evt_410ec3b2c803ea4200f2",
+    "evidence_urls": [
+      "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "On December 1, the Pakistan Telecommunication Authority (PTA) announced that repair work had begun on the Pakistan and East Africa Connecting Europe (PEACE) submarine cable to address an electrical fault. The repair work is expected to continue until December 10, with additional capacity arranged on alternative submarine cable systems to minimize service disruptions.",
+    "original_text_zh": "12月1日，巴基斯坦电信管理局（PTA）宣布已开始对巴基斯坦和东非连接欧洲（PEACE）海底电缆进行修复工作，以解决电气故障。修复工作预计将持续到12月10日，并已安排在替代海底电缆系统上增加容量，以尽量减少服务中断。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "A major internet service provider (ISP) in Pakistan has started emailing its customers about potential internet slowdowns due to scheduled repairs on one of its submarine cable systems. The Pakistan Telecommunication Authority (PTA) has informed consumers about planned maintenance activities on the TW1 international submarine cable system, starting December 8, 2026. According to the email, the repair work will take place from December 8 to 19, 2026. The company said the planned maintenance aims to ensure the continued reliability, stability, and quality of its internet services. During this period, customers may experience slower internet speeds when accessing social media platforms and video streaming applications, particularly during evening hours. PTA will remain in coordination with relevant operators and monitor the situation throughout the maintenance period to facilitate service continuity. The company apologized for any inconvenience and thanked customers for their patience. ALSO READ Pakistani Researcher Uses AI to Protect Hospitals, Schools and Homes From Hackers With 97% Accuracy Recent Submarine Cable Faults The latest maintenance notice comes amid recurring submarine cable faults that have affected internet connectivity in Pakistan throughout 2026. On December 1, the Pakistan Telecommunication Authority (PTA) announced that repair work had begun on the Pakistan and East Africa Connecting Europe (PEACE) submarine cable to address an electrical fault. The repair work is expected to continue until December 10, with additional capacity arranged on alternative submarine cable systems to minimize service disruptions. Earlier, on November 18, the PTA reported a fault in the Southeast Asia-Middle East-Western Europe 5 (SMW5) submarine cable system, approximately 11 kilometers off Pakistan’s coast. The fault resulted in connectivity issues and degraded internet service quality for some users. Authorities redirected internet traffic through alternative international links to minimize disruptions. On November 28, the PTA confirmed that the fault had been repaired and internet services had returned to normal. The same submarine cable also developed a fault on July 1 this year, causing widespread connectivity issues before services were restored on July 3. ALSO READ Here’s When Mobile Services Will Improve Across Pakistan Pakistan’s Internet Infrastructure Pakistan currently relies on seven submarine cable systems for international internet connectivity. These undersea cables carry internet traffic between Pakistan and the rest of the world. Faults and scheduled maintenance can reduce available bandwidth, particularly during peak usage hours, when demand for internet services is higher. Although internet service providers arrange alternative network capacity during such activities, customers may still experience slower speeds. The latest customer notice does not identify the submarine cable scheduled for repairs between December 8 and 19. Stay Connected with ProPakistani Get the latest tech news, telecom insights, and product launches wherever you prefer. Follow on Google Discover Add as a preferred Source on Google Follow on Google News Join WhatsApp See more ProPakistani stories in Google Search and Top Stories. Afaq Wajdan Malik Technology and Automotive Specialist covering the latest cars, smartphones, AI breakthroughs, and... 0 Shares",
+        "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGtMQTlULVhHRm04SEZJODdmX2pnMGZ0Tlljc29zRFlVak1ZSGlfSHhJdmdwVFcwR016RC03UkJaZUVnQUFzTXF0dDZqZVRYSGZpUWpzRDUtZkdHMF85ejNwZFhHTGF0T2pHdTcyOUg0OEo2VnQ3aTI2d2xUMVZMeGtZdERMNlA0Z1M5N0pONXJ4aXJXV0xzR1h4ZV_SAaIBQVVfeXFMTjhRZnJLXzdzbmlNNDFaOS1ZOVV3Ym8tWG1yUW5JTVl5SE9mUGZDVmNDZkFuVWVENHQ5VnJSWG81WEN1clRPTW5rcnczdWNyaHA1eUFUUGE0dERyenc2cmY2aXlfV3BlN1ljNS1iQWhqYmgtVUZFZy01ZTNpVmVYbmFfWjU3Z3gtdDR4eXZTQk1aNm9LMXdJTnBBLUNQblRQSTJB?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "ce311bf15dc1ba43cc29f18a62810dff",
+        "source": "Google News",
+        "title": "Major ISP Warns of Yet Another Internet Slowdown in Pakistan",
+        "url": "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "On December 1, the Pakistan Telecommunication Authority (PTA) announced that repair work had begun on the Pakistan and East Africa Connecting Europe (PEACE) submarine cable to address an electrical fault. The repair work is expected to continue until December 10, with additional capacity arranged on alternative submarine cable systems to minimize service disruptions.",
+        "original_text_zh": "12月1日，巴基斯坦电信管理局（PTA）宣布已开始对巴基斯坦和东非连接欧洲（PEACE）海底电缆进行修复工作，以解决电气故障。修复工作预计将持续到12月10日，并已安排在替代海底电缆系统上增加容量，以尽量减少服务中断。",
+        "reason": "electrical fault",
+        "repair_date": null
+      }
+    },
+    "reason": "electrical fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Major ISP Warns of Yet Another Internet Slowdown in Pakistan",
+    "updated_at": "2026-12-08T02:27:53+00:00",
+    "url": "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-12-08T02:28:27+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3JCSFJkSVpFMjN4ci12RGdDVW5BeGsyVGhaRkZWRTlNTlExZ29saVViYndrMngyeW5iaUpKbGtuR1J3UzdERjB2QV9nTk1qYVBsRVkxSXYyUEwtQXctZXVsbVZEYXp6UmFsY1JBemtXbnJNUS1SSU1QVXBPT1RMV3NHN0todGpBc201TDMybU1qTHMycm8xU2NsYkxvQ1l5U0Jld0hrQ003NnN6QkpWMm5YZTBiZURWSGlZ?oc=5",
+    "event_uid": "evt_af43f8e3393eb6c11198",
+    "evidence_urls": [
+      "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) submarine cable, affecting internet connectivity across the country. Repair work was completed by July 3, after which services returned to normal.",
+    "original_text_zh": "7月1日，SEA-ME-WE 5 (SMW5)海底电缆出现故障，影响了全国范围内的互联网连接。维修工作于7月3日完成，之后服务恢复正常。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks By Web Desk Lahore | Dec 07, 2026 | Updated 5 seconds ago Follow us ISLAMABAD – Pakistan could face another internet slowdown as Pakistan Telecommunication Authority (PTA) prepares for scheduled maintenance of the TW1 international submarine cable from December 8 to December 19, 2026. The latest development raised concerns about internet reliability, as another international cable, PEACE, is undergoing repair work during the same period. The TW1 cable is operated by Transworld Associates (TWA). The maintenance has been scheduled to ensure the cable system’s continued operation. TWA reportedly arranged alternative international bandwidth to minimise disruption, while the PTA will monitor the situation in coordination with relevant operators and international partners. Although the maintenance does not mean internet shutdown, users could experience slower speeds, increased latency and occasional connectivity fluctuations if alternative international routes face additional pressure. Pakistan has already experienced multiple cable-related incidents in 2026. On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) submarine cable, affecting internet connectivity across the country. Repair work was completed by July 3, after which services returned to normal. Internet users in Pakistan may face connectivity issues until December 10 Another fault involving the same cable system was reported on November 18, approximately 11 kilometres off Pakistan’s coastline. The incident caused intermittent connectivity problems as traffic was redirected through alternative international connections. The PTA announced on November 28 that repairs had been completed. Meanwhile, repair work on the PEACE submarine cable was reported on December 1 following an electrical shunt fault. The operation was expected to continue until December 10. This means the PEACE repair period overlaps with the first three days of TW1 maintenance, potentially increasing pressure on alternative international routes. Internet Slowdown Timeline in Pakistan Period Cable Development July 1–3 SMW5 Cable fault and restoration November 18–28 SMW5 Second reported fault and repair December 1–10 PEACE Repair operation December 8–19 TW1 Scheduled maintenance If international bandwidth becomes constrained, users could experience YouTube and Netflix: Buffering or reduced streaming quality. For Facebook, Instagram and TikTok: Slower loading of videos and other content WhatsApp: Possible delays in sending or receiving large media files. International downloads: Reduced download speeds. Online gaming: Higher ping and unstable connections. TW1 maintenance directly concerns Transworld Associates, so networks relying heavily on its international capacity could face greater exposure. Customers of PTCL, StormFiber, Nayatel, Optix and other providers could also experience indirect effects depending on their international routing and backup arrangements. Pakistan has multiple international submarine cable connections, allowing operators to redirect traffic when individual systems undergo maintenance or repairs. However, alternative routes may experience additional congestion if several connections are unavailable or operating with reduced capacity simultaneously. WeChat Web Desk Lahore",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3JCSFJkSVpFMjN4ci12RGdDVW5BeGsyVGhaRkZWRTlNTlExZ29saVViYndrMngyeW5iaUpKbGtuR1J3UzdERjB2QV9nTk1qYVBsRVkxSXYyUEwtQXctZXVsbVZEYXp6UmFsY1JBemtXbnJNUS1SSU1QVXBPT1RMV3NHN0todGpBc201TDMybU1qTHMycm8xU2NsYkxvQ1l5U0Jld0hrQ003NnN6QkpWMm5YZTBiZURWSGlZ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "f15a7a54b001a365fad6ba119bd85dbf",
+        "source": "Google News",
+        "title": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks",
+        "url": "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) submarine cable, affecting internet connectivity across the country.",
+        "original_text": "On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) submarine cable, affecting internet connectivity across the country. Repair work was completed by July 3, after which services returned to normal.",
+        "original_text_zh": "7月1日，SEA-ME-WE 5 (SMW5)海底电缆出现故障，影响了全国范围内的互联网连接。维修工作于7月3日完成，之后服务恢复正常。",
+        "reason": "fault",
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "fault",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks",
+    "updated_at": "2026-12-08T02:28:27+00:00",
+    "url": "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T02:28:27+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3JCSFJkSVpFMjN4ci12RGdDVW5BeGsyVGhaRkZWRTlNTlExZ29saVViYndrMngyeW5iaUpKbGtuR1J3UzdERjB2QV9nTk1qYVBsRVkxSXYyUEwtQXctZXVsbVZEYXp6UmFsY1JBemtXbnJNUS1SSU1QVXBPT1RMV3NHN0todGpBc201TDMybU1qTHMycm8xU2NsYkxvQ1l5U0Jld0hrQ003NnN6QkpWMm5YZTBiZURWSGlZ?oc=5",
+    "event_uid": "evt_cb65eead80fd20251704",
+    "evidence_urls": [
+      "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "Meanwhile, repair work on the PEACE submarine cable was reported on December 1 following an electrical shunt fault. The operation was expected to continue until December 10.",
+    "original_text_zh": "与此同时，PEACE海底电缆因电气分流故障于12月1日开始维修。预计维修工作将持续至12月10日。",
+    "published_date": "2026-12-07",
+    "raw_data": {
+      "article": {
+        "content": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks By Web Desk Lahore | Dec 07, 2026 | Updated 5 seconds ago Follow us ISLAMABAD – Pakistan could face another internet slowdown as Pakistan Telecommunication Authority (PTA) prepares for scheduled maintenance of the TW1 international submarine cable from December 8 to December 19, 2026. The latest development raised concerns about internet reliability, as another international cable, PEACE, is undergoing repair work during the same period. The TW1 cable is operated by Transworld Associates (TWA). The maintenance has been scheduled to ensure the cable system’s continued operation. TWA reportedly arranged alternative international bandwidth to minimise disruption, while the PTA will monitor the situation in coordination with relevant operators and international partners. Although the maintenance does not mean internet shutdown, users could experience slower speeds, increased latency and occasional connectivity fluctuations if alternative international routes face additional pressure. Pakistan has already experienced multiple cable-related incidents in 2026. On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) submarine cable, affecting internet connectivity across the country. Repair work was completed by July 3, after which services returned to normal. Internet users in Pakistan may face connectivity issues until December 10 Another fault involving the same cable system was reported on November 18, approximately 11 kilometres off Pakistan’s coastline. The incident caused intermittent connectivity problems as traffic was redirected through alternative international connections. The PTA announced on November 28 that repairs had been completed. Meanwhile, repair work on the PEACE submarine cable was reported on December 1 following an electrical shunt fault. The operation was expected to continue until December 10. This means the PEACE repair period overlaps with the first three days of TW1 maintenance, potentially increasing pressure on alternative international routes. Internet Slowdown Timeline in Pakistan Period Cable Development July 1–3 SMW5 Cable fault and restoration November 18–28 SMW5 Second reported fault and repair December 1–10 PEACE Repair operation December 8–19 TW1 Scheduled maintenance If international bandwidth becomes constrained, users could experience YouTube and Netflix: Buffering or reduced streaming quality. For Facebook, Instagram and TikTok: Slower loading of videos and other content WhatsApp: Possible delays in sending or receiving large media files. International downloads: Reduced download speeds. Online gaming: Higher ping and unstable connections. TW1 maintenance directly concerns Transworld Associates, so networks relying heavily on its international capacity could face greater exposure. Customers of PTCL, StormFiber, Nayatel, Optix and other providers could also experience indirect effects depending on their international routing and backup arrangements. Pakistan has multiple international submarine cable connections, allowing operators to redirect traffic when individual systems undergo maintenance or repairs. However, alternative routes may experience additional congestion if several connections are unavailable or operating with reduced capacity simultaneously. WeChat Web Desk Lahore",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3JCSFJkSVpFMjN4ci12RGdDVW5BeGsyVGhaRkZWRTlNTlExZ29saVViYndrMngyeW5iaUpKbGtuR1J3UzdERjB2QV9nTk1qYVBsRVkxSXYyUEwtQXctZXVsbVZEYXp6UmFsY1JBemtXbnJNUS1SSU1QVXBPT1RMV3NHN0todGpBc201TDMybU1qTHMycm8xU2NsYkxvQ1l5U0Jld0hrQ003NnN6QkpWMm5YZTBiZURWSGlZ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-07",
+        "queue_id": "f15a7a54b001a365fad6ba119bd85dbf",
+        "source": "Google News",
+        "title": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks",
+        "url": "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": "2026-12-01",
+        "occurrence_date_evidence": "Meanwhile, repair work on the PEACE submarine cable was reported on December 1 following an electrical shunt fault.",
+        "original_text": "Meanwhile, repair work on the PEACE submarine cable was reported on December 1 following an electrical shunt fault. The operation was expected to continue until December 10.",
+        "original_text_zh": "与此同时，PEACE海底电缆因电气分流故障于12月1日开始维修。预计维修工作将持续至12月10日。",
+        "reason": "electrical shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "electrical shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks",
+    "updated_at": "2026-12-08T02:28:27+00:00",
+    "url": "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
@@ -4067,14 +4496,16 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-19T13:35:18+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFAtcTZSaG95Y3dYMFNfdnNHNHNwRXBJel9RczlXYnFMTTcwQUZGLU1JRFdDbC1PNzIzeUlxaGhoRUVwWC1sLUZMSGRyRkJQclEwb3RPZjlHek54OVNldFo3OThWZ2JhZlpiX1JGaTdfLTY5UzlSdTRFdk53Zml4U0c3NDNTY3BFQ2d0YWxsN2g4eEk?oc=5",
-    "duplicate_count": 15,
+    "duplicate_count": 17,
     "event_uid": "evt_6944432b8d7601d044fe",
     "evidence_urls": [
       "https://deeparrival.com/news/pakistan-embassy-london-nadra-suspension-november-2026/",
       "https://enews.hamariweb.com/science-and-technology-news/undersea-cable-fault-disrupts-internet-connectivity-across-pakistan/",
       "https://newsalert.com.pk/pta-fixes-smw5-submarine-cable-fault-internet-restored-pakistan/",
       "https://newztodays.com/internet-outage-disrupts-operations-at-district-accounts-office/",
+      "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
       "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10",
+      "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/",
       "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
       "https://wenewsenglish.com/pakistans-internet-services-return-to-normal/",
       "https://www.bolnews.com/technology/pta-restores-normal-internet-services-across-pakistan",
@@ -4124,7 +4555,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA Shares Fresh Update on Internet Disruption and Submarine Cable Restoration",
-    "updated_at": "2026-12-05T17:22:26+00:00",
+    "updated_at": "2026-12-08T02:28:27+00:00",
     "url": "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
     "verification_status": "rule_verified"
   },
