@@ -113,6 +113,218 @@
   {
     "TrustWorthy": "rule_verified",
     "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T15:48:20+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWxJSmFqOFJUc0xYRDB5YnBrLWprLXVTVUl4VFRBZ3dWU0JyOFl6YUZiQTdlRU0xUnhRdnZoZE5kUFkzM0lkcVRwenEyWlVRMmFZMDR6NzdHQUd2NkVRaWExYXVhZ3pyV1pKeXp6M2xqWEdfOU1Tc1R3bzVjbzVMSE9EMmluT3VqWHhIZUlVTmp1cU9WemFSUTVmbURDMF93eEswSUFiZmI4Q3BNQ1BBUkQ1SXdJaVhUeUdCdWpwckJSWEczYkVIaHU1bVZxbV9SdHZkUkVkX3VnQQ?oc=5",
+    "event_uid": "evt_c893208c39a32d69c3c8",
+    "evidence_urls": [
+      "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "Earlier in the season, a shunt fault affected the PEACE cable system, with repair work scheduled into early December.",
+    "original_text_zh": "本季度早些时候，PEACE 电缆系统发生分流故障，维修工作预计将持续到十二月初。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "🔊 Listen to Article Internet users in Pakistan face potential connectivity changes as scheduled maintenance begins on the TW1 undersea cable system from December 8 to December 19, 2026. The Pakistan Telecommunication Authority announced the 12-day maintenance window, which is operated by Transworld Associates. Transworld Associates has arranged extra capacity on alternative international links to help keep internet services available during the work. The announcement follows recent submarine cable faults that tested international bandwidth across the country. Key Takeaways Scheduled maintenance on the TW1 submarine cable runs from December 8 to December 19, 2026. PTA announced the work, which Transworld Associates is carrying out. Extra capacity has been arranged through alternative international links to maintain service availability. Traffic rerouting can still cause slower speeds during busy hours or heavy online activity. Recent faults on the PEACE and SEA-ME-WE 5 cables have highlighted how closely Pakistan relies on undersea links. Backing up important work and scheduling large transfers outside peak hours helps reduce disruption. Maintenance Schedule and Backup Plans The TW1 maintenance window starts on December 8 and runs through December 19, lasting 12 days. Transworld Associates operates the TW1 system and is coordinating the work with relevant stakeholders and international partners. Rather than shutting traffic down outright, the operator has secured additional capacity across alternative international links. The Pakistan Telecommunication Authority stated that it will stay in touch with telecom operators and monitor network performance throughout the maintenance period. While officials aim to preserve maximum service availability, rerouting data across other paths does not always guarantee identical speeds. Users may notice brief lags or slower loading times when network demand climbs. Recent Cable Faults and Network Impact This maintenance arrives after several weeks of pressure on Pakistan’s international submarine cable network. Earlier in the season, a shunt fault affected the PEACE cable system, with repair work scheduled into early December. In November, a fault on the SEA-ME-WE 5 cable off the coast also disrupted connectivity before repairs were completed on November 28. Pakistan depends on multiple undersea cables, including TW1, PEACE, SEA-ME-WE 5, SEA-ME-WE 6, AAE-1, SMW4, and IMEWE. When one cable undergoes maintenance or repair, remaining links carry extra traffic from cloud services, video calls, streaming, and business platforms. Overlapping work on different cables makes capacity management especially important for steady performance. How Users and Businesses Can Prepare Remote workers, freelancers, students, and businesses can take practical steps ahead of busy deadlines during the 12-day window. Downloading essential files early and keeping a backup connection ready helps prevent interruptions during important calls or submissions. Moving large backups, software updates, or heavy uploads to off-peak hours can also ease congestion. If your connection behaves unusually, restarting your home router is a sensible first check before contacting your internet service provider. Ongoing issues can be reported to your provider first, and then escalated to the regulator if unresolved. Planning keeps daily digital tasks moving smoothly while maintenance continues. FAQs 1. When does the TW1 cable maintenance take place? It runs from December 8 to December 19, 2026. 2. Who operates the TW1 submarine cable? Transworld Associates operates the TW1 cable system. 3. Will internet service stop completely during the work? No, alternative international links have been arranged to maintain availability. 4. What kind of slowdowns might users notice? Some users may experience slower speeds or higher latency during peak hours. 5. Why did recent cable issues draw extra attention? Maintenance on TW1 follows recent faults on the PEACE and SEA-ME-WE 5 cables. Stay tuned to Brandsynario for the Latest News and updates.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWxJSmFqOFJUc0xYRDB5YnBrLWprLXVTVUl4VFRBZ3dWU0JyOFl6YUZiQTdlRU0xUnhRdnZoZE5kUFkzM0lkcVRwenEyWlVRMmFZMDR6NzdHQUd2NkVRaWExYXVhZ3pyV1pKeXp6M2xqWEdfOU1Tc1R3bzVjbzVMSE9EMmluT3VqWHhIZUlVTmp1cU9WemFSUTVmbURDMF93eEswSUFiZmI4Q3BNQ1BBUkQ1SXdJaVhUeUdCdWpwckJSWEczYkVIaHU1bVZxbV9SdHZkUkVkX3VnQQ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-08",
+        "queue_id": "b1c565db969b13824a3d214d2a50454f",
+        "source": "Google News",
+        "title": "Internet Services In Pakistan May Be Affected From December 8 To 19 Due To Submarine Cable Repairs",
+        "url": "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Earlier in the season, a shunt fault affected the PEACE cable system, with repair work scheduled into early December.",
+        "original_text_zh": "本季度早些时候，PEACE 电缆系统发生分流故障，维修工作预计将持续到十二月初。",
+        "reason": "shunt fault",
+        "repair_date": "2026-12-08"
+      }
+    },
+    "reason": "shunt fault",
+    "repair_date": "2026-12-08",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Internet Services In Pakistan May Be Affected From December 8 To 19 Due To Submarine Cable Repairs",
+    "updated_at": "2026-12-08T15:48:20+00:00",
+    "url": "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "off the coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5",
+    "created_at": "2026-12-08T15:48:20+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWxJSmFqOFJUc0xYRDB5YnBrLWprLXVTVUl4VFRBZ3dWU0JyOFl6YUZiQTdlRU0xUnhRdnZoZE5kUFkzM0lkcVRwenEyWlVRMmFZMDR6NzdHQUd2NkVRaWExYXVhZ3pyV1pKeXp6M2xqWEdfOU1Tc1R3bzVjbzVMSE9EMmluT3VqWHhIZUlVTmp1cU9WemFSUTVmbURDMF93eEswSUFiZmI4Q3BNQ1BBUkQ1SXdJaVhUeUdCdWpwckJSWEczYkVIaHU1bVZxbV9SdHZkUkVkX3VnQQ?oc=5",
+    "event_uid": "evt_b678a2c3a6b881135f9d",
+    "evidence_urls": [
+      "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "In November, a fault on the SEA-ME-WE 5 cable off the coast also disrupted connectivity before repairs were completed on November 28.",
+    "original_text_zh": "十一月，海岸附近的 SEA-ME-WE 5 电缆发生故障，在 11 月 28 日维修完成之前也扰乱了连接。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "🔊 Listen to Article Internet users in Pakistan face potential connectivity changes as scheduled maintenance begins on the TW1 undersea cable system from December 8 to December 19, 2026. The Pakistan Telecommunication Authority announced the 12-day maintenance window, which is operated by Transworld Associates. Transworld Associates has arranged extra capacity on alternative international links to help keep internet services available during the work. The announcement follows recent submarine cable faults that tested international bandwidth across the country. Key Takeaways Scheduled maintenance on the TW1 submarine cable runs from December 8 to December 19, 2026. PTA announced the work, which Transworld Associates is carrying out. Extra capacity has been arranged through alternative international links to maintain service availability. Traffic rerouting can still cause slower speeds during busy hours or heavy online activity. Recent faults on the PEACE and SEA-ME-WE 5 cables have highlighted how closely Pakistan relies on undersea links. Backing up important work and scheduling large transfers outside peak hours helps reduce disruption. Maintenance Schedule and Backup Plans The TW1 maintenance window starts on December 8 and runs through December 19, lasting 12 days. Transworld Associates operates the TW1 system and is coordinating the work with relevant stakeholders and international partners. Rather than shutting traffic down outright, the operator has secured additional capacity across alternative international links. The Pakistan Telecommunication Authority stated that it will stay in touch with telecom operators and monitor network performance throughout the maintenance period. While officials aim to preserve maximum service availability, rerouting data across other paths does not always guarantee identical speeds. Users may notice brief lags or slower loading times when network demand climbs. Recent Cable Faults and Network Impact This maintenance arrives after several weeks of pressure on Pakistan’s international submarine cable network. Earlier in the season, a shunt fault affected the PEACE cable system, with repair work scheduled into early December. In November, a fault on the SEA-ME-WE 5 cable off the coast also disrupted connectivity before repairs were completed on November 28. Pakistan depends on multiple undersea cables, including TW1, PEACE, SEA-ME-WE 5, SEA-ME-WE 6, AAE-1, SMW4, and IMEWE. When one cable undergoes maintenance or repair, remaining links carry extra traffic from cloud services, video calls, streaming, and business platforms. Overlapping work on different cables makes capacity management especially important for steady performance. How Users and Businesses Can Prepare Remote workers, freelancers, students, and businesses can take practical steps ahead of busy deadlines during the 12-day window. Downloading essential files early and keeping a backup connection ready helps prevent interruptions during important calls or submissions. Moving large backups, software updates, or heavy uploads to off-peak hours can also ease congestion. If your connection behaves unusually, restarting your home router is a sensible first check before contacting your internet service provider. Ongoing issues can be reported to your provider first, and then escalated to the regulator if unresolved. Planning keeps daily digital tasks moving smoothly while maintenance continues. FAQs 1. When does the TW1 cable maintenance take place? It runs from December 8 to December 19, 2026. 2. Who operates the TW1 submarine cable? Transworld Associates operates the TW1 cable system. 3. Will internet service stop completely during the work? No, alternative international links have been arranged to maintain availability. 4. What kind of slowdowns might users notice? Some users may experience slower speeds or higher latency during peak hours. 5. Why did recent cable issues draw extra attention? Maintenance on TW1 follows recent faults on the PEACE and SEA-ME-WE 5 cables. Stay tuned to Brandsynario for the Latest News and updates.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWxJSmFqOFJUc0xYRDB5YnBrLWprLXVTVUl4VFRBZ3dWU0JyOFl6YUZiQTdlRU0xUnhRdnZoZE5kUFkzM0lkcVRwenEyWlVRMmFZMDR6NzdHQUd2NkVRaWExYXVhZ3pyV1pKeXp6M2xqWEdfOU1Tc1R3bzVjbzVMSE9EMmluT3VqWHhIZUlVTmp1cU9WemFSUTVmbURDMF93eEswSUFiZmI4Q3BNQ1BBUkQ1SXdJaVhUeUdCdWpwckJSWEczYkVIaHU1bVZxbV9SdHZkUkVkX3VnQQ?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-08",
+        "queue_id": "b1c565db969b13824a3d214d2a50454f",
+        "source": "Google News",
+        "title": "Internet Services In Pakistan May Be Affected From December 8 To 19 Due To Submarine Cable Repairs",
+        "url": "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/"
+      },
+      "extracted": {
+        "accident_location": "off the coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "In November, a fault on the SEA-ME-WE 5 cable off the coast also disrupted connectivity before repairs were completed on November 28.",
+        "original_text_zh": "十一月，海岸附近的 SEA-ME-WE 5 电缆发生故障，在 11 月 28 日维修完成之前也扰乱了连接。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5",
+    "title": "Internet Services In Pakistan May Be Affected From December 8 To 19 Due To Submarine Cable Repairs",
+    "updated_at": "2026-12-08T15:48:20+00:00",
+    "url": "https://www.brandsynario.com/news/pakistan/internet-services-in-pakistan-may-be-affected-from-december-8-to-19-due-to-submarine-cable-repairs/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan, East Africa, Europe",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-08T15:49:38+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHZHTjFrcVNjTmk1RExSclF6bTcwR1hEV2N1N2xlT1pRYnA0RUoxOUhoMDhHLU9WNEprem9GdE12ZTQwM05rTkF4M1NVa2luQ1hEUmtwMjlaWUF6eUlJdmlYUGxDNTNNZ2kzblRsZmtvSC1wRnptWmV2ajc5RjFPRDV6X0FDV2lpVkZPR2xQYnRKWUhGYU42SmlzTTlUWUR1aHdTMg?oc=5",
+    "event_uid": "evt_dbe809c2e51b885a6929",
+    "evidence_urls": [
+      "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "Crews are also fixing a separate electrical fault on the Pakistan and East Africa Connecting Europe (PEACE) cable.",
+    "original_text_zh": "工作人员还在修复巴基斯坦和东非连接欧洲（PEACE）电缆上的另一处电气故障。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "Internet speeds in Pakistan could slow down during evening peak hours as crews begin repairs on the TW1 submarine cable. The Pakistan Telecommunication Authority (PTA) says the work is scheduled from December 8 through December 19, 2026. As TechJuice previously reported , Transworld Home warned customers that social media and video streaming apps could be slower, particularly in the evening. That warning is for Transworld customers. Neither PTA nor Transworld has announced a nationwide outage, and the notices do not give exact hours, affected cities or a list of other providers that may see slower speeds. TW1 Repairs Shift Internet Traffic TW1 is a 1,300-kilometre fibre-optic cable that links Pakistan with the United Arab Emirates (UAE) and Oman. Reportedly, a section of the cable was damaged in the Arabian Sea off the coast of Karachi, affecting the cable’s power supply. This forced Transworld Associates to power it from external sources. According to a Transworld executive, the operator would divert TW1 traffic to SEA-ME-WE 5, also known as SMW5, during the repairs. Pakistan Telecommunication Authority (PTA) says Transworld has arranged extra capacity on alternative international links to keep services running. Rerouting helps keep users connected, but speeds can still dip if the backup routes get busy. That’s why the provider’s warning focuses on peak hours rather than all-day slowdowns. PTA says it will monitor service alongside the operators. PEACE & TW1 Repairs Could Result in Slow Internet Speeds Crews are also fixing a separate electrical fault on the Pakistan and East Africa Connecting Europe (PEACE) cable. TechJuice reported on December 1 that PTA expected the work to finish by December 10 and that Cybernet had arranged backup capacity on other cables. The announced repair windows overlap from December 8 to 10 if PEACE work runs to schedule. Reportedly, a Transworld executive shared that the same ship and crew would work on TW1. The overlap does not establish that both cables will be offline at the same time or that their effects on speeds will add up. But, there is a high chance that it might happen. SMW5 is the Backup Route SMW5 had its own fault in November, about 11 kilometres off Pakistan’s coast. During that outage, operators shifted traffic to other international routes with limited spare capacity, and some users experienced slower speeds, longer response times and occasional connection drops at peak hours. That fault was fixed. PTA confirmed SMW5’s restoration on November 28, ahead of the tentative December 6 repair estimate. It matters now because Transworld plans to use it to carry diverted TW1 traffic, not because the November fault is still disrupting service. For now, Transworld customers should plan for possible evening slowdowns through December 19. That is the expected end of TW1 maintenance, not a prediction that speeds will stay low throughout the window.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHZHTjFrcVNjTmk1RExSclF6bTcwR1hEV2N1N2xlT1pRYnA0RUoxOUhoMDhHLU9WNEprem9GdE12ZTQwM05rTkF4M1NVa2luQ1hEUmtwMjlaWUF6eUlJdmlYUGxDNTNNZ2kzblRsZmtvSC1wRnptWmV2ajc5RjFPRDV6X0FDV2lpVkZPR2xQYnRKWUhGYU42SmlzTTlUWUR1aHdTMg?oc=5",
+        "keyword": "submarine cable outage",
+        "published_date": "2026-12-08",
+        "queue_id": "1c91134d6dd900bc467ffc7ea6244393",
+        "source": "Google News",
+        "title": "Here is Why You Might Experience Slow Internet in Pakistan Until December 19",
+        "url": "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/"
+      },
+      "extracted": {
+        "accident_location": "",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan, East Africa, Europe",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Crews are also fixing a separate electrical fault on the Pakistan and East Africa Connecting Europe (PEACE) cable.",
+        "original_text_zh": "工作人员还在修复巴基斯坦和东非连接欧洲（PEACE）电缆上的另一处电气故障。",
+        "reason": "separate electrical fault",
+        "repair_date": "2026-12-10"
+      }
+    },
+    "reason": "separate electrical fault",
+    "repair_date": "2026-12-10",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Here is Why You Might Experience Slow Internet in Pakistan Until December 19",
+    "updated_at": "2026-12-08T15:49:38+00:00",
+    "url": "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "11 kilometres off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SMW5",
+    "created_at": "2026-12-08T15:49:38+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHZHTjFrcVNjTmk1RExSclF6bTcwR1hEV2N1N2xlT1pRYnA0RUoxOUhoMDhHLU9WNEprem9GdE12ZTQwM05rTkF4M1NVa2luQ1hEUmtwMjlaWUF6eUlJdmlYUGxDNTNNZ2kzblRsZmtvSC1wRnptWmV2ajc5RjFPRDV6X0FDV2lpVkZPR2xQYnRKWUhGYU42SmlzTTlUWUR1aHdTMg?oc=5",
+    "event_uid": "evt_fc49786d0843970cf956",
+    "evidence_urls": [
+      "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "SMW5 had its own fault in November, about 11 kilometres off Pakistan’s coast.",
+    "original_text_zh": "SMW5在11月份也出现了故障，距离巴基斯坦海岸约11公里。",
+    "published_date": "2026-12-08",
+    "raw_data": {
+      "article": {
+        "content": "Internet speeds in Pakistan could slow down during evening peak hours as crews begin repairs on the TW1 submarine cable. The Pakistan Telecommunication Authority (PTA) says the work is scheduled from December 8 through December 19, 2026. As TechJuice previously reported , Transworld Home warned customers that social media and video streaming apps could be slower, particularly in the evening. That warning is for Transworld customers. Neither PTA nor Transworld has announced a nationwide outage, and the notices do not give exact hours, affected cities or a list of other providers that may see slower speeds. TW1 Repairs Shift Internet Traffic TW1 is a 1,300-kilometre fibre-optic cable that links Pakistan with the United Arab Emirates (UAE) and Oman. Reportedly, a section of the cable was damaged in the Arabian Sea off the coast of Karachi, affecting the cable’s power supply. This forced Transworld Associates to power it from external sources. According to a Transworld executive, the operator would divert TW1 traffic to SEA-ME-WE 5, also known as SMW5, during the repairs. Pakistan Telecommunication Authority (PTA) says Transworld has arranged extra capacity on alternative international links to keep services running. Rerouting helps keep users connected, but speeds can still dip if the backup routes get busy. That’s why the provider’s warning focuses on peak hours rather than all-day slowdowns. PTA says it will monitor service alongside the operators. PEACE & TW1 Repairs Could Result in Slow Internet Speeds Crews are also fixing a separate electrical fault on the Pakistan and East Africa Connecting Europe (PEACE) cable. TechJuice reported on December 1 that PTA expected the work to finish by December 10 and that Cybernet had arranged backup capacity on other cables. The announced repair windows overlap from December 8 to 10 if PEACE work runs to schedule. Reportedly, a Transworld executive shared that the same ship and crew would work on TW1. The overlap does not establish that both cables will be offline at the same time or that their effects on speeds will add up. But, there is a high chance that it might happen. SMW5 is the Backup Route SMW5 had its own fault in November, about 11 kilometres off Pakistan’s coast. During that outage, operators shifted traffic to other international routes with limited spare capacity, and some users experienced slower speeds, longer response times and occasional connection drops at peak hours. That fault was fixed. PTA confirmed SMW5’s restoration on November 28, ahead of the tentative December 6 repair estimate. It matters now because Transworld plans to use it to carry diverted TW1 traffic, not because the November fault is still disrupting service. For now, Transworld customers should plan for possible evening slowdowns through December 19. That is the expected end of TW1 maintenance, not a prediction that speeds will stay low throughout the window.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHZHTjFrcVNjTmk1RExSclF6bTcwR1hEV2N1N2xlT1pRYnA0RUoxOUhoMDhHLU9WNEprem9GdE12ZTQwM05rTkF4M1NVa2luQ1hEUmtwMjlaWUF6eUlJdmlYUGxDNTNNZ2kzblRsZmtvSC1wRnptWmV2ajc5RjFPRDV6X0FDV2lpVkZPR2xQYnRKWUhGYU42SmlzTTlUWUR1aHdTMg?oc=5",
+        "keyword": "submarine cable outage",
+        "published_date": "2026-12-08",
+        "queue_id": "1c91134d6dd900bc467ffc7ea6244393",
+        "source": "Google News",
+        "title": "Here is Why You Might Experience Slow Internet in Pakistan Until December 19",
+        "url": "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/"
+      },
+      "extracted": {
+        "accident_location": "11 kilometres off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SMW5",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "SMW5 had its own fault in November, about 11 kilometres off Pakistan’s coast.",
+        "original_text_zh": "SMW5在11月份也出现了故障，距离巴基斯坦海岸约11公里。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW5",
+    "title": "Here is Why You Might Experience Slow Internet in Pakistan Until December 19",
+    "updated_at": "2026-12-08T15:49:38+00:00",
+    "url": "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
     "accident_type": "Maintenance",
     "affected_area": "Pakistan",
     "cable_name": "PEACE",
