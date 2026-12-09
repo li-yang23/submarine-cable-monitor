@@ -1,6 +1,59 @@
 [
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-09T18:08:36+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0JYMl9tOGRzenFXOHVMNS1SYng2LWhrV3BOenVYYXQ1UktiYXc5MDBuQzQ5LXNQYXFyeVp3V1R4UmQ4MmlrZ2JTV19RZjZJemlxOER3Z2J3aXZrTGpna1NEOGxDMjhNS2h2Y1pJN3ppY3libkRWNm5FU0gxNEUxVDAxN3VsaHZJYUpnenJLUkNFSVl1M0gyaWxLLUhPMnpxV1JSWjZOejBadFl2UFQ4b3ZabUNqcVpLRXc?oc=5",
+    "event_uid": "evt_9137530b4318b638b2ac",
+    "evidence_urls": [
+      "https://pakobserver.net/nayatel-warns-of-internet-slowdown-as-3rd-submarine-cable-disruption-hits-pakistan-in-a-month/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "PEACE system experienced a shunt-related electrical fault, with repair operations beginning on December 1 and expected to conclude by December 10.",
+    "original_text_zh": "PEACE系统遭遇了与分流器相关的电气故障，维修工作从12月1日开始，预计到12月10日结束。",
+    "published_date": "2026-12-09",
+    "raw_data": {
+      "article": {
+        "content": "Nayatel warns of Internet Slowdown as 3rd Submarine Cable disruption hits Pakistan in a Month By Web Desk Lahore | Dec 09, 2026 | Updated 7 minutes ago Follow us KARACHI – Pakistan’s internet users are once again facing connectivity concerns as another submarine cable undergoes maintenance just days after previous disruptions. Nayatel now warned customers in six cities of possible internet slowdowns as TW1 maintenance overlaps with ongoing repairs to the PEACE cable. The latest concern involves TW1 submarine cable, where scheduled maintenance began on December 8 and is expected to continue until December 19, 2026. The development marks the third submarine cable disruption reported in Pakistan in less than a month. The IT service provider warned customers about possible internet performance issues during the maintenance period, particularly in Islamabad, Rawalpindi, Faisalabad, Wah Cantt, Taxila and Attock. Users may experience slower speeds when accessing social media platforms, watching online videos, using cloud-based services and office applications or playing online games. Internet traffic routed through the Middle East could be particularly affected, although connectivity to other international destinations is expected to remain largely stable. The advisory comes as Pakistan’s international internet infrastructure faces simultaneous pressure from maintenance and repair operations involving multiple submarine cable systems. TW1 Maintenance Earlier, national telecom regulator announced 7 that planned maintenance on the TW1 cable system would continue from December 8 to December 19. Transworld Associates (TWA), the operator of the cable system, has arranged additional international bandwidth through alternative routes to minimise the impact on internet services. The regulator is also coordinating with relevant operators and monitoring network performance to maintain connectivity during the maintenance window. TW1 is an approximately 1,300-kilometre submarine cable connecting Pakistan’s Karachi region with Fujairah in the United Arab Emirates, with an additional branch extending to Al Seeb in Oman. The system has been operational since around 2006. The situation has become more concerning because TW1 maintenance coincides with repair work on the PEACE submarine cable. PEACE system experienced a shunt-related electrical fault, with repair operations beginning on December 1 and expected to conclude by December 10. Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks Cybernet has arranged additional capacity through alternative international connections to minimise service disruptions for its customers. The overlapping maintenance and repair schedules between December 8 and December 10 could increase pressure on operational submarine cables as internet providers redirect international traffic through alternative routes. Pakistan witnesssed series of submarine cable problems over recent weeks, with the latest TW1 maintenance following disruptions involving SMW5 and PEACE. SMW5 cable developed a fault approximately 11 kilometres off Pakistan’s coastline on November 18. Services were restored on November 28 after traffic was rerouted through alternative connections. Pakistan relies on approximately six to seven international submarine cable systems to carry the bulk of its overseas internet traffic. These connections support everyday digital activities, including social media, international communications, video streaming, online businesses, cloud computing and corporate operations. When several cable systems experience faults or scheduled maintenance within a short period, the remaining routes must handle additional traffic. Although telecom operators can shift data through alternative connections, available bandwidth and routing capacity may become constrained, potentially resulting in slower downloads, increased latency and inconsistent performance during peak hours. PTA and telecom operators have arranged additional capacity and are monitoring the situation to reduce the possibility of widespread disruption. However, these arrangements do not guarantee normal speeds for every customer. WeChat Web Desk Lahore",
+        "discovered_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0JYMl9tOGRzenFXOHVMNS1SYng2LWhrV3BOenVYYXQ1UktiYXc5MDBuQzQ5LXNQYXFyeVp3V1R4UmQ4MmlrZ2JTV19RZjZJemlxOER3Z2J3aXZrTGpna1NEOGxDMjhNS2h2Y1pJN3ppY3libkRWNm5FU0gxNEUxVDAxN3VsaHZJYUpnenJLUkNFSVl1M0gyaWxLLUhPMnpxV1JSWjZOejBadFl2UFQ4b3ZabUNqcVpLRXc?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-09",
+        "queue_id": "ef66f5e58c5d4f68d17789b918a2bd18",
+        "source": "Google News",
+        "title": "Nayatel warns of Internet Slowdown as 3rd Submarine Cable disruption hits Pakistan in a Month",
+        "url": "https://pakobserver.net/nayatel-warns-of-internet-slowdown-as-3rd-submarine-cable-disruption-hits-pakistan-in-a-month/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": null,
+        "original_text": "PEACE system experienced a shunt-related electrical fault, with repair operations beginning on December 1 and expected to conclude by December 10.",
+        "original_text_zh": "PEACE系统遭遇了与分流器相关的电气故障，维修工作从12月1日开始，预计到12月10日结束。",
+        "reason": "shunt-related electrical fault",
+        "repair_date": null
+      }
+    },
+    "reason": "shunt-related electrical fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Nayatel warns of Internet Slowdown as 3rd Submarine Cable disruption hits Pakistan in a Month",
+    "updated_at": "2026-12-09T18:08:36+00:00",
+    "url": "https://pakobserver.net/nayatel-warns-of-internet-slowdown-as-3rd-submarine-cable-disruption-hits-pakistan-in-a-month/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "around 11 kilometres off Pakistan's coast",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
@@ -799,6 +852,59 @@
     "title": "PTA Assures Internet Stability During PEACE Cable Repairs",
     "updated_at": "2026-12-04T01:25:14+00:00",
     "url": "https://digitalpakistan.pk/pta-assures-internet-stability-during-peace-cable-repairs/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "near Hatteras Village",
+    "accident_type": "Fluctuate",
+    "affected_area": "Hatteras and Ocracoke islands",
+    "cable_name": "Brightspeed fiber optic cable",
+    "created_at": "2026-12-09T18:09:29+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY2g5b3UtVEtPcXUyS29kVzNPOFZnZTd5RkMxbTdZeDZNWEhGVGNhR29OUnN2SEk5X254cnZGa0dQbE54TU1SdkhaZmRXZ09INFlhZDFJWkV0LXBqcmtrbFZENjdpQ3lpZUVJUl8zbjl0d1UyWmhaMFg3QXRfaUhwLTV5RG41d3RHaGJqaHk4WUVUTDRGam5UUVN4QkpZQnZvWl90OWllRWhSQ3ZRTmQ1OEhyRElra0NSYmxsQWpSQVpxZVlJMXR0VUNic3h3QVZhd0RJVmdPbWhXNk5tZENWcnJISWU4RkRMdkNQZ1E5QQ?oc=5",
+    "event_uid": "evt_07ca23c006ade3068414",
+    "evidence_urls": [
+      "https://islandfreepress.org/outer-banks-news/recent-communications-outage-highlights-need-for-redundant-fiber-infrastructure-on-hatteras-and-ocracoke-islands/"
+    ],
+    "normalized_cable_id": "BRIGHTSPEED FIBER OPTIC CABLE",
+    "occurrence_date": null,
+    "original_text": "Damage to a fiber optic cable near Hatteras Village following the Thanksgiving coastal storm has renewed concerns about the vulnerability of communications infrastructure on Hatteras and Ocracoke islands, where damage to a single cable can disrupt internet and telecommunications services for both island communities. The recent communications outage was attributed to damage to a Brightspeed fiber optic cable near the southern end of Hatteras Island, according to Hyde County Board of Commissioners Chairman Randal Mathews, who spent nearly 40 years working in telecommunications before retiring in January 2020. The cable had been exposed along the right-of-way leaving Hatteras Village following the coastal storm. Mathews said the damage may have occurred during efforts to restore N.C. Highway 12, although the exact cause has not been confirmed.",
+    "original_text_zh": "感恩节沿海风暴后，哈特拉斯村附近的一条光纤电缆遭到破坏，这再次引发了人们对哈特拉斯岛和奥克拉科克岛通信基础设施脆弱性的担忧，其中一条电缆的损坏可能会中断这两个岛屿社区的互联网和电信服务。据海德县专员委员会主席兰德尔·马修斯（Randal Mathews）称，最近的通信中断归因于哈特拉斯岛南端附近的一条Brightspeed光纤电缆受损，他在2020年1月退休前在电信行业工作了近40年。沿海风暴过后，该电缆在离开哈特拉斯村的通行权沿线暴露在外。马修斯表示，损坏可能发生在恢复12号北卡罗来纳州公路的努力中，但具体原因尚未确认。",
+    "published_date": "2026-12-02",
+    "raw_data": {
+      "article": {
+        "content": "Damage to a fiber optic cable near Hatteras Village following the Thanksgiving coastal storm has renewed concerns about the vulnerability of communications infrastructure on Hatteras and Ocracoke islands, where damage to a single cable can disrupt internet and telecommunications services for both island communities. The recent communications outage was attributed to damage to a Brightspeed fiber optic cable near the southern end of Hatteras Island, according to Hyde County Board of Commissioners Chairman Randal Mathews, who spent nearly 40 years working in telecommunications before retiring in January 2020. The cable had been exposed along the right-of-way leaving Hatteras Village following the coastal storm. Mathews said the damage may have occurred during efforts to restore N.C. Highway 12, although the exact cause has not been confirmed. During a Tuesday afternoon interview, Dec. 1, Mathews reported that his communications service on Ocracoke Island had just been restored following repair efforts by Brightspeed technicians. The outage underscored a longstanding concern among Dare and Hyde county officials about the lack of redundant fiber optic infrastructure serving the southern Outer Banks. While both Brightspeed and Spectrum have cable infrastructure serving Hatteras Village, Ocracoke Island relies on the Brightspeed connection, Mathews explained. The Brightspeed fiber optic cable is integrated into an underwater power cable owned by Tideland Electric Membership Corporation (EMC) that crosses Hatteras Inlet. Once it reaches northern Ocracoke Island, the fiber optic cable continues along the west side of N.C. 12 to Ocracoke Village. Damage to that connection on Hatteras Island can consequently disrupt communications on Ocracoke, even when the island’s own telecommunications infrastructure remains intact. North of Hatteras on Thursday morning. Photo by Ryan Oden. North of Hatteras on Thursday morning. Photo by Mary Ellon Ballance. Several emergency backup systems have been established or restored in recent years through coordination among Dare and Hyde counties, telecommunications providers, and other local partners, although none provides the full range of communications services that a secondary fiber optic connection could support. A microwave communications link connecting Ocracoke to a switching center in New Bern provides backup connectivity for traditional Brightspeed landline telephone customers, including access to 911. The microwave connection failed during Hurricane Dorian in September 2019, and Mathews said he worked unsuccessfully to restore the connection before his retirement several months later. Dare County subsequently worked with Brightspeed to restore the microwave link, which now provides limited backup communications for both islands during fiber optic outages. However, the microwave connection does not have sufficient capacity to replace the broadband services provided by the existing fiber optic cable. Mathews explained that traditional landline telephone service requires considerably less bandwidth than video and many other internet-based services. As demand for bandwidth has increased over the years, telecommunications providers have become increasingly reliant on fiber optic infrastructure. Ocracoke also has a separate emergency communications network consisting of approximately 30 wireless nodes located throughout the village and five Starlink satellite connections. The Tekniam network provides limited connectivity, including Wi-Fi calling, email, and messaging, when regular communications services are disrupted. The system, which cost approximately $1 million, was funded through local tax boards and the state legislature, with coordination from Hyde County government and Tideland EMC. Dare County officials previously consulted with Mathews about Ocracoke’s emergency communications network, although a comparable village-wide system was determined to be impractical for the entirety of Hatteras Island. Additional emergency communications capabilities were implemented earlier this year through FirstNet, the nationwide public safety broadband network built in partnership with AT&T. As of July 31, satellite backup capabilities were operational at six FirstNet sites serving Rodanthe, Avon, Buxton, Frisco, Hatteras Village and Ocracoke. The technology allows the sites to automatically switch to satellite connections during fiber outages, helping maintain public safety communications and wireless access to 911, including for callers who are not AT&T or FirstNet customers. Dare County also maintains six mobile communications units that can be deployed at fire and rescue stations on Hatteras Island when needed. While these systems provide multiple layers of emergency communications protection, they do not guarantee uninterrupted internet or ordinary cellular service for residents, businesses and visitors during a fiber outage. A potential long-term solution for both islands would be the installation of an additional underwater fiber optic cable connecting Ocracoke to Cedar Island. The proposed connection would create a redundant fiber network, allowing communications traffic to be rerouted if the existing fiber optic connection on Hatteras Island were damaged. Mathews described the concept as creating a large communications ring rather than relying on a single fiber optic route to serve both islands. Mathews has worked with Brightspeed to advocate for grant funding for the proposed submarine cable and has communicated with contractors involved in preliminary planning for the project. During the Aug. 3 Dare County Board of Commissioners meeting , Brightspeed representatives discussed an approximately $15 million project to complete a redundant fiber loop serving Hatteras and Ocracoke islands. The 2026 state budget includes a grant funding opportunity that could help facilitate such a project, although Mathews said this week that he was unaware of any specific grant award having been secured. Even after funding is secured, installation and completion of the fiber loop would likely take several years, according to information previously presented to Dare County commissioners. “This is a public safety issue and I will continue to work on this,” Mathews stated in a public update. “I believe it will happen eventually and it will alleviate our communication isolation issues if accomplished.” Dare County Commissioner Mary Ellon Ballance, who represents Hatteras Island, also highlighted the need for redundant communications infrastructure in a public update this week, drawing parallels between the islands’ telecommunications and transportation challenges. “The bigger issue is the lack of communications redundancy,” Ballance stated. “A single damaged fiber optic cable can leave two island communities without reliable communications. Much like our transportation challenges, this is not simply an inconvenience; it is a public safety issue that requires a long-term solution.” The latest communications outage follows several similar disruptions in recent years, including outages on July 5 and July 28 of this year. In September, the Dare County Board of Commissioners discussed enlisting its lobbying firm, McGuireWoods, and seeking assistance from state agencies as part of a renewed effort to secure a redundant fiber connection serving Hatteras and Ocracoke islands. The recent outage also coincided with transportation disruptions stemming from the Thanksgiving coastal storm, which temporarily closed three sections of N.C. 12 on Hatteras and Ocracoke islands. Although all three sections of the highway have since reopened, ferry service between Hatteras and Ocracoke islands remained suspended as of Tuesday afternoon due to storm-related shoaling in the navigation channel.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY2g5b3UtVEtPcXUyS29kVzNPOFZnZTd5RkMxbTdZeDZNWEhGVGNhR29OUnN2SEk5X254cnZGa0dQbE54TU1SdkhaZmRXZ09INFlhZDFJWkV0LXBqcmtrbFZENjdpQ3lpZUVJUl8zbjl0d1UyWmhaMFg3QXRfaUhwLTV5RG41d3RHaGJqaHk4WUVUTDRGam5UUVN4QkpZQnZvWl90OWllRWhSQ3ZRTmQ1OEhyRElra0NSYmxsQWpSQVpxZVlJMXR0VUNic3h3QVZhd0RJVmdPbWhXNk5tZENWcnJISWU4RkRMdkNQZ1E5QQ?oc=5",
+        "keyword": "submarine cable outage",
+        "published_date": "2026-12-02",
+        "queue_id": "a89a1b652fe2a4e5356046e3ee4994ee",
+        "source": "Google News",
+        "title": "Recent communications outage highlights need for redundant fiber infrastructure on Hatteras and Ocracoke Islands",
+        "url": "https://islandfreepress.org/outer-banks-news/recent-communications-outage-highlights-need-for-redundant-fiber-infrastructure-on-hatteras-and-ocracoke-islands/"
+      },
+      "extracted": {
+        "accident_location": "near Hatteras Village",
+        "accident_type": "Cut",
+        "affected_area": "Hatteras and Ocracoke islands",
+        "cable_name": "Brightspeed fiber optic cable",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Damage to a fiber optic cable near Hatteras Village following the Thanksgiving coastal storm has renewed concerns about the vulnerability of communications infrastructure on Hatteras and Ocracoke islands, where damage to a single cable can disrupt internet and telecommunications services for both island communities. The recent communications outage was attributed to damage to a Brightspeed fiber optic cable near the southern end of Hatteras Island, according to Hyde County Board of Commissioners Chairman Randal Mathews, who spent nearly 40 years working in telecommunications before retiring in January 2020. The cable had been exposed along the right-of-way leaving Hatteras Village following the coastal storm. Mathews said the damage may have occurred during efforts to restore N.C. Highway 12, although the exact cause has not been confirmed.",
+        "original_text_zh": "感恩节沿海风暴后，哈特拉斯村附近的一条光纤电缆遭到破坏，这再次引发了人们对哈特拉斯岛和奥克拉科克岛通信基础设施脆弱性的担忧，其中一条电缆的损坏可能会中断这两个岛屿社区的互联网和电信服务。据海德县专员委员会主席兰德尔·马修斯（Randal Mathews）称，最近的通信中断归因于哈特拉斯岛南端附近的一条Brightspeed光纤电缆受损，他在2020年1月退休前在电信行业工作了近40年。沿海风暴过后，该电缆在离开哈特拉斯村的通行权沿线暴露在外。马修斯表示，损坏可能发生在恢复12号北卡罗来纳州公路的努力中，但具体原因尚未确认。",
+        "reason": "damage may have occurred during efforts to restore N.C. Highway 12, although the exact cause has not been confirmed",
+        "repair_date": null
+      }
+    },
+    "reason": "damage may have occurred during efforts to restore N.C. Highway 12, although the exact cause has not been confirmed",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "Brightspeed fiber optic cable",
+    "title": "Recent communications outage highlights need for redundant fiber infrastructure on Hatteras and Ocracoke Islands",
+    "updated_at": "2026-12-09T18:09:29+00:00",
+    "url": "https://islandfreepress.org/outer-banks-news/recent-communications-outage-highlights-need-for-redundant-fiber-infrastructure-on-hatteras-and-ocracoke-islands/",
     "verification_status": "rule_verified"
   },
   {
@@ -4709,7 +4815,7 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-19T13:35:18+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFAtcTZSaG95Y3dYMFNfdnNHNHNwRXBJel9RczlXYnFMTTcwQUZGLU1JRFdDbC1PNzIzeUlxaGhoRUVwWC1sLUZMSGRyRkJQclEwb3RPZjlHek54OVNldFo3OThWZ2JhZlpiX1JGaTdfLTY5UzlSdTRFdk53Zml4U0c3NDNTY3BFQ2d0YWxsN2g4eEk?oc=5",
-    "duplicate_count": 17,
+    "duplicate_count": 19,
     "event_uid": "evt_6944432b8d7601d044fe",
     "evidence_urls": [
       "https://deeparrival.com/news/pakistan-embassy-london-nadra-suspension-november-2026/",
@@ -4717,10 +4823,12 @@
       "https://newsalert.com.pk/pta-fixes-smw5-submarine-cable-fault-internet-restored-pakistan/",
       "https://newztodays.com/internet-outage-disrupts-operations-at-district-accounts-office/",
       "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
+      "https://pakobserver.net/nayatel-warns-of-internet-slowdown-as-3rd-submarine-cable-disruption-hits-pakistan-in-a-month/",
       "https://profit.pakistantoday.com.pk/2026/12/01/pta-assures-internet-service-continuity-during-peace-submarine-cable-repairs-until-december-10",
       "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/",
       "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
       "https://wenewsenglish.com/pakistans-internet-services-return-to-normal/",
+      "https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience",
       "https://www.bolnews.com/technology/pta-restores-normal-internet-services-across-pakistan",
       "https://www.brecorder.com/news/40451544/pta-announces-scheduled-submarine-cable-maintenance",
       "https://www.dawn.com/news/2047668",
@@ -4768,7 +4876,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA Shares Fresh Update on Internet Disruption and Submarine Cable Restoration",
-    "updated_at": "2026-12-08T02:28:27+00:00",
+    "updated_at": "2026-12-09T18:08:36+00:00",
     "url": "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
     "verification_status": "rule_verified"
   },
