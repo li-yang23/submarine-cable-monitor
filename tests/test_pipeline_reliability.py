@@ -180,6 +180,28 @@ class PipelineReliabilityTests(unittest.TestCase):
         self.assertEqual(result.queue["done"], 3)
         self.assertEqual(ArticleQueue.from_config(self.config).model_pause, {})
 
+    def test_switch_provider_releases_only_legacy_model_backoff(self):
+        queue = ArticleQueue.from_config(self.config)
+        queue.pause_for_balance()
+        queue.model_pause.pop("provider")  # Pre-migration snapshot
+        for reason in ("authentication_failed", "article_fetch_error"):
+            row = queue.enqueue(article("first", reason))
+            queue.mark_retry(row, reason, delay_seconds=86400)
+        queue.persist()
+        extractor = self.extractor()
+        extractor.provider = "metaordo"
+        result = self.run_pipeline({"first": []}, extractor)
+        extractor.extract.assert_called_once()
+        self.assertEqual(result.model_health["provider"], "metaordo")
+        self.assertEqual(result.queue["done"], 1)
+        saved = ArticleQueue.from_config(self.config)
+        self.assertEqual(saved.model_pause, {})
+        self.assertEqual(saved.get(article("first", "article_fetch_error"))["status"], "retry")
+        self.assertEqual(saved.due(), [])
+        saved.pause_for_balance("metaordo")
+        saved.select_model_provider("metaordo")
+        self.assertTrue(saved.balance_paused())
+
     def test_next_day_still_exhausted_pauses_again_without_losing_backlog(self):
         failed = self.extractor(side_effect=ExtractionUnavailable("balance_exhausted", http_status=402, provider="siliconflow"))
         with patch("src.storage.article_queue.utcnow", return_value=datetime(2026, 10, 14, 0, 17, tzinfo=timezone.utc)):

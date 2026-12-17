@@ -9,6 +9,23 @@ except Exception:  # pragma: no cover - optional dependency fallback
     load_dotenv = None
 
 
+METAORDO_URL = "https://api.metaordo.com/v1"
+
+
+def llm_provider() -> str:
+    provider = os.getenv("LLM_PROVIDER", "").strip().lower()
+    if not provider:
+        return "siliconflow" if os.getenv("SILICONFLOW_API_KEY") else "openai"
+    if provider not in {"metaordo", "siliconflow", "openai"}:
+        raise ValueError("Unsupported LLM_PROVIDER")
+    return provider
+
+
+def metaordo_model() -> str:
+    # Local research configurations historically spelled this prefix METRORDO.
+    return os.getenv("METAORDO_MODEL") or os.getenv("METRORDO_EXTRACT_MODEL") or "DeepSeek-V4.1-Flash-1017"
+
+
 @dataclass
 class ScraperConfig:
     """Configuration for a single scraper."""
@@ -84,6 +101,9 @@ class Config:
             load_dotenv("config.env", override=False)
 
         config = cls()
+        if llm_provider() == "metaordo":
+            config.llm_model = metaordo_model()
+            config.llm_base_url = METAORDO_URL
 
         if not os.path.exists(config_path):
             return config
@@ -151,8 +171,9 @@ class Config:
         llm = data.get("llm", {})
         config.llm_request_timeout = max(1, int(llm.get("request_timeout", config.llm_request_timeout)))
         config.low_balance_threshold = llm.get("low_balance_threshold", config.low_balance_threshold)
-        config.llm_model = os.getenv("LLM_MODEL") or llm.get("model", config.llm_model)
-        config.llm_base_url = os.getenv("SILICONFLOW_BASE_URL") or llm.get("base_url", config.llm_base_url)
+        if llm_provider() != "metaordo":
+            config.llm_model = os.getenv("LLM_MODEL") or llm.get("model", config.llm_model)
+            config.llm_base_url = os.getenv("SILICONFLOW_BASE_URL") or llm.get("base_url", config.llm_base_url)
         config.embedding_model = os.getenv("EMBEDDING_MODEL") or llm.get("embedding_model", config.embedding_model)
 
         return config

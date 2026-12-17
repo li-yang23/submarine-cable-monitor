@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 from src.utils.audit import safe_url
 
 WEEK = 7 * 86400
+PROVIDER_NAMES = {"siliconflow": "SiliconFlow", "openai": "OpenAI", "metaordo": "MetaOrdo"}
 EXTERNAL_STAGES = {"fetch", "resolve", "discover", "discovery_seed", "cable_page", "rss", "source",
                    "cross_source_fetch", "cross_source_search"}
 NETWORK_ERRORS = {"HTTPError", "ReadTimeout", "ConnectTimeout", "Timeout", "TimeoutError",
@@ -84,19 +85,22 @@ def reconcile(state, summary, queue, records, now, *, summary_error=None, workfl
         for item in issues.values():
             if item.get("evidence", {}).get("component") == "model":
                 item.update(status="resolved", resolved_at=now)
-    provider = {"siliconflow": "SiliconFlow", "openai": "OpenAI"}.get(health.get("provider"), "当前模型服务")
+    provider_id = health.get("provider")
+    provider = PROVIDER_NAMES.get(provider_id, "当前模型服务")
+    # Preserve the existing SiliconFlow incident IDs across upgrades.
+    suffix = ":" + provider_id if provider_id in {"metaordo", "openai"} else ""
     code, reason = health.get("http_status"), health.get("reason")
     if code == 402 or reason == "balance_exhausted":
-        observe("user", "model_balance", provider + " 返回余额不足，模型处理已暂停",
+        observe("user", "model_balance" + suffix, provider + " 返回余额不足，模型处理已暂停",
                 action="请登录当前 API 密钥所属的 " + provider + " 账户充值。无需重新运行或重配服务；余额暂停到期后的定时任务会自动重试，未处理新闻仍保留。",
-                evidence={"component": "model", "reason": "balance_exhausted"})
+                evidence={"component": "model", "provider": provider_id, "reason": "balance_exhausted"})
     elif code in {401, 403} or reason in {"authentication_failed", "missing_api_key"}:
-        secret = "OPENAI_API_KEY" if health.get("provider") == "openai" else "SILICONFLOW_API_KEY"
+        secret = {"openai": "OPENAI_API_KEY", "metaordo": "METAORDO_API_KEY"}.get(provider_id, "SILICONFLOW_API_KEY")
         repo = (run_url or "").split("/actions/")[0]
-        observe("user", "model_auth", provider + " API 凭据缺失、失效或无权限",
+        observe("user", "model_auth" + suffix, provider + " API 凭据缺失、失效或无权限",
                 action=f"请在 {provider} 控制台创建有模型调用权限的有效密钥，然后在仓库 Settings → Secrets and variables → Actions 更新 {secret}。" +
                        (f"设置地址：{repo}/settings/secrets/actions 。" if repo else "") + "更新后定时任务会自动重试，请勿将密钥发到邮件或聊天中。",
-                evidence={"component": "model", "reason": "authentication_failed"})
+                evidence={"component": "model", "provider": provider_id, "reason": "authentication_failed"})
     elif health.get("available") is False and reason not in {"balance_check_disabled", "balance_check_unsupported"}:
         observe("automatic", "model_transient", provider + " 暂时调用失败，待自动重试；" + str(reason),
                 evidence={"component": "model", "reason": str(reason)})

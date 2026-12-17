@@ -7,6 +7,7 @@ from unittest.mock import MagicMock, patch
 import requests
 
 from src.processing.extractor import EventExtractor, ExtractionUnavailable
+from src.utils.config import Config
 from src.utils.model_health import check_model_health
 
 
@@ -17,6 +18,34 @@ class StrictExtractionTests(unittest.TestCase):
     def make_extractor(self, **kwargs):
         with patch.dict(os.environ, {"SILICONFLOW_API_KEY": "private-key"}, clear=True):
             return EventExtractor(**kwargs)
+
+    def test_metaordo_is_isolated_from_legacy_configuration(self):
+        env = {"LLM_PROVIDER": "metaordo", "SILICONFLOW_API_KEY": "old", "OPENAI_API_KEY": "other",
+               "LLM_MODEL": "wrong-model", "OPENAI_BASE_URL": "https://example.org",
+               "SILICONFLOW_BASE_URL": "https://example.org", "METAORDO_API_KEY": "chosen"}
+        with patch.dict(os.environ, env, clear=True), patch("src.utils.config.load_dotenv"):
+            config = Config.from_yaml("config.yaml")
+            extractor = EventExtractor(config.llm_model)
+            self.assertEqual(extractor.model, "DeepSeek-V4.1-Flash-1017")
+            self.assertEqual(config.llm_base_url, "https://api.metaordo.com/v1")
+            self.assertEqual(check_model_health(extractor.api_key, extractor.provider)["provider"], "metaordo")
+            with patch("openai.OpenAI") as client:
+                extractor._client_instance()
+            self.assertEqual(client.call_args.kwargs["api_key"], "chosen")
+            self.assertEqual(client.call_args.kwargs["base_url"], config.llm_base_url)
+            self.assertEqual(client.call_args.kwargs["max_retries"], 0)
+            del os.environ["METAORDO_API_KEY"]
+            with self.assertRaises(ExtractionUnavailable) as caught:
+                EventExtractor().extract(ARTICLE)
+            self.assertEqual((caught.exception.reason, caught.exception.provider), ("missing_api_key", "metaordo"))
+            os.environ.update(METRORDO_API_KEY="local", METAORDO_MODEL="GLM-5.3-Flash")
+            self.assertEqual(EventExtractor().api_key, "local")
+            self.assertEqual(Config.from_yaml("config.yaml").llm_model, "GLM-5.3-Flash")
+
+    def test_unknown_provider_never_uses_other_credentials(self):
+        with patch.dict(os.environ, {"LLM_PROVIDER": "typo", "SILICONFLOW_API_KEY": "old"}, clear=True):
+            with self.assertRaises(ValueError):
+                EventExtractor()
 
     def test_missing_key_never_silently_uses_rules(self):
         with patch.dict(os.environ, {}, clear=True):

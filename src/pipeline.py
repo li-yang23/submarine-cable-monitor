@@ -78,6 +78,7 @@ class MonitorPipeline:
                 getattr(self.extractor, "api_key", None), getattr(self.extractor, "provider", "unknown"),
             )
             model_available = health.get("available") is not False
+            queue.select_model_provider(health.get("provider", "unknown"))
             # Account/balance preflight is disabled. A configured key permits an
             # attempt; only an actual extraction can establish availability.
             summary.model_health = {
@@ -239,8 +240,9 @@ class MonitorPipeline:
                         consecutive_model_failures += 1
                         queue.mark_retry(row, exc.reason, error_type=type(exc).__name__, http_status=exc.http_status,
                                          delay_seconds=0 if exc.reason == "balance_exhausted" else None)
+                        row["model_provider"] = exc.provider
                         if exc.reason == "balance_exhausted":
-                            queue.pause_for_balance()
+                            queue.pause_for_balance(exc.provider)
                         queue.persist()
                         audit.emit("extract", "failed", **fields, reason=exc.reason, provider=exc.provider, http_status=exc.http_status)
                         summary.model_health.update(status="unavailable", available=False, reason=exc.reason,
@@ -288,8 +290,9 @@ class MonitorPipeline:
                         summary.articles += 1
                         queue.mark_retry(row, exc.reason, http_status=exc.http_status,
                                          delay_seconds=0 if exc.reason == "balance_exhausted" else None)
+                        row["model_provider"] = exc.provider
                         if exc.reason == "balance_exhausted":
-                            queue.pause_for_balance()
+                            queue.pause_for_balance(exc.provider)
                         queue.persist()
                         audit.emit("extract", "failed", **article_fields(row), reason=exc.reason,
                                    provider=exc.provider, http_status=exc.http_status, method="cross_source")
