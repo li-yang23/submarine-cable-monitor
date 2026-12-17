@@ -98,9 +98,9 @@ python -m src.main --run
 
 Required/optional environment variables:
 
-- `SILICONFLOW_API_KEY` or `OPENAI_API_KEY`
-- `SILICONFLOW_BASE_URL`, default `https://api.siliconflow.cn/v1/`
-- `LLM_MODEL`, default `deepseek-ai/DeepSeek-V3`
+- 线上监控使用 `LLM_PROVIDER=metaordo`，只为采集步骤注入 Actions Secret `METAORDO_API_KEY`，请求地址固定为 `https://api.metaordo.com/v1`。
+- 默认模型为 `DeepSeek-V4.1-Flash-1017`。可用 Actions 变量 `METAORDO_MODEL` 指定同平台的其他模型。旧的 `LLM_MODEL` 和其他平台的密钥不影响此配置。
+- 本地选择 MetaOrdo 需指定 `LLM_PROVIDER=metaordo`。兼容已有本地变量 `METRORDO_API_KEY`、`METRORDO_EXTRACT_MODEL`。未指定平台时沿用本地 `SILICONFLOW_API_KEY` 或 `OPENAI_API_KEY` 配置。
 - `EMBEDDING_MODEL`, default `BAAI/bge-m3`
 
 API key 不应提交到仓库。Actions workflow 会从 GitHub Secrets 注入。
@@ -188,7 +188,7 @@ MIT License
 
 没有足够来源、只证实相近主题、原文范围不清、没有确定事故、日期或身份冲突均保留 `review`；搜索失败或本轮时间不足保留 `retry`。`cross_source.reason` 记录具体原因，`sources` 保存 URL、发表日、正文长度与哈希，`queries` 保存检索条件，不保存整篇正文。复核项默认 24 小时后再查新证据；连续三次成功检索仍是相同证据和缺失原因时，转为 `unresolved` 并停止核查。搜索失败、限流、服务异常或时间不足不计入这三次。已人工确认无法补齐的记录也可直接保留为 `unresolved`，不计作完成、不写入已处理缓存；已知需要原始公告更正的争议不会被普通转载自动覆盖。新发现的替代文章也会持久入队，下一轮按全文处理其中其他事故，不仅保留与原新闻相符的部分。
 
-模型补证使用现有 SiliconFlow/OpenAI 配置，不改用其他付费服务；余额不足时同样立即暂停到北京时间次日并提醒。`llm.request_timeout` 默认为 120 秒，SDK 不在本轮自动重试。邮件立即报告需用户操作的认证和余额不足；超时、限流自动重试，尚未解决的问题进入每周汇总；目录发现/文章处理的运行时上限只记日志，不表示账户余额耗尽。对来源证据不足的保留原因可用 `--queue-list` 查看，对 `parent_queue_id` 搜索可追溯替代来源的发现和抓取过程。
+模型补证和正文抽取共用同一平台和模型。切换平台后，原平台的余额暂停和认证退避不会阻止新平台处理积压文章。`llm.request_timeout` 默认为 120 秒，SDK 不在本轮自动重试。目录发现和文章处理的运行时上限只记日志。对来源证据不足的保留原因可用 `--queue-list` 查看，对 `parent_queue_id` 搜索可追溯替代来源的发现和抓取过程。
 
 候选复核：队列中的 `candidate_reviews` 和审计日志保存候选编号、海缆名、地点、拒绝原因、模型声称日期与校验后日期，以及最多 400 字符的证据片段和 300 字符的日期片段；不保存整份模型响应。每篇队列最多保留 100 项，超过时设置 `candidate_reviews_truncated` 并保留总数。旧运行缺少这些片段时，无法凭编号准确还原未命名候选，人工复核须明确此限制。
 

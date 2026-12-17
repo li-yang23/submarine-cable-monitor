@@ -17,7 +17,7 @@ def check_model_health(
     state until an actual extraction succeeds or fails, not a health warning.
     Optional legacy arguments remain accepted for compatibility and are unused.
     """
-    provider = provider if provider in {"siliconflow", "openai"} else "other"
+    provider = provider if provider in {"siliconflow", "openai", "metaordo"} else "other"
     result: dict[str, Any] = {
         "status": "not_checked", "available": None, "low_balance": False,
         "balance": None, "balance_supported": False,

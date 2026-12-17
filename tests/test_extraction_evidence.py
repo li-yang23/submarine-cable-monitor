@@ -44,6 +44,13 @@ class ExtractionEvidenceTests(unittest.TestCase):
         self.assertEqual(event["occurrence_date"], "2026-10-02")
         self.assertEqual(event["raw_data"]["extracted"]["accident_type"], "Cut")
 
+    def test_disruption_does_not_overwrite_evidence_of_physical_cut(self):
+        quote = "On October 2, 2026, a cable cut on the WACS submarine cable disrupted internet service."
+        event = self.extract(quote, cable="WACS", time_evidence=quote)
+        self.assertEqual(event["accident_type"], "Cut")
+        self.assertEqual(event["occurrence_date"], "2026-10-02")
+        self.assertIsNone(self.extract(quote, time_evidence="October 2, 2026")["occurrence_date"])
+
     def test_weekend_does_not_support_an_invented_precise_date(self):
         quote = "Internet services were disrupted over the weekend after a submarine cable between the Philippines and Singapore was cut."
         event = self.extract(quote, occurrence="2026-10-01", published="2026-10-04")

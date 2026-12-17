@@ -55,6 +55,10 @@ def parse_date(value: Any) -> Optional[str]:
 
 def normalize_accident_type(value: Any, text: str = "") -> str:
     raw = clean_text(value).lower()
+    # The extractor already checks physical evidence. An outage or slower
+    # service in the same quote describes an effect of the confirmed cut.
+    if raw == "cut":
+        return "Cut"
     haystack = f"{raw} {text.lower()}"
     if any(word in haystack for word in ("maintenance", "upgrade", "planned work")):
         return "Maintenance"

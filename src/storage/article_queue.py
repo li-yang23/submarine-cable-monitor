@@ -149,11 +149,28 @@ class ArticleQueue:
         row.update(status="pending", reason=reason, next_attempt_at=None, requeued_at=utcnow().isoformat(), force_retry=True)
         return True
 
-    def pause_for_balance(self) -> None:
+    def select_model_provider(self, provider: str) -> None:
+        """Only release provider-specific backoff. Legacy production rows used SiliconFlow."""
+        if provider not in {"metaordo", "siliconflow", "openai"}:
+            return
+        if self.model_pause and self.model_pause.get("provider", "siliconflow") != provider:
+            self.model_pause = {}
+        for row in self.items.values():
+            if row["status"] != "retry" or row.get("reason") not in {
+                "balance_exhausted", "authentication_failed", "missing_api_key", "rate_limited"
+            }:
+                continue
+            if row.get("model_provider", "siliconflow") != provider:
+                row["next_attempt_at"] = None
+                recovery = row.get("cross_source", {})
+                if recovery.get("reason") == row["reason"]:
+                    recovery.pop("next_search_at", None)
+
+    def pause_for_balance(self, provider: str = "siliconflow") -> None:
         now = utcnow()
         local = now.astimezone(timezone(timedelta(hours=8)))
         tomorrow = (local + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
-        self.model_pause = {"reason": "balance_exhausted", "attempt_id": now.isoformat(),
+        self.model_pause = {"reason": "balance_exhausted", "provider": provider, "attempt_id": now.isoformat(),
                             "retry_at": tomorrow.astimezone(timezone.utc).isoformat()}
 
     def balance_paused(self) -> bool:

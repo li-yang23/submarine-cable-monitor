@@ -7,6 +7,7 @@ from typing import Any
 
 from .normalization import clean_text, normalize_accident_type, parse_date
 from src.utils.audit import article_fields, emit
+from src.utils.config import METAORDO_URL, llm_provider, metaordo_model
 
 
 ACCIDENT_KEYWORDS = (
@@ -93,12 +94,19 @@ def extraction_failure(exc: Exception, provider: str) -> ExtractionUnavailable:
 class EventExtractor:
     def __init__(self, model: str | None = None, *, allow_rule_fallback: bool = False, request_timeout: int = 120):
         self.request_timeout = request_timeout
-        self.siliconflow_key = os.getenv("SILICONFLOW_API_KEY")
-        self.openai_key = os.getenv("OPENAI_API_KEY")
-        self.api_key = self.siliconflow_key or self.openai_key
-        self.model = model or os.getenv("LLM_MODEL") or ("deepseek-ai/DeepSeek-V3" if self.siliconflow_key else "gpt-4o-mini")
-        self.provider = "siliconflow" if self.siliconflow_key else "openai"
-        self.base_url = (os.getenv("SILICONFLOW_BASE_URL") or "https://api.siliconflow.cn/v1") if self.siliconflow_key else os.getenv("OPENAI_BASE_URL")
+        self.provider = llm_provider()
+        if self.provider == "metaordo":
+            self.api_key = os.getenv("METAORDO_API_KEY") or os.getenv("METRORDO_API_KEY")
+            self.model = model or metaordo_model()
+            self.base_url = METAORDO_URL
+        elif self.provider == "siliconflow":
+            self.api_key = os.getenv("SILICONFLOW_API_KEY")
+            self.model = model or os.getenv("LLM_MODEL") or "deepseek-ai/DeepSeek-V3"
+            self.base_url = os.getenv("SILICONFLOW_BASE_URL") or "https://api.siliconflow.cn/v1"
+        else:
+            self.api_key = os.getenv("OPENAI_API_KEY")
+            self.model = model or os.getenv("LLM_MODEL") or "gpt-4o-mini"
+            self.base_url = os.getenv("OPENAI_BASE_URL")
         self.allow_rule_fallback = allow_rule_fallback
         self._client = None
         self.logger = logging.getLogger(self.__class__.__name__)
@@ -229,7 +237,7 @@ Evidence rules:
 - Choose Cut only when this incident's quoted evidence explicitly reports physical cable/fiber cutting, breakage, severing, or damage. A segment being affected/down is Limit; slow/degraded connectivity is Fluctuate. A possible fiber cut elsewhere in the article is not proof of a cut for this incident.
 - Return occurrence_date and repair_date as YYYY-MM-DD only when the full date is supported. Otherwise use null. Never invent a missing month or day, and never substitute the publication date for the incident date.
 - original_text must be an exact quote from this article's body, not a paraphrase or a quote invented to support a claim.
-- For any non-null occurrence_date, also return occurrence_date_evidence: the shortest exact quote from the article body describing only when this incident happened. Do not quote the publication/update header or mix in repair/restoration/expected dates. A vague interval such as "over the weekend" cannot establish a single day; use null.
+- For any non-null occurrence_date, also return occurrence_date_evidence: an exact quote from the article body containing BOTH the date and the incident (e.g. a cable cut or disruption). A date alone is insufficient. Do not quote the publication/update header or mix in repair/restoration/expected dates. A vague interval such as "over the weekend" cannot establish a single day; use null.
 - A repair estimate, expected restoration date, or repair work starting is not a completed repair. Keep repair_date null unless actual restoration or repair completion is reported with a supported full date.
 - The publication date below is context only for explicitly stated relative dates (such as "yesterday"). Resolve a relative date only when its reference is unambiguous; otherwise leave it null.
 

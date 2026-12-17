@@ -167,7 +167,7 @@ def build_report(summary: dict[str, Any], workflow_status: str = "success", *,
     if isinstance(health, str) and health.lower() not in GOOD | quiet_statuses:
         add("model_health", "模型调用不可用")
     elif isinstance(health, dict):
-        provider = {"siliconflow": "SiliconFlow", "openai": "OpenAI"}.get(health.get("provider"), "当前模型服务")
+        provider = policy.PROVIDER_NAMES.get(health.get("provider"), "当前模型服务")
         model_status = str(health.get("status", "unknown")).lower()
         reason = health.get("reason")
         http_status = health.get("http_status")

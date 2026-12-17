@@ -67,6 +67,20 @@ class PolicyTests(unittest.TestCase):
         self.assertIn("OPENAI_API_KEY", message["body"])
         self.assertIn("https://github.com/owner/repo/settings/secrets/actions", message["body"])
 
+    def test_metaordo_auth_has_its_own_action_and_closes_on_success(self):
+        state = {}
+        for provider, secret in (("siliconflow", "SILICONFLOW_API_KEY"), ("metaordo", "METAORDO_API_KEY")):
+            health = {"provider": provider, "http_status": 401}
+            p = policy.reconcile(state, summary(model_health=health), [], [], 100)
+            message, = policy.plan(p, "email", 100)
+            self.assertIn(secret, message["body"])
+            if provider == "metaordo":
+                self.assertIn("MetaOrdo", message["body"])
+                self.assertNotIn("SiliconFlow", message["body"])
+            policy.acknowledge(p, "email", message, 100)
+        p = policy.reconcile(state, summary(), [], [], 200)
+        self.assertTrue(all(i["status"] == "resolved" for i in p["issues"].values()))
+
     def test_timeout_rate_limit_and_no_user_action_do_not_send_immediately(self):
         for reason in ("request_timeout", "rate_limited", "provider_unavailable"):
             p = policy.reconcile({}, summary(model_health={"available": False, "reason": reason}), [], [], 100)
