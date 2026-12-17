@@ -151,7 +151,7 @@ class AuditRun:
             item["sources"][source or "unknown"] = item["sources"].get(source or "unknown", 0) + 1
         data = {"schema_version": 1, "unavailable_evidence": list(self.unavailable_details.values()), "failure_summary": failure_summary, "failure_details": [self.failure_details[k] for k in sorted(self._failure_keys) if k in self.failure_details], "run_id": self.run_id, "github_run_id": os.getenv("GITHUB_RUN_ID"), "github_run_attempt": os.getenv("GITHUB_RUN_ATTEMPT"), **summary, "model_usage": usage, "counts": dict(sorted(self.counts.items())), "source_counts": dict(sorted(self.source_counts.items())), "audit_file": str(self.path / "audit.jsonl")}
         markdown = f"## Collection audit — {self.run_id}\n\nStatus: **{data.get('status', 'unknown')}**\n\n"
-        markdown += " | ".join(f"{key}: {data.get(key, 0)}" for key in ("articles", "candidates", "inserted", "merged", "rejected", "errors", "warnings")) + "\n\n"
+        markdown += " | ".join(f"{key}: {data.get(key, 0)}" for key in ("articles", "candidates", "inserted", "merged", "rejected", "errors", "warnings", "model_timeouts", "timeout_retries")) + "\n\n"
         markdown += "Runtime: " + str(data.get("runtime_status", data.get("status"))) + "; evidence review: " + str(data.get("review_status", "unknown")) + "\n\n"
         markdown += "Queue changes: " + json.dumps(data.get("queue_changes", {}), ensure_ascii=False) + "\n\n"
         markdown += "Queue: " + json.dumps(data.get("queue", {}), ensure_ascii=False) + "\n\n"

@@ -199,6 +199,10 @@ class CrossSourceRecovery:
             reason = row.get("reason", "")
             if row["status"] not in {"retry", "review"}:
                 continue
+            if reason == "request_timeout":
+                # A fetched original still awaits inference. Do not send it
+                # through a second recovery path because of stale source history.
+                continue
             if reason not in FETCH_REASONS | {"candidates_rejected", "candidate_evidence_incomplete", "historical_candidate_evidence_missing"} and not reason.startswith("cross_source_") and record.get("original_failure_reason") not in FETCH_REASONS and not row.get("candidate_reviews"):
                 continue
             if record.get("next_search_at", "") > now:

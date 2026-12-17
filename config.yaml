@@ -15,7 +15,7 @@ database:
 
 # LLM settings. API keys must come from environment variables/GitHub Secrets.
 llm:
-  request_timeout: 120  # One attempt; timeouts stay queued, no paid fallback.
+  request_timeout: 120  # Per call. At most one retry after other articles, within the stage budget.
   model: deepseek-ai/DeepSeek-V3
   base_url: https://api.siliconflow.cn/v1/
   embedding_model: BAAI/bge-m3

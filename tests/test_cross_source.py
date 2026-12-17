@@ -324,6 +324,7 @@ class CrossSourceTests(unittest.TestCase):
         self.assertEqual(self.parent['reason'],'cross_source_search_failed')
 
     def test_model_only_timeout_not_eligible_for_source_recovery(self):
+        self.parent["cross_source"] = {"original_failure_reason": "article_fetch_error"}
         self.queue.mark_retry(self.parent,'request_timeout')
         self.assertEqual(self.recovery.eligible(),[])
 
@@ -357,6 +358,32 @@ class CrossSourceTests(unittest.TestCase):
         self.assertTrue(all(call.args[1] == 'completed' for call in searches))
         self.assertEqual([call.kwargs['query'] for call in searches], record['queries'])
         self.assertEqual(reason, 'insufficient_sources')
+
+    def test_timeout_continues_recovery_and_keeps_unresolved_candidate_for_next_run(self):
+        self.queue.mark_review(self.parent, "candidates_rejected")
+        self.parent["candidate_reviews"] = [dict(candidate_index=0, evidence_excerpt=Q1, outcome="rejected")]
+        other = self.queue.enqueue(dict(source="Google News", url="https://mb.com.ph/other",
+                                        title="AAG outage Vietnam", published_date="2026-10-03"))
+        self.queue.mark_review(other, "cross_source_insufficient_sources")
+        self.queue.persist()
+        timeout = ExtractionUnavailable("request_timeout", provider="siliconflow")
+        scraper = SimpleNamespace(scrape_articles=lambda **k: [])
+        pipeline = MonitorPipeline(self.config, self.store, self.extractor)
+        with patch("src.pipeline.SCRAPER_CLASSES", {"fixture": lambda c: scraper}), \
+             patch.object(CrossSourceRecovery, "retrieve", return_value=(articles(), "ready")), \
+             patch.object(self.extractor, "review_cross_sources", side_effect=[timeout, review(), timeout]) as judge:
+            summary = pipeline.run(["fixture"])
+        self.assertEqual([c.args[0]["url"] for c in judge.call_args_list],
+                         [self.parent["url"], other["url"], self.parent["url"]])
+        self.assertEqual((summary.runtime_status, summary.articles, summary.errors), ("success", 2, 0))
+        self.assertEqual((summary.model_timeouts, summary.timeout_retries), (2, 1))
+        queue = ArticleQueue.from_config(self.config)
+        self.assertEqual(queue.get(other)["status"], "done")
+        row = queue.get(self.parent)
+        self.assertEqual((row["status"], row["reason"]), ("review", "candidates_rejected"))
+        self.assertEqual(row["cross_source"]["reason"], "request_timeout")
+        self.assertGreater(datetime.fromisoformat(row["cross_source"]["next_search_at"]), datetime.now(timezone.utc))
+        self.assertFalse(ArticleState.from_config(self.config).is_processed(row["url"]))
 
     def test_model_402_during_recovery_pauses_all_further_calls(self):
         other=self.queue.enqueue(dict(source='Google News',url='https://mb.com.ph/other',title='AAG outage Vietnam',published_date='2026-10-03'))

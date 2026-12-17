@@ -370,6 +370,86 @@ class PipelineReliabilityTests(unittest.TestCase):
                 records = [json.loads(line) for line in (Path(summary.audit_path) / "audit.jsonl").read_text().splitlines()]
                 self.assertFalse(any(r["stage"] == "model_health" and r["outcome"] == "failed" for r in records))
 
+    def test_timeout_waits_for_other_articles_and_retries_once_without_duplicate_writes(self):
+        slow, fast = article(), article(key="b")
+        error = ExtractionUnavailable("request_timeout", provider="metaordo", retryable=True)
+        extractor = self.extractor(side_effect=[error, [], [event(slow)]])
+        extractor.provider = "metaordo"
+        result = self.run_pipeline({"first": [slow, fast]}, extractor)
+        self.assertEqual([c.args[0]["url"] for c in extractor.extract.call_args_list],
+                         [slow["url"], fast["url"], slow["url"]])
+        self.assertEqual((result.articles, result.inserted, result.errors), (2, 1, 0))
+        self.assertEqual((result.model_timeouts, result.timeout_retries), (1, 1))
+        self.assertEqual(result.runtime_status, "success")
+        self.assertEqual(result.queue["done"], 2)
+        self.assertEqual(len(EventStore(self.config.event_store_path).events), 1)
+        audit = json.loads((Path(result.audit_path) / "summary.json").read_text())
+        self.assertEqual(audit["counts"]["extract.deferred.request_timeout"], 1)
+        self.assertEqual(audit["counts"]["extract.retry.request_timeout"], 1)
+        self.assertEqual(audit["failure_details"], [])
+        self.assertNotIn("content", ArticleQueue.from_config(self.config).get(slow))
+
+    def test_multiple_timeouts_do_not_stop_other_articles_or_replace_last_success(self):
+        error = ExtractionUnavailable("request_timeout", provider="siliconflow", retryable=True)
+        extractor = self.extractor(side_effect=[error, error, error, [], error, error, error])
+        items = [article(key=str(i)) for i in range(4)]
+        result = self.run_pipeline({"first": items}, extractor)
+        self.assertEqual((result.articles, result.model_timeouts, result.timeout_retries), (4, 6, 3))
+        self.assertEqual((result.runtime_status, result.errors), ("success", 0))
+        self.assertEqual(result.model_health["reason"], "inference_succeeded")
+        self.assertEqual((result.queue["done"], result.queue["retry"]), (1, 3))
+        queue = ArticleQueue.from_config(self.config)
+        self.assertEqual(queue.due(), [])
+        for item in items[:3]:
+            row = queue.get(item)
+            self.assertEqual((row["reason"], row["attempts"]), ("request_timeout", 2))
+            self.assertFalse(ArticleState.from_config(self.config).is_processed(item["url"]))
+        with patch("src.storage.article_queue.utcnow", return_value=datetime(2099, 1, 1, tzinfo=timezone.utc)):
+            resumed = self.run_pipeline({"first": []}, self.extractor())
+        self.assertEqual((resumed.articles, resumed.queue["done"]), (3, 4))
+
+    def test_timeout_at_deadline_keeps_backoff_without_claiming_successful_inference(self):
+        self.config.collection_time_budget_seconds = 30
+        extractor = EventExtractor()
+        extractor.api_key = "test-only"
+        with patch.object(extractor, "_extract_with_llm", side_effect=requests.Timeout("private text")) as call:
+            result = self.run_pipeline({"first": [article()]}, extractor)
+        call.assert_called_once()
+        self.assertEqual((result.runtime_status, result.errors, result.queue["retry"]), ("success", 0, 1))
+        self.assertEqual(result.timeout_retries, 0)
+        self.assertIsNone(result.model_health["available"])
+        self.assertEqual(result.model_health["status"], "unknown")
+        self.assertNotIn("private text", (Path(result.audit_path) / "audit.jsonl").read_text())
+
+    def test_cli_returns_success_after_exhausting_only_timeout_retries(self):
+        from src.main import main
+        from scripts.notify_monitor import build_report
+        extractor = EventExtractor()
+        extractor.api_key = "test-only"
+        scraper = QueueScraper("first", [article()], self.trace)
+        with patch("sys.argv", ["monitor", "--run", "--sources", "first"]), \
+             patch("src.main.Config.from_yaml", return_value=self.config), \
+             patch("src.pipeline.SCRAPER_CLASSES", {"first": lambda c: scraper}), \
+             patch("src.pipeline.EventExtractor", return_value=extractor), \
+             patch.object(extractor, "_extract_with_llm", side_effect=TimeoutError("private")) as model:
+            self.assertEqual(main(), 0)
+        self.assertEqual(model.call_count, 2)
+        summary = json.loads((Path(self.config.audit_dir) / "latest-summary.json").read_text())
+        self.assertEqual(summary["runtime_status"], "success")
+        self.assertFalse(build_report(summary).active)
+        self.assertEqual(summary["queue"]["retry"], 1)
+        self.assertEqual(summary["model_timeouts"], 2)
+        self.assertFalse(Path(self.config.article_state_path).exists())
+
+    def test_retry_auth_failure_keeps_real_problem_visible(self):
+        errors = [ExtractionUnavailable("request_timeout", provider="metaordo"),
+                  ExtractionUnavailable("authentication_failed", provider="metaordo", http_status=401)]
+        result = self.run_pipeline({"first": [article()]}, self.extractor(side_effect=errors))
+        self.assertNotEqual(result.runtime_status, "success")
+        self.assertEqual(result.errors, 1)
+        self.assertEqual(result.model_health["reason"], "authentication_failed")
+        self.assertEqual(ArticleQueue.from_config(self.config).get(article())["reason"], "authentication_failed")
+
     def test_actual_model_errors_still_fail_and_keep_article_for_retry(self):
         for index, (reason, status) in enumerate((("authentication_failed", 401), ("rate_limited", 429), ("invalid_response", None))):
             with self.subTest(reason=reason):

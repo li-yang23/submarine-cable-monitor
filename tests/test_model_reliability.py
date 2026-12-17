@@ -62,6 +62,7 @@ class StrictExtractionTests(unittest.TestCase):
         for status, reason, retryable in (
             (402, "balance_exhausted", False), (401, "authentication_failed", False),
             (403, "authentication_failed", False), (429, "rate_limited", True),
+            (408, "request_timeout", True), (504, "request_timeout", True), (524, "request_timeout", True),
             (500, "provider_unavailable", True), (503, "provider_unavailable", True),
             (400, "request_rejected", False),
         ):

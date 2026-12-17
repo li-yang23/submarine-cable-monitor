@@ -76,6 +76,8 @@ def extraction_failure(exc: Exception, provider: str) -> ExtractionUnavailable:
         reason, retryable = "authentication_failed", False
     elif status == 429:
         reason, retryable = "rate_limited", True
+    elif status in (408, 504, 524):
+        reason, retryable = "request_timeout", True
     elif status is not None and status >= 500:
         reason, retryable = "provider_unavailable", True
     elif status is not None:
@@ -217,8 +219,8 @@ Text:
         if self._client is None:
             from openai import OpenAI
 
-            # Failed articles remain queued for a future run. SDK retries can
-            # multiply charges on timeouts, so one attempt is made per run.
+            # The pipeline schedules bounded retries after other articles.
+            # SDK retries here would block them and multiply paid requests.
             kwargs = {"api_key": self.api_key, "timeout": self.request_timeout, "max_retries": 0}
             if self.base_url:
                 kwargs["base_url"] = self.base_url

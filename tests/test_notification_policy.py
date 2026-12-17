@@ -81,6 +81,15 @@ class PolicyTests(unittest.TestCase):
         p = policy.reconcile(state, summary(), [], [], 200)
         self.assertTrue(all(i["status"] == "resolved" for i in p["issues"].values()))
 
+    def test_existing_timeout_records_are_retained_silently_while_other_gaps_still_report(self):
+        p = policy.reconcile({}, summary(failure_details=[failure()]), [], [], 100)
+        p["issues"]["old"] = {"kind": "automatic", "status": "open",
+                              "evidence": {"component": "model", "reason": "request_timeout"}}
+        message, = policy.plan(p, "email", 100 + policy.WEEK)
+        self.assertEqual(message["type"], "digest")
+        self.assertIn("publisher.test/news", message["body"])
+        self.assertEqual(p["issues"]["old"]["status"], "open")
+
     def test_timeout_rate_limit_and_no_user_action_do_not_send_immediately(self):
         for reason in ("request_timeout", "rate_limited", "provider_unavailable"):
             p = policy.reconcile({}, summary(model_health={"available": False, "reason": reason}), [], [], 100)
@@ -148,6 +157,23 @@ class DeliveryTests(unittest.TestCase):
     def call(self, now=100, extra=()):
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             return notify.main(self.args + list(extra), env=self.env, now=now)
+
+    @patch.object(notify, "GitHubNotifier")
+    @patch.object(notify, "send_email")
+    def test_article_timeouts_do_not_send_faults_or_weekly_messages(self, mail, github):
+        self.summary.write_text(json.dumps(summary(
+            model_health={"status": "unknown", "available": None, "reason": "inference_deferred"},
+            model_timeouts=2, timeout_retries=1,
+            failure_details=[failure(http_status=None, error_type="ReadTimeout"), failure(http_status=504)])))
+        self.queue.write_text(json.dumps({"items": {
+            "a": {"status": "retry", "reason": "request_timeout", "attempts": 5},
+            "b": {"status": "retry", "reason": "article_fetch_error", "attempts": 5, "error_type": "ConnectTimeout"}
+        }}))
+        self.assertEqual(self.call(), 0)
+        self.assertEqual(self.call(now=100 + policy.WEEK), 0)
+        mail.assert_not_called()
+        github.assert_not_called()
+        self.assertEqual(json.loads(self.state.read_text())["policy"]["issues"], {})
 
     @patch.object(notify, "GitHubNotifier")
     @patch.object(notify, "send_email")
