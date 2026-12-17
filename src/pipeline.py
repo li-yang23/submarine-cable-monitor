@@ -1,3 +1,4 @@
+from collections import deque
 from copy import deepcopy
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -34,6 +35,8 @@ class PipelineSummary:
     rejected: int = 0
     errors: int = 0
     warnings: int = 0
+    model_timeouts: int = 0
+    timeout_retries: int = 0
     status: str = "success"
     runtime_status: str = "success"
     review_status: str = "clear"
@@ -131,6 +134,10 @@ class MonitorPipeline:
                     self.logger.error("Failed discovering %s: %s", source, type(exc).__name__)
 
             consecutive_model_failures = 0
+            # Keep fetched bodies only in memory. The durable queue records
+            # the retry immediately in case this run stops before the second pass.
+            timed_out = {}
+            retrying = False
             # Fetch one article from each source in turn and acknowledge it only
             # after its events are safely committed. A stopped run loses no URLs.
             while iterators and model_available and time.monotonic() < deadline:
@@ -141,7 +148,8 @@ class MonitorPipeline:
                     try:
                         article = next(iterator)
                     except StopIteration:
-                        audit.emit("source", "completed", source=source)
+                        if not retrying:
+                            audit.emit("source", "completed", source=source)
                         continue
                     except Exception as exc:
                         summary.errors += 1
@@ -157,13 +165,25 @@ class MonitorPipeline:
                     if row["status"] in {"done", "review"}:
                         audit.emit("select", "skipped", **fields, reason="already_processed" if row["status"] == "done" else "awaiting_review")
                         continue
-                    # Respect retry backoff even for third-party scraper adapters.
-                    if row["queue_id"] not in {item["queue_id"] for item in queue.due()}:
-                        continue
+                    if retrying:
+                        if row["status"] != "retry" or row.get("reason") != "request_timeout":
+                            continue
+                        if deadline - time.monotonic() < self.config.llm_request_timeout:
+                            audit.emit("extract", "deferred", **fields, reason="retry_time_budget")
+                            break
+                    elif (row["queue_id"] in timed_out
+                          or row["queue_id"] not in {item["queue_id"] for item in queue.due()}):
+                        continue  # Respect backoff even for third-party scraper adapters.
                     if time.monotonic() >= deadline:
                         audit.emit("process", "deferred", **fields, reason="time_budget")
                         break
-                    summary.articles += 1
+                    if retrying:
+                        queue.mark_attempt(row)
+                        queue.persist()
+                        summary.timeout_retries += 1
+                        audit.emit("extract", "retry", **fields, reason="request_timeout")
+                    else:
+                        summary.articles += 1
                     before_events = deepcopy(self.store.events)
                     changes = []
                     rejected = False
@@ -236,14 +256,19 @@ class MonitorPipeline:
                                 article_state.save()
                             audit.emit("queue", "review" if rejected else "done", **{**fields, "queue_id": row["queue_id"]}, reason="candidates_rejected" if rejected else "processed")
                     except ExtractionUnavailable as exc:
-                        summary.errors += 1
-                        consecutive_model_failures += 1
                         queue.mark_retry(row, exc.reason, error_type=type(exc).__name__, http_status=exc.http_status,
                                          delay_seconds=0 if exc.reason == "balance_exhausted" else None)
                         row["model_provider"] = exc.provider
                         if exc.reason == "balance_exhausted":
                             queue.pause_for_balance(exc.provider)
                         queue.persist()
+                        if exc.reason == "request_timeout":
+                            if not retrying:
+                                timed_out[row["queue_id"]] = article
+                            self._record_timeout(summary, audit, row, exc, row["next_attempt_at"], "llm")
+                            continue
+                        summary.errors += 1
+                        consecutive_model_failures += 1
                         audit.emit("extract", "failed", **fields, reason=exc.reason, provider=exc.provider, http_status=exc.http_status)
                         summary.model_health.update(status="unavailable", available=False, reason=exc.reason,
                                                     provider=exc.provider, http_status=exc.http_status, low_balance=False)
@@ -264,20 +289,31 @@ class MonitorPipeline:
                         queue.persist()
                         audit.emit("process", "failed", **fields, reason="processing_error", **error_details(exc))
                 iterators = remaining
+                if not iterators and timed_out and not retrying:
+                    retrying = True
+                    iterators = [(None, iter(timed_out.values()))]
             if iterators and time.monotonic() >= deadline:
                 audit.emit("collection", "deferred", reason="time_budget")
             if self.config.cross_source_enabled and model_available and not queue.balance_paused():
                 from src.processing.cross_source import CrossSourceRecovery
                 recovery = CrossSourceRecovery(self.config, queue, self.extractor, self.store, article_state,
                                                deadline=recovery_deadline, dry_run=dry_run)
-                for row in recovery.eligible():
+                reviews = deque((row, False) for row in recovery.eligible())
+                while reviews:
+                    row, retrying = reviews.popleft()
                     if time.monotonic() >= recovery.deadline:
                         audit.emit("cross_source", "deferred", **article_fields(row), reason="time_budget")
                         break
+                    if retrying:
+                        if recovery.deadline - time.monotonic() < self.config.llm_request_timeout:
+                            audit.emit("cross_source", "deferred", **article_fields(row), reason="retry_time_budget")
+                            break
+                        summary.timeout_retries += 1
+                        audit.emit("cross_source", "retry", **article_fields(row), reason="request_timeout")
                     try:
                         result = recovery.process(row)
                         if result.get("model_succeeded"):
-                            summary.articles += 1
+                            summary.articles += int(not retrying)
                             summary.model_health = {"status": "available", "available": True, "low_balance": False,
                                 "reason": "inference_succeeded", "provider": getattr(self.extractor, "provider", "unknown")}
                             queue.model_pause = {}
@@ -286,8 +322,18 @@ class MonitorPipeline:
                         summary.inserted += result.get("inserted", 0)
                         summary.merged += result.get("merged", 0)
                     except ExtractionUnavailable as exc:
+                        summary.articles += int(not retrying)
+                        if exc.reason == "request_timeout":
+                            # Preserve the original review/fetch state, including
+                            # any verified candidates. Only reschedule the review.
+                            retry_at = (datetime.now(timezone.utc) + timedelta(minutes=5)).isoformat()
+                            row.setdefault("cross_source", {}).update(reason=exc.reason, next_search_at=retry_at)
+                            queue.persist()
+                            self._record_timeout(summary, audit, row, exc, retry_at, "cross_source")
+                            if not retrying:
+                                reviews.append((row, True))
+                            continue
                         summary.errors += 1
-                        summary.articles += 1
                         queue.mark_retry(row, exc.reason, http_status=exc.http_status,
                                          delay_seconds=0 if exc.reason == "balance_exhausted" else None)
                         row["model_provider"] = exc.provider
@@ -304,7 +350,7 @@ class MonitorPipeline:
                         row["cross_source"]["next_search_at"] = (queue.model_pause["retry_at"] if exc.reason == "balance_exhausted"
                             else (datetime.now(timezone.utc) + timedelta(minutes=5)).isoformat())
                         queue.persist()
-                        # One failed recovery call ends recovery for this run.
+                        # Other model failures still stop recovery for this run.
                         break
         except Exception as exc:
             summary.errors += 1
@@ -339,6 +385,14 @@ class MonitorPipeline:
             audit.finish(summary.to_dict())
             self.logger.info("Audit run %s: %s (%s)", audit.run_id, summary.status, audit.path)
         return summary
+
+    @staticmethod
+    def _record_timeout(summary, audit, row, exc, retry_at, method):
+        summary.model_timeouts += 1
+        if summary.model_health.get("status") == "not_checked":
+            summary.model_health.update(status="unknown", reason="inference_deferred")
+        audit.emit("extract", "deferred", **article_fields(row), reason=exc.reason,
+                   method=method, provider=exc.provider, http_status=exc.http_status, retry_at=retry_at)
 
     def enabled_sources(self) -> list[str]:
         return [name for name in ("google_news", "subtelforum", "submarinenetworks")

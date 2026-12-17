@@ -21,6 +21,15 @@ NETWORK_ERRORS = {"HTTPError", "ReadTimeout", "ConnectTimeout", "Timeout", "Time
                   "PublisherAccessError", "SubscriptionRequiredError"}
 
 
+def article_timeout(item):
+    """Keep automatic per-article retries out of both notification channels."""
+    if item.get("reason") == "request_timeout" and item.get("stage") in {None, "extract", "extraction", "model_health", "fetch", "cross_source_fetch"}:
+        return True
+    if item.get("stage") not in {"fetch", "resolve", "cross_source_fetch"} and item.get("status") != "retry":
+        return False
+    return item.get("http_status") in {408, 504, 524} or "Timeout" in str(item.get("error_type", ""))
+
+
 def external_failure(item):
     """Do not hide programming exceptions merely because they occurred in fetch."""
     return item.get("stage") in EXTERNAL_STAGES and (
@@ -101,12 +110,12 @@ def reconcile(state, summary, queue, records, now, *, summary_error=None, workfl
                 action=f"请在 {provider} 控制台创建有模型调用权限的有效密钥，然后在仓库 Settings → Secrets and variables → Actions 更新 {secret}。" +
                        (f"设置地址：{repo}/settings/secrets/actions 。" if repo else "") + "更新后定时任务会自动重试，请勿将密钥发到邮件或聊天中。",
                 evidence={"component": "model", "provider": provider_id, "reason": "authentication_failed"})
-    elif health.get("available") is False and reason not in {"balance_check_disabled", "balance_check_unsupported"}:
+    elif health.get("available") is False and reason not in {"balance_check_disabled", "balance_check_unsupported", "request_timeout"}:
         observe("automatic", "model_transient", provider + " 暂时调用失败，待自动重试；" + str(reason),
                 evidence={"component": "model", "reason": str(reason)})
 
     for item in summary.get("failure_details", []) + summary.get("unavailable_evidence", []):
-        if item.get("stage") in {"extract", "extraction", "model_health"}:
+        if item.get("stage") in {"extract", "extraction", "model_health"} or article_timeout(item):
             continue
         kind = "external" if external_failure(item) or item in summary.get("unavailable_evidence", []) else "internal"
         observe(kind, identity(item), describe(item) if kind == "external" else "程序处理异常，需修复代码：" + str(item.get("reason")),
@@ -116,7 +125,7 @@ def reconcile(state, summary, queue, records, now, *, summary_error=None, workfl
             continue
         # Short-lived retries are not yet unsolvable. They enter the weekly list
         # only after repeated attempts, or when a durable evidence gap is known.
-        if item.get("status") == "retry" and item.get("attempts", 0) < 3:
+        if article_timeout(item) or (item.get("status") == "retry" and item.get("attempts", 0) < 3):
             continue
         if str(item.get("reason", "")).startswith("model_") or item.get("error_type") == "ExtractionUnavailable" or item.get("reason") in {"balance_exhausted", "authentication_failed", "missing_api_key", "rate_limited"}:
             continue
@@ -165,7 +174,8 @@ def plan(policy, channel, now):
         messages.append({"type": "action", "subject": "[海缆监控] 需要你操作：" + "、".join(i["label"] for _, i in actions),
                          "body": "\n".join(body), "actions": {k: i["episode"] for k, i in actions}})
     if now - delivery.get("last_digest", policy["started_at"]) >= WEEK:
-        unresolved = [(k, i) for k, i in policy["issues"].items() if i["status"] == "open" and i["kind"] != "user"]
+        unresolved = [(k, i) for k, i in policy["issues"].items() if i["status"] == "open" and i["kind"] != "user"
+                      and not article_timeout(i.get("evidence", {}))]
         if unresolved:
             day = datetime.fromtimestamp(now, timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
             lines = [f"截至 {day}，仍未确认解决 {len(unresolved)} 项。你无需操作；原始记录保留，未将未读新闻标成完成。",
