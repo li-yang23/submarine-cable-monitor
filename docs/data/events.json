@@ -319,6 +319,59 @@
   },
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-18T15:18:04+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JpME1xUnprMnpGeE0yN2tOclZUdDYxWC0tU0g0Z3pTNUhZVjV5MXBUTUNJUTBmckMwWC1jWlJYbV9MNjh0Q3BOZHNLTUN4QzFiM3A4ZTJ1clRlMmxDYklUdGFhV1ZQZUxYemF1dUhtUmdwX0dCLXBBekczMlpQMVc5c2FkOVhwMGhQU2RPc1Y3MUhSaXNMaVh3?oc=5",
+    "event_uid": "evt_ec81d38e8782352641fb",
+    "evidence_urls": [
+      "https://www.theopinion.com.pk/internet-slowdown-feared-as-tw1-and-peace-cable-repairs-overlap/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "PEACE submarine cable developed an electrical shunt fault, prompting repair operations that were reported to have started on December 1. The work was expected to continue until December 10.",
+    "original_text_zh": "PEACE海底电缆发生电气分流故障，促使维修作业于12月1日开始。这项工作预计持续到12月10日。",
+    "published_date": "2026-12-09",
+    "raw_data": {
+      "article": {
+        "content": "ISLAMABAD – Internet users across Pakistan may face slower speeds and connection problems as the TW1 international submarine cable undergoes maintenance from December 8 to 19, 2026. The situation has raised concerns because another major undersea cable, PEACE, is also being repaired. Both cables will be undergoing work at the same time, alternative internet routes could come under extra pressure, leading to slower speeds and occasional connectivity issues across the country. TW1 submarine cable is operated by Transworld Associates (TWA). The scheduled maintenance is intended to ensure the continued operation and reliability of the cable system. TWA has arranged alternative international bandwidth. The Pakistan Telecommunication Authority (PTA) will monitor network performance in coordination with relevant telecom operators and international partners throughout the maintenance period. Consumers could experience reduced internet speeds, higher latency and occasional connectivity fluctuations. The extent of the impact will depend on the availability of backup bandwidth and the ability of alternative international routes to handle redirected traffic. The situation has attracted attention because Pakistan has already experienced multiple submarine cable faults during 2026, resulting in connectivity problems and the need to reroute international internet traffic. On July 1, a fault developed in the SEA-ME-WE 5 (SMW5) international submarine cable, affecting internet connectivity across the country. Repair operations were completed on July 3, after which internet services returned to normal. Another fault involving the same cable system was reported on November 18, approximately 11 kilometres off Pakistan’s coastline. The incident caused intermittent connectivity problems as telecom operators redirected traffic through alternative international connections. The PTA announced on November 28 that repair work had been completed. PEACE submarine cable developed an electrical shunt fault, prompting repair operations that were reported to have started on December 1. The work was expected to continue until December 10. PEACE repair schedule overlaps with the first three days of the TW1 maintenance operation, potentially increasing pressure on Pakistan’s remaining international bandwidth capacity. Pakistan Internet Slowdown Timeline Period Cable Development July 1–3, 2026 SMW5 Cable fault and restoration November 18–28, 2026 SMW5 Second reported fault and repair December 1–10, 2026 PEACE Repair operation December 8–19, 2026 TW1 Scheduled maintenance If international bandwidth becomes constrained during the maintenance period, users may notice changes in the performance of several popular online platforms and digital services. Video streaming platforms, including YouTube and Netflix, could experience buffering, slower loading times or reduced streaming quality. Users of Facebook, Instagram and TikTok may also face delays when loading videos, photographs and other content. WhatsApp users could experience delays while sending or receiving large media files, while international downloads may take longer than usual because of reduced available bandwidth. Online gaming could also be affected, particularly for players connecting to international servers. Higher ping, increased latency and unstable connections may disrupt online gameplay. These effects are possible rather than confirmed nationwide disruptions, as the experience will depend on internet service providers’ routing arrangements and available backup capacity. Since TW1 is operated by Transworld Associates, networks that rely heavily on its international capacity could face greater exposure during the maintenance operation. However, the possible impact may not remain limited to Transworld customers. Subscribers of PTCL, StormFiber, Nayatel, Optix and other internet service providers could also experience indirect connectivity issues, depending on their international routing arrangements and reliance on alternative bandwidth providers. Different internet service providers use different combinations of international connections. Therefore, the extent of any slowdown may vary between networks and locations. Pakistan depends on multiple international submarine cable systems to connect its internet networks with the rest of the world. These undersea connections carry international data traffic, supporting everyday activities such as video streaming, social media, online gaming, cloud services and international downloads. When a submarine cable develops a fault or undergoes scheduled maintenance, telecom operators can redirect traffic through other available international connections. Internet Slowdown in Pakistan until November 2",
+        "discovered_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JpME1xUnprMnpGeE0yN2tOclZUdDYxWC0tU0g0Z3pTNUhZVjV5MXBUTUNJUTBmckMwWC1jWlJYbV9MNjh0Q3BOZHNLTUN4QzFiM3A4ZTJ1clRlMmxDYklUdGFhV1ZQZUxYemF1dUhtUmdwX0dCLXBBekczMlpQMVc5c2FkOVhwMGhQU2RPc1Y3MUhSaXNMaVh3?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-09",
+        "queue_id": "2883c74441569c69de3a08f318633b24",
+        "source": "Google News",
+        "title": "Internet slowdown feared as TW1 and PEACE Cable repairs overlap",
+        "url": "https://www.theopinion.com.pk/internet-slowdown-feared-as-tw1-and-peace-cable-repairs-overlap/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": null,
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "PEACE submarine cable developed an electrical shunt fault, prompting repair operations that were reported to have started on December 1. The work was expected to continue until December 10.",
+        "original_text_zh": "PEACE海底电缆发生电气分流故障，促使维修作业于12月1日开始。这项工作预计持续到12月10日。",
+        "reason": "electrical shunt fault",
+        "repair_date": null
+      }
+    },
+    "reason": "electrical shunt fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Internet slowdown feared as TW1 and PEACE Cable repairs overlap",
+    "updated_at": "2026-12-18T15:18:04+00:00",
+    "url": "https://www.theopinion.com.pk/internet-slowdown-feared-as-tw1-and-peace-cable-repairs-overlap/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "around 11 kilometres off Pakistan's coast",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
@@ -861,9 +914,11 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-12-08T02:28:27+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3JCSFJkSVpFMjN4ci12RGdDVW5BeGsyVGhaRkZWRTlNTlExZ29saVViYndrMngyeW5iaUpKbGtuR1J3UzdERjB2QV9nTk1qYVBsRVkxSXYyUEwtQXctZXVsbVZEYXp6UmFsY1JBemtXbnJNUS1SSU1QVXBPT1RMV3NHN0todGpBc201TDMybU1qTHMycm8xU2NsYkxvQ1l5U0Jld0hrQ003NnN6QkpWMm5YZTBiZURWSGlZ?oc=5",
+    "duplicate_count": 1,
     "event_uid": "evt_af43f8e3393eb6c11198",
     "evidence_urls": [
-      "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/"
+      "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
+      "https://www.theopinion.com.pk/internet-slowdown-feared-as-tw1-and-peace-cable-repairs-overlap/"
     ],
     "normalized_cable_id": "SEA-ME-WE 5",
     "occurrence_date": null,
@@ -902,7 +957,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "Internet Slowdown Alert! TW1 Submarine Cable Maintenance to affect Pakistan for another 2 weeks",
-    "updated_at": "2026-12-08T02:28:27+00:00",
+    "updated_at": "2026-12-18T15:18:04+00:00",
     "url": "https://pakobserver.net/internet-slowdown-alert-tw1-submarine-cable-maintenance-to-affect-pakistan-for-another-2-weeks/",
     "verification_status": "rule_verified"
   },
@@ -5080,7 +5135,7 @@
     "cable_name": "SEA-ME-WE 5 (SMW5)",
     "created_at": "2026-11-19T13:35:18+00:00",
     "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFAtcTZSaG95Y3dYMFNfdnNHNHNwRXBJel9RczlXYnFMTTcwQUZGLU1JRFdDbC1PNzIzeUlxaGhoRUVwWC1sLUZMSGRyRkJQclEwb3RPZjlHek54OVNldFo3OThWZ2JhZlpiX1JGaTdfLTY5UzlSdTRFdk53Zml4U0c3NDNTY3BFQ2d0YWxsN2g4eEk?oc=5",
-    "duplicate_count": 19,
+    "duplicate_count": 20,
     "event_uid": "evt_6944432b8d7601d044fe",
     "evidence_urls": [
       "https://deeparrival.com/news/pakistan-embassy-london-nadra-suspension-november-2026/",
@@ -5101,6 +5156,7 @@
       "https://www.neoteo.com/en/pakistan-submarine-cable-fault-what-the-pta-reported",
       "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
       "https://www.techjuice.pk/internet-fault-halts-work-at-district-accounts-office/",
+      "https://www.theopinion.com.pk/internet-slowdown-feared-as-tw1-and-peace-cable-repairs-overlap/",
       "https://www.urdupoint.com/technology/en/detail/pakistan-tech/pakistan-mobile-data-use-rises-3-to-896-gb-in-october-7791.html",
       "https://www.urdupoint.com/technology/en/detail/pakistan-tech/transworld-expects-smw5-cable-repairs-to-finish-by-december-6-7797.html"
     ],
@@ -5141,7 +5197,7 @@
     ],
     "submarine_name": "SEA-ME-WE 5 (SMW5)",
     "title": "PTA Shares Fresh Update on Internet Disruption and Submarine Cable Restoration",
-    "updated_at": "2026-12-09T18:08:36+00:00",
+    "updated_at": "2026-12-18T15:18:04+00:00",
     "url": "https://www.phoneworld.com.pk/pta-internet-disruption-submarine-cable-restoration-update/",
     "verification_status": "rule_verified"
   },
@@ -23368,8 +23424,10 @@
     "cable_name": "SAT-3/West Africa Cable System (WACS)",
     "created_at": "2026-11-16T06:50:43+00:00",
     "discovered_url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
+    "duplicate_count": 1,
     "event_uid": "evt_0bf83fc9226a518beec9",
     "evidence_urls": [
+      "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/",
       "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/"
     ],
     "normalized_cable_id": "SAT-3",
@@ -23409,7 +23467,7 @@
     ],
     "submarine_name": "SAT-3/West Africa Cable System (WACS)",
     "title": "Outages spike in West Africa: Subsea cable damage off Ivory coast - Data Center Dynamics",
-    "updated_at": "2026-11-16T06:50:43+00:00",
+    "updated_at": "2026-12-18T15:14:41+00:00",
     "url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
     "verification_status": "rule_verified"
   },
@@ -23421,11 +23479,13 @@
     "cable_name": "Africa Coast to Europe (ACE)",
     "created_at": "2026-11-16T06:50:43+00:00",
     "discovered_url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
-    "duplicate_count": 1,
+    "duplicate_count": 3,
     "event_uid": "evt_e0a3709a55467283af58",
     "evidence_urls": [
+      "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/",
       "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
-      "https://www.socialnetlink.org/2026/12/17/orange-djoliba-terrestrial-fibre-west-africa-2-4-tbits/"
+      "https://www.socialnetlink.org/2026/12/17/orange-djoliba-terrestrial-fibre-west-africa-2-4-tbits/",
+      "https://www.wearetech.africa/en/fils-uk/news/tech/orange-expands-west-african-fiber-network-to-mitigate-undersea-cable-outages"
     ],
     "normalized_cable_id": "ACE",
     "occurrence_date": "2024-03-14",
@@ -23464,8 +23524,114 @@
     ],
     "submarine_name": "Africa Coast to Europe (ACE)",
     "title": "Outages spike in West Africa: Subsea cable damage off Ivory coast - Data Center Dynamics",
-    "updated_at": "2026-12-18T05:50:01+00:00",
+    "updated_at": "2026-12-18T15:18:35+00:00",
     "url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "off West Africa",
+    "accident_type": "Cut",
+    "affected_area": "West Africa region",
+    "cable_name": "MainOne",
+    "created_at": "2026-12-18T15:14:41+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNbUpHb1hUb1RiWFctSVYwdE52bEFDRWhvTlRrMnd0TDUxVU13anFIWmdRY2RHbDl0ZHdwZEFxb1RROHF6SW4xeVNYb3Bmak9QN2RCd181T2VRYkxsdlNQTW5qeHFXRzRoZ1BOaHJqTGM4dW8xVFJMaQ?oc=5",
+    "event_uid": "evt_e0f3999a346a02707102",
+    "evidence_urls": [
+      "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/"
+    ],
+    "normalized_cable_id": "MAINONE",
+    "occurrence_date": "2024-03-14",
+    "original_text": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+    "original_text_zh": "这些陆路路线的价值在2024年3月14日变得明显，当时西非附近四条海底电缆受损，扰乱了该地区的互联网接入。断裂影响了ACE、MainOne、SAT-3和WACS。",
+    "published_date": "2026-12-18",
+    "raw_data": {
+      "article": {
+        "content": "1.9 min read Orange Plans Sixfold Djoliba Capacity Increase SubTel Forum Staff December 16, 2026 Illustration of terrestrial network routing. Image: iStock. Orange plans to increase the capacity of its Djoliba fiber network sixfold starting in December, giving West African operators more room to move traffic overland when submarine cables fail. In a December 16, 2026, announcement, Orange said capacity would rise from 400 gigabits per second to 2.4 terabits per second across the eight countries the network serves. The additional 2 terabits per second will also help operators handle growing demand on ordinary days, when businesses and other customers rely on the same routes for international connections. The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS. The Internet Society found that local operators used fiber links across national borders to reach Google’s Equiano cable, which remained available. For a landlocked country like Burkina Faso, the ability to reach a working cable through a neighboring country can determine whether customers stay connected during a disruption at sea. Orange said its equipment supplier activated an extra 100 gigabits per second on parts of Djoliba during the 2024 outages, lifting capacity on those sections to 500 gigabits per second. Within four hours, Orange had mobilized 450 gigabits per second to redirect some of the traffic from its affected subsidiaries. The response illustrates a practical limit on recovery. Even when operators can reach another submarine cable, the land routes leading to it need enough spare capacity to take on traffic from the damaged systems. Djoliba spans more than 12,000 kilometers of terrestrial fiber and connects to submarine cables and Orange’s international networks. It serves Senegal, Côte d’Ivoire, Mali, Burkina Faso, Guinea, Liberia, Ghana and Nigeria. Orange is also extending the network to Guinea-Bissau, Sierra Leone and the Democratic Republic of the Congo, with service in those countries scheduled for 2027. On the existing network, Orange said a June trial between Dakar and Bamako carried 800 gigabits per second over nearly 1,400 kilometers without having to regenerate the optical signal along the way. Earlier STF coverage of the West African cable breaks Internet Society analysis of the 2024 outages View source Published On: December 18, 2026 Tags: Orange , West Africa",
+        "discovered_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNbUpHb1hUb1RiWFctSVYwdE52bEFDRWhvTlRrMnd0TDUxVU13anFIWmdRY2RHbDl0ZHdwZEFxb1RROHF6SW4xeVNYb3Bmak9QN2RCd181T2VRYkxsdlNQTW5qeHFXRzRoZ1BOaHJqTGM4dW8xVFJMaQ?oc=5",
+        "keyword": "subsea cable disruption",
+        "published_date": "2026-12-18",
+        "queue_id": "5ec3e938d2d36de137de4316ebad1863",
+        "source": "Google News",
+        "title": "Orange Plans Sixfold Djoliba Capacity Increase",
+        "url": "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/"
+      },
+      "extracted": {
+        "accident_location": "off West Africa",
+        "accident_type": "Cut",
+        "affected_area": "West Africa region",
+        "cable_name": "MainOne",
+        "occurrence_date": "2024-03-14",
+        "occurrence_date_evidence": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+        "original_text": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+        "original_text_zh": "这些陆路路线的价值在2024年3月14日变得明显，当时西非附近四条海底电缆受损，扰乱了该地区的互联网接入。断裂影响了ACE、MainOne、SAT-3和WACS。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "MainOne",
+    "title": "Orange Plans Sixfold Djoliba Capacity Increase",
+    "updated_at": "2026-12-18T15:14:41+00:00",
+    "url": "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "off West Africa",
+    "accident_type": "Cut",
+    "affected_area": "West Africa region",
+    "cable_name": "WACS",
+    "created_at": "2026-12-18T15:14:41+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNbUpHb1hUb1RiWFctSVYwdE52bEFDRWhvTlRrMnd0TDUxVU13anFIWmdRY2RHbDl0ZHdwZEFxb1RROHF6SW4xeVNYb3Bmak9QN2RCd181T2VRYkxsdlNQTW5qeHFXRzRoZ1BOaHJqTGM4dW8xVFJMaQ?oc=5",
+    "event_uid": "evt_1067c0899b5ecc26f68a",
+    "evidence_urls": [
+      "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/"
+    ],
+    "normalized_cable_id": "WACS",
+    "occurrence_date": "2024-03-14",
+    "original_text": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+    "original_text_zh": "这些陆路路线的价值在2024年3月14日变得明显，当时西非附近四条海底电缆受损，扰乱了该地区的互联网接入。断裂影响了ACE、MainOne、SAT-3和WACS。",
+    "published_date": "2026-12-18",
+    "raw_data": {
+      "article": {
+        "content": "1.9 min read Orange Plans Sixfold Djoliba Capacity Increase SubTel Forum Staff December 16, 2026 Illustration of terrestrial network routing. Image: iStock. Orange plans to increase the capacity of its Djoliba fiber network sixfold starting in December, giving West African operators more room to move traffic overland when submarine cables fail. In a December 16, 2026, announcement, Orange said capacity would rise from 400 gigabits per second to 2.4 terabits per second across the eight countries the network serves. The additional 2 terabits per second will also help operators handle growing demand on ordinary days, when businesses and other customers rely on the same routes for international connections. The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS. The Internet Society found that local operators used fiber links across national borders to reach Google’s Equiano cable, which remained available. For a landlocked country like Burkina Faso, the ability to reach a working cable through a neighboring country can determine whether customers stay connected during a disruption at sea. Orange said its equipment supplier activated an extra 100 gigabits per second on parts of Djoliba during the 2024 outages, lifting capacity on those sections to 500 gigabits per second. Within four hours, Orange had mobilized 450 gigabits per second to redirect some of the traffic from its affected subsidiaries. The response illustrates a practical limit on recovery. Even when operators can reach another submarine cable, the land routes leading to it need enough spare capacity to take on traffic from the damaged systems. Djoliba spans more than 12,000 kilometers of terrestrial fiber and connects to submarine cables and Orange’s international networks. It serves Senegal, Côte d’Ivoire, Mali, Burkina Faso, Guinea, Liberia, Ghana and Nigeria. Orange is also extending the network to Guinea-Bissau, Sierra Leone and the Democratic Republic of the Congo, with service in those countries scheduled for 2027. On the existing network, Orange said a June trial between Dakar and Bamako carried 800 gigabits per second over nearly 1,400 kilometers without having to regenerate the optical signal along the way. Earlier STF coverage of the West African cable breaks Internet Society analysis of the 2024 outages View source Published On: December 18, 2026 Tags: Orange , West Africa",
+        "discovered_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNbUpHb1hUb1RiWFctSVYwdE52bEFDRWhvTlRrMnd0TDUxVU13anFIWmdRY2RHbDl0ZHdwZEFxb1RROHF6SW4xeVNYb3Bmak9QN2RCd181T2VRYkxsdlNQTW5qeHFXRzRoZ1BOaHJqTGM4dW8xVFJMaQ?oc=5",
+        "keyword": "subsea cable disruption",
+        "published_date": "2026-12-18",
+        "queue_id": "5ec3e938d2d36de137de4316ebad1863",
+        "source": "Google News",
+        "title": "Orange Plans Sixfold Djoliba Capacity Increase",
+        "url": "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/"
+      },
+      "extracted": {
+        "accident_location": "off West Africa",
+        "accident_type": "Cut",
+        "affected_area": "West Africa region",
+        "cable_name": "WACS",
+        "occurrence_date": "2024-03-14",
+        "occurrence_date_evidence": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+        "original_text": "The value of those overland routes became clear on March 14, 2024, when damage to four submarine cables off West Africa disrupted internet access across the region. The breaks affected ACE, MainOne, SAT-3 and WACS.",
+        "original_text_zh": "这些陆路路线的价值在2024年3月14日变得明显，当时西非附近四条海底电缆受损，扰乱了该地区的互联网接入。断裂影响了ACE、MainOne、SAT-3和WACS。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "WACS",
+    "title": "Orange Plans Sixfold Djoliba Capacity Increase",
+    "updated_at": "2026-12-18T15:14:41+00:00",
+    "url": "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/",
     "verification_status": "rule_verified"
   },
   {
