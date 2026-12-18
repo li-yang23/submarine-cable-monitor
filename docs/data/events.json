@@ -160,6 +160,165 @@
   },
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "PEACE",
+    "created_at": "2026-12-18T05:42:52+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+    "event_uid": "evt_4929e81e1996c0c2b883",
+    "evidence_urls": [
+      "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+    ],
+    "normalized_cable_id": "PEACE",
+    "occurrence_date": null,
+    "original_text": "On December 1, PTA announced repair work on the PEACE submarine cable following an electrical fault. The repairs are expected to continue until December 10, with Cybernet arranging additional internet capacity to minimize disruptions.",
+    "original_text_zh": "12月1日，PTA宣布在发生电气故障后对PEACE海底电缆进行维修工作。维修预计将持续到12月10日，Cybernet正在安排额外的互联网容量以尽量减少中断。",
+    "published_date": "2026-12-09",
+    "raw_data": {
+      "article": {
+        "content": "Nayatel has warned its customers in six Pakistani cities of possible internet slowdowns until December 19 due to maintenance work on the TW1 international submarine cable. According to a service advisory issued by the internet service provider, the maintenance work began on December 8 and may affect users in Islamabad, Rawalpindi, Faisalabad, Wah Cantt, Taxila, and Attock. Customers may experience slower speeds while using social media platforms, streaming videos, accessing cloud services and office applications, and playing online games. Internet traffic routed through the Middle East may also be affected. However, Nayatel said internet traffic to all other destinations would continue to operate as usual. The company has advised online gamers to use its Optimus service and select the Eastern region for an optimized connection during the maintenance period. The repair work is expected to be completed by December 19, subject to repair conditions. ALSO READ Major ISP Warns of Yet Another Internet Slowdown in Pakistan Recent Internet Disruptions in Pakistan The latest advisory follows an announcement by the Pakistan Telecommunication Authority (PTA) on December 7. Transworld Associates, which operates the TW1 cable, has arranged additional bandwidth through alternative international connections to minimize disruptions. This marks the third submarine cable issue reported in Pakistan in less than a month. On December 1, PTA announced repair work on the PEACE submarine cable following an electrical fault. The repairs are expected to continue until December 10, with Cybernet arranging additional internet capacity to minimize disruptions. Earlier, on November 18, PTA reported a fault in the SEA-ME-WE 5 (SMW5) submarine cable around 11 kilometers off Pakistan’s coast, affecting internet connectivity and service quality. Normal internet services were restored on November 28. The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan before repairs were completed on July 3. Submarine cables carry international internet traffic between Pakistan and the rest of the world. Damage to these cables can reduce available bandwidth and result in slower internet speeds, particularly during peak usage hours. Stay Connected with ProPakistani Get the latest tech news, telecom insights, and product launches wherever you prefer. Follow on Google Discover Add as a preferred Source on Google Follow on Google News Join WhatsApp See more ProPakistani stories in Google Search and Top Stories. Aasil Ahmed 0 Shares Internet for military and government should work fine, for others no problem. Reply",
+        "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-09",
+        "queue_id": "0198e621c32d351aa92a2b77b4b7c107",
+        "source": "Google News",
+        "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+        "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "PEACE",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "On December 1, PTA announced repair work on the PEACE submarine cable following an electrical fault. The repairs are expected to continue until December 10, with Cybernet arranging additional internet capacity to minimize disruptions.",
+        "original_text_zh": "12月1日，PTA宣布在发生电气故障后对PEACE海底电缆进行维修工作。维修预计将持续到12月10日，Cybernet正在安排额外的互联网容量以尽量减少中断。",
+        "reason": "electrical fault",
+        "repair_date": null
+      }
+    },
+    "reason": "electrical fault",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "PEACE",
+    "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+    "updated_at": "2026-12-18T05:42:52+00:00",
+    "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "around 11 kilometers off Pakistan’s coast",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-12-18T05:42:52+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+    "event_uid": "evt_287e13fcf04c51aa5ac8",
+    "evidence_urls": [
+      "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "Earlier, on November 18, PTA reported a fault in the SEA-ME-WE 5 (SMW5) submarine cable around 11 kilometers off Pakistan’s coast, affecting internet connectivity and service quality. Normal internet services were restored on November 28.",
+    "original_text_zh": "早些时候，在11月18日，PTA报告称，在巴基斯坦海岸约11公里处的SEA-ME-WE 5（SMW5）海底电缆发生故障，影响了互联网连接和服务质量。正常的互联网服务已于11月28日恢复。",
+    "published_date": "2026-12-09",
+    "raw_data": {
+      "article": {
+        "content": "Nayatel has warned its customers in six Pakistani cities of possible internet slowdowns until December 19 due to maintenance work on the TW1 international submarine cable. According to a service advisory issued by the internet service provider, the maintenance work began on December 8 and may affect users in Islamabad, Rawalpindi, Faisalabad, Wah Cantt, Taxila, and Attock. Customers may experience slower speeds while using social media platforms, streaming videos, accessing cloud services and office applications, and playing online games. Internet traffic routed through the Middle East may also be affected. However, Nayatel said internet traffic to all other destinations would continue to operate as usual. The company has advised online gamers to use its Optimus service and select the Eastern region for an optimized connection during the maintenance period. The repair work is expected to be completed by December 19, subject to repair conditions. ALSO READ Major ISP Warns of Yet Another Internet Slowdown in Pakistan Recent Internet Disruptions in Pakistan The latest advisory follows an announcement by the Pakistan Telecommunication Authority (PTA) on December 7. Transworld Associates, which operates the TW1 cable, has arranged additional bandwidth through alternative international connections to minimize disruptions. This marks the third submarine cable issue reported in Pakistan in less than a month. On December 1, PTA announced repair work on the PEACE submarine cable following an electrical fault. The repairs are expected to continue until December 10, with Cybernet arranging additional internet capacity to minimize disruptions. Earlier, on November 18, PTA reported a fault in the SEA-ME-WE 5 (SMW5) submarine cable around 11 kilometers off Pakistan’s coast, affecting internet connectivity and service quality. Normal internet services were restored on November 28. The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan before repairs were completed on July 3. Submarine cables carry international internet traffic between Pakistan and the rest of the world. Damage to these cables can reduce available bandwidth and result in slower internet speeds, particularly during peak usage hours. Stay Connected with ProPakistani Get the latest tech news, telecom insights, and product launches wherever you prefer. Follow on Google Discover Add as a preferred Source on Google Follow on Google News Join WhatsApp See more ProPakistani stories in Google Search and Top Stories. Aasil Ahmed 0 Shares Internet for military and government should work fine, for others no problem. Reply",
+        "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-09",
+        "queue_id": "0198e621c32d351aa92a2b77b4b7c107",
+        "source": "Google News",
+        "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+        "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+      },
+      "extracted": {
+        "accident_location": "around 11 kilometers off Pakistan’s coast",
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "Earlier, on November 18, PTA reported a fault in the SEA-ME-WE 5 (SMW5) submarine cable around 11 kilometers off Pakistan’s coast, affecting internet connectivity and service quality. Normal internet services were restored on November 28.",
+        "original_text_zh": "早些时候，在11月18日，PTA报告称，在巴基斯坦海岸约11公里处的SEA-ME-WE 5（SMW5）海底电缆发生故障，影响了互联网连接和服务质量。正常的互联网服务已于11月28日恢复。",
+        "reason": null,
+        "repair_date": "2026-11-28"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-11-28",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+    "updated_at": "2026-12-18T05:42:52+00:00",
+    "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "",
+    "accident_type": "Limit",
+    "affected_area": "Pakistan",
+    "cable_name": "SEA-ME-WE 5 (SMW5)",
+    "created_at": "2026-12-18T05:42:52+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+    "event_uid": "evt_cb43814842ad16b783c7",
+    "evidence_urls": [
+      "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 5",
+    "occurrence_date": null,
+    "original_text": "The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan before repairs were completed on July 3.",
+    "original_text_zh": "同一根电缆今年7月1日也发生故障，导致巴基斯坦各地出现大范围连接问题，维修工作于7月3日完成。",
+    "published_date": "2026-12-09",
+    "raw_data": {
+      "article": {
+        "content": "Nayatel has warned its customers in six Pakistani cities of possible internet slowdowns until December 19 due to maintenance work on the TW1 international submarine cable. According to a service advisory issued by the internet service provider, the maintenance work began on December 8 and may affect users in Islamabad, Rawalpindi, Faisalabad, Wah Cantt, Taxila, and Attock. Customers may experience slower speeds while using social media platforms, streaming videos, accessing cloud services and office applications, and playing online games. Internet traffic routed through the Middle East may also be affected. However, Nayatel said internet traffic to all other destinations would continue to operate as usual. The company has advised online gamers to use its Optimus service and select the Eastern region for an optimized connection during the maintenance period. The repair work is expected to be completed by December 19, subject to repair conditions. ALSO READ Major ISP Warns of Yet Another Internet Slowdown in Pakistan Recent Internet Disruptions in Pakistan The latest advisory follows an announcement by the Pakistan Telecommunication Authority (PTA) on December 7. Transworld Associates, which operates the TW1 cable, has arranged additional bandwidth through alternative international connections to minimize disruptions. This marks the third submarine cable issue reported in Pakistan in less than a month. On December 1, PTA announced repair work on the PEACE submarine cable following an electrical fault. The repairs are expected to continue until December 10, with Cybernet arranging additional internet capacity to minimize disruptions. Earlier, on November 18, PTA reported a fault in the SEA-ME-WE 5 (SMW5) submarine cable around 11 kilometers off Pakistan’s coast, affecting internet connectivity and service quality. Normal internet services were restored on November 28. The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan before repairs were completed on July 3. Submarine cables carry international internet traffic between Pakistan and the rest of the world. Damage to these cables can reduce available bandwidth and result in slower internet speeds, particularly during peak usage hours. Stay Connected with ProPakistani Get the latest tech news, telecom insights, and product launches wherever you prefer. Follow on Google Discover Add as a preferred Source on Google Follow on Google News Join WhatsApp See more ProPakistani stories in Google Search and Top Stories. Aasil Ahmed 0 Shares Internet for military and government should work fine, for others no problem. Reply",
+        "discovered_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3RrRWRNWXdMa3huanJLekM3RmpBWTBfd1NQZWxkRzJqU1JSUDlVbmFIT1dsaVFDUDQxUzVTR0QwOTd3Nmx5N1RJeEpXeGNud1FPV0RLMDdBNVN4ZHR6Um1MbkJQZnZCY3YtZmxsa1YwNEtzSUZDcXVtWUVGS1p0UFNfQjZ2UGxHelBUTFpuQVBMdzdfek5Ec2tRUjc4cWV60gGmAUFVX3lxTE94enZLT29vVjBVM2pjNkVkWkZadVl1OUN0N21qYzFWamlxakp0SW9CN1g1Zy1KbVBUWkd5dGpMczB6cFpOQ2o2VGlwTVVPTGdreTVyQVVYWGN4aFBvdVV6NjFfVXViQk5iSS1EbEk1MTlwOXZNYlFFZTVUTU9TWk5wekp5ZGwzX2VYZTBkLTV5UTl2bXBqN2otc3NHczA2aFpqRTNNWlE?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-09",
+        "queue_id": "0198e621c32d351aa92a2b77b4b7c107",
+        "source": "Google News",
+        "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+        "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/"
+      },
+      "extracted": {
+        "accident_location": null,
+        "accident_type": "Limit",
+        "affected_area": "Pakistan",
+        "cable_name": "SEA-ME-WE 5 (SMW5)",
+        "occurrence_date": "2026-07-01",
+        "occurrence_date_evidence": "The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan",
+        "original_text": "The same cable also suffered a fault on July 1 this year, causing widespread connectivity issues across Pakistan before repairs were completed on July 3.",
+        "original_text_zh": "同一根电缆今年7月1日也发生故障，导致巴基斯坦各地出现大范围连接问题，维修工作于7月3日完成。",
+        "reason": null,
+        "repair_date": "2026-07-03"
+      }
+    },
+    "reason": "",
+    "repair_date": "2026-07-03",
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SEA-ME-WE 5 (SMW5)",
+    "title": "Nayatel Warns of Internet Slowdowns in 6 Major Pakistani Cities",
+    "updated_at": "2026-12-18T05:42:52+00:00",
+    "url": "https://propakistani.pk/2026/12/09/nayatel-warns-of-internet-slowdowns-in-6-major-pakistani-cities/",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "around 11 kilometres off Pakistan's coast",
     "accident_type": "Limit",
     "affected_area": "Pakistan",
@@ -23262,9 +23421,11 @@
     "cable_name": "Africa Coast to Europe (ACE)",
     "created_at": "2026-11-16T06:50:43+00:00",
     "discovered_url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
+    "duplicate_count": 1,
     "event_uid": "evt_e0a3709a55467283af58",
     "evidence_urls": [
-      "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/"
+      "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
+      "https://www.socialnetlink.org/2026/12/17/orange-djoliba-terrestrial-fibre-west-africa-2-4-tbits/"
     ],
     "normalized_cable_id": "ACE",
     "occurrence_date": "2024-03-14",
@@ -23303,7 +23464,7 @@
     ],
     "submarine_name": "Africa Coast to Europe (ACE)",
     "title": "Outages spike in West Africa: Subsea cable damage off Ivory coast - Data Center Dynamics",
-    "updated_at": "2026-11-16T06:50:43+00:00",
+    "updated_at": "2026-12-18T05:50:01+00:00",
     "url": "https://www.datacenterdynamics.com/en/news/outages-spike-in-west-africa-possible-cable-damage-off-ivory-coast/",
     "verification_status": "rule_verified"
   },
@@ -28307,6 +28468,59 @@
     "title": "Submarine Cable Cuts in Jan-Feb, 2008 in the Persian Gulf and the Mediterranean",
     "updated_at": "2026-12-04T01:22:35+00:00",
     "url": "https://www.submarinenetworks.com/en/nv/news/cable-cuts-in-jan-feb-2008",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Off the southern coast of Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Internet services across many Asian countries",
+    "cable_name": "",
+    "created_at": "2026-12-18T05:47:44+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkNzUTd5N2FGSFJLSVRDNzJZdXN1U3hkeUVjbXpKVVFKZ2dYcE5qd2c5ZnZtOWE3bHZQbURFaDNsY3piV0dyUlFuV3FUUTFBakpWZmhTYXg2WHpRRGV6LTRHMEpZdWhrcUxOTFFtcXJBV1hEY1h2TnZodDIyUFd5ckltTWlQemFabmJZNVRnRUctZw?oc=5",
+    "event_uid": "evt_3ce2c3603f54d1da50bc",
+    "evidence_urls": [
+      "https://www.prospectmagazine.co.uk/culture/75935/undersea-internet-cables-security-books"
+    ],
+    "normalized_cable_id": "",
+    "occurrence_date": "2006-12-26",
+    "original_text": "Cables are also vulnerable to damage from accidents, especially in shallow water, and from natural causes, as happened on 26th December 2006, when, as Subramanian describes, a magnitude 7.0 earthquake struck off the southern coast of Taiwan. It severed eight submarine cables and disrupted internet services across many Asian countries.",
+    "original_text_zh": "电缆也容易因事故而受损，尤其是在浅水区，也容易因自然原因受损，正如2006年12月26日发生的情况：当时，正如Subramanian所描述的那样，台湾南部海岸附近发生7.0级地震。地震切断了八条海底电缆，并扰乱了亚洲许多国家的互联网服务。",
+    "published_date": "2026-12-16",
+    "raw_data": {
+      "article": {
+        "content": "© David Fleetham / Alamy Culture From the January/February 2027 issue The undersea cables our enemies are watching Almost all international internet traffic travels along the ocean floor—and it is dangerously exposed By Isabel Hilton December 16, 2026 When we reflect on significant events and the people behind them, we tend to default to the battlefield or the political arena. Heroic engineering, arguably among the most important forces in creating today’s world, can be overlooked. One undervalued contribution to the building of our world is that of Cyrus Field, an American paper merchant who, in the 1850s, became obsessed to the point of destruction with the idea that, if he could lay a 2,000-mile telegraph cable across the floor of the Atlantic Ocean, there would be peace on earth. As James M Tabor explains in Lightning Beneath the Sea , Field was neither a scientist nor an engineer and had little understanding of the complexities of the challenge when he embarked upon it in 1854. There were many failures: the cable broke repeatedly; there was suspected sabotage; ships proved too small to carry the necessary equipment; there were catastrophic accidents, three failed attempts and enormous sums of money poured onto the ocean floor. He became an object of ridicule. But 12 years later, in June 1866, the Great Eastern, the largest ship afloat, sailed from Sheerness with 2,374 nautical miles of cable and 8,000 tonnes of coal on board. In July, it anchored in a small Newfoundland settlement called Heart’s Content, its task complete. At the fourth attempt, the first lasting transatlantic cable had finally been laid. On 27th July, Queen Victoria sent telegraphic congratulations to the United States president, Andrew Johnson. The president responded that afternoon, echoing the hope that the cable would serve to strengthen “peace and amity” between the UK and the US. Peace and amity were not instantly forthcoming, but there was excitement in abundance. After his many tribulations, Field was hailed as the greatest living American, though, in a further twist, not only would he die almost penniless in 1892 and be largely forgotte﻿n, but the technology his cable served would be superseded. Nevertheless, through his dogged determination, he had laid the foundation of the modern world. Today, about 99 per cent of international internet traffic travels along the ocean floor: glass fibres no thicker than a human hair, wrapped in steel, copper and tar-soaked nylon, make up cables no thicker than a garden hose. There are roughly 600 of them around the world, collectively stretching for some 870,000 miles. Far from reinforcing world peace, this critical undersea infrastructure is the focus of urgent strategic concern as the postwar order breaks down and formerly stable international relations harden into confrontation. Today’s networks are supercharged strategic assets, underpinning all the technologies on which modern societies depend, as well as being vital to intelligence, military command and control. In January 2025, the then defence secretary, John Healey, told the Commons that he had ordered a submarine to surface close to the Yantar, a Russian “oceanographic research” ship, as a warning. The ship carries two crewed deep-sea submersibles and is notorious for loitering near subsea infrastructure, frequently with its identification systems turned off. It is part of an extensive Russian effort to map the points at which, when the need arises, critical cables could be severed. In November 2025, during several weeks spent off the north of Scotland, the Yantar ventured within 45 miles of the coast. When an RAF patrol began to monitor its movements, the Yantar directed laser beams at its pilots. This strategic contest is the subject of three timely books: Katja Bego’s Deep Connections , Samanth Subramanian’s The Web Beneath the Waves and Elisabeth Braw’s Undersea Wa﻿r . All three tell compelling stories and make powerful cases for paying attention to this neglected domain. The UK government certainly understands the problem: after all, as Bego points out, the British were the dominant cable power from the mid-19th to the mid-20th century and knew that cables were both a strategic asset and a military target. London set out to wire the empire with cables that never touched territory it did not control. This near-monopoly position forced other powers to rely on British cables, a dependency the UK ­government could weaponise by cutting off access or by tapping into the traffic. It took full advantage of both: Britain twice severed German cables, once at the beginning of the First World War and again at the start of the Second. Cables are also vulnerable to damage from accidents, especially in shallow water, and from natural causes, as happened on 26th December 2006, when, as Subramanian describes, a magnitude 7.0 earthquake struck off the southern coast of Taiwan. It severed eight submarine cables and disrupted internet services across many Asian countries. When the Hunga Tonga-Hunga Ha’apai volcano erupted in January 2022, underwater flows of rock and sediment sliced through the seabed and severed Tonga’s only international cable, along with the domestic link to its northern islands. Across the islands, phones went dead, banks could not check balances and the remittances that many depended on stopped arriving. But in February 2023, when two cables connecting Taiwan to Nangan, the main island of its Matsu archipelago close to the Chinese coast, were cut, the suspected culprits were not an earthquake but two Chinese ships dragging anchors across them. In another eye-catching episode, in October 2023, the Chinese captain of the ship the Newnew Polar Bear dragged his anchor in an eccentric passage across the Baltic, escorted by the Sevmorput, a nuclear-powered Russian merchant ship. He claimed that the damage done to energy pipelines and communications cables was entirely accidental. Both ships left the area, sailing beyond any Baltic state’s coastal jurisdiction. Braw details a long series of similar episodes involving, among others, the Balticconnector and Nord Stream pipelines, and C-Lion1, the Arelion cables and the Elisa cables. Merchant and fishing vessels can do serious damage, and Russia’s shadow fleet uses both to gather intelligence and map cables. Even if sabotage is identified quickly, the jurisdiction of coastal states does not extend beyond the 12 nautical miles of their territorial waters, which leaves international waters as a legal no-man’s land. As Subramanian points out, if a Panama-flagged ship with an Indian crew cuts a cable owned by British, South African and American companies in international waters, no one can be confident who should be on trial—or where. The growing number of incidents has already triggered a security response: Nato launched its Baltic Sentry mission in January 2025 to protect critical undersea infrastructure in the Baltic Sea, and Britain now sends warships to patrol its cable approaches﻿. But attribution and legal remedy remain elusive. In busy shipping lanes, dragged anchors and inadequate charts can cause genuine accidents, but these vulnerabilities also make cables an ideal grey-zone target. Taiwan’s Matsu islands, just six miles off the coast of mainland China, suffered cable damage on 27 occasions in the five years up to 2023, but it remains unclear how many could be counted as sabotage. There is at present no realistic ­substitute for cables. Where a single cable carries many terabits of data, satellite constellations offer a few gigabits a second at best: useful in an emergency but not up to the scale of ­everyday demand. The cable industry, once a club of state telecoms and their suppliers, is increasingly the preserve of four American companies in a system that is bigger, more privately owned and more political than ever. Its weaknesses lie in the gaps in jurisdiction, the lack of backup systems and a shortage of the ships, spares and regulations needed to effect speedy repairs. By one estimate, Google, Meta, ­Amazon and Microsoft fund more than 80 per cent of new cable capacity and, in 2021, they accounted for 69 per cent of international capacity in use. Meta’s 2Africa project, a $1bn cable that aims to loop the entire continent, promises cheaper data in a region where mobile internet remains patchy and expensive. But, as Subramanian points out, it also gives one multinational company a controlling influence over the connections and data of an entire continent. Meta has further plans: its Project Waterworth will run for around 50,000km, linking five continents, routed to avoid the risks of both the Red Sea and the South China Sea. As AI demands ever more capacity, the hyperscalers’ dominance is likely to deepen unless governments grow uncomfortable with depending on private companies that are too big to regulate or control. The rivalry between China and the US is also playing out in the battle for cable control. In 2024, the Biden administration’s State Department released the “New York Joint Statement on the Security and Resilience of Undersea Cables in a Globally Digitalized World”, pledging to work collectively and individually to ensure the safety of subsea cables. It was endorsed by 30 countries, though not by China or Russia. In the past decade, the US has used its licensing powers to push Chinese suppliers such as HMN Tech, formerly ­Huawei Marine Networks, out of cable projects, including those that never touch American soil, and even where they were cheaper than rival bids. The US Federal Communications Commission now bans Chinese equipment from licences issued to the operators of submarine line terminal equipment and has sped up approvals for trusted operators such as Google and Meta. Beijing is responding in kind. It controls permits for cabling in the waters it claims in the South China Sea, and applicants can wait up to seven years for approval. China also insists that repairs far beyond international law’s 12-mile limit require its permission and is building its own parallel cable network. The likely result will be rival systems with fewer shared backups. When damage does occur, Subramanian argues, repair capacity is a bottleneck. The world currently has only about 70 dedicated cable ships, many of them old, and there are shortages of commercial ships, spares, crews and war-risk insurance. Taiwan, where the stakes are highest, has no repair vessel of its own. Tonga’s experience shows what the lack of sovereign repair capacity means in practice. Mending its international cable cost $1.8m and took five weeks, partly because the repair ship had to wait for an engineer to fly in during the pandemic. The shorter domestic cable needed 65 miles of replacement that was not in stock, and a factory swamped by hyperscaler orders made Tonga wait six months. It took 19 months for broadband to return to the outer islands, and the region’s maintenance contractor then abandoned its contract in favour of the greater profits of laying new cable. In September 2025, a joint parliamentary committee on national security pronounced the UK government “too timid” in defending its cables. While concluding there was no imminent threat to national connectivity, it recommended hardening landing stations﻿, training naval reservists in cable repair and acquiring a sovereign repair ship by 2030. In response, the government announced an Undersea Infrastructure Security Oversight Board, committed to greater protection and to planning a response to coordinated sabotage. Europe is moving in a similar direction: the EU adopted an Action Plan on Cable Security in February 2025, and Nato now patrols the Baltic. As the pace of cable-­laying accelerates, governments may have to choose between an American licensing regime and a Chinese offer, while scrambling to secure the cables they already have. They used to laugh at Cyrus Field, that paper merchant with the big ideas. No one’s laughing now. Isabel Hilton is a contributing editor Isabel Hilton is a contributing editor Books Culture Infrastructure Please enable JavaScript to view the comments powered by Disqus. Popular in Culture Anita Brookner is one of the greats The left needs an answer to inflation Helen Garner on football, boys and growing old",
+        "discovered_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkNzUTd5N2FGSFJLSVRDNzJZdXN1U3hkeUVjbXpKVVFKZ2dYcE5qd2c5ZnZtOWE3bHZQbURFaDNsY3piV0dyUlFuV3FUUTFBakpWZmhTYXg2WHpRRGV6LTRHMEpZdWhrcUxOTFFtcXJBV1hEY1h2TnZodDIyUFd5ckltTWlQemFabmJZNVRnRUctZw?oc=5",
+        "keyword": "undersea cable damage",
+        "published_date": "2026-12-16",
+        "queue_id": "3ed8c92fef235899b4e2f5bb1627c6af",
+        "source": "Google News",
+        "title": "The undersea cables our enemies are watching",
+        "url": "https://www.prospectmagazine.co.uk/culture/75935/undersea-internet-cables-security-books"
+      },
+      "extracted": {
+        "accident_location": "Off the southern coast of Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Internet services across many Asian countries",
+        "cable_name": "",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "on 26th December 2006, when, as Subramanian describes, a magnitude 7.0 earthquake struck off the southern coast of Taiwan. It severed eight submarine cables and disrupted internet services across many Asian countries.",
+        "original_text": "Cables are also vulnerable to damage from accidents, especially in shallow water, and from natural causes, as happened on 26th December 2006, when, as Subramanian describes, a magnitude 7.0 earthquake struck off the southern coast of Taiwan. It severed eight submarine cables and disrupted internet services across many Asian countries.",
+        "original_text_zh": "电缆也容易因事故而受损，尤其是在浅水区，也容易因自然原因受损，正如2006年12月26日发生的情况：当时，正如Subramanian所描述的那样，台湾南部海岸附近发生7.0级地震。地震切断了八条海底电缆，并扰乱了亚洲许多国家的互联网服务。",
+        "reason": "Magnitude 7.0 earthquake off the southern coast of Taiwan",
+        "repair_date": null
+      }
+    },
+    "reason": "Magnitude 7.0 earthquake off the southern coast of Taiwan",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "",
+    "title": "The undersea cables our enemies are watching",
+    "updated_at": "2026-12-18T05:47:44+00:00",
+    "url": "https://www.prospectmagazine.co.uk/culture/75935/undersea-internet-cables-security-books",
     "verification_status": "rule_verified"
   },
   {
