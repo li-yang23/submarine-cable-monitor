@@ -12124,7 +12124,7 @@
         "submarine cable fault",
         "submarine cable outage"
       ],
-      "last_seen_at": "2026-12-19T14:19:17.759026+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.256577+00:00",
       "last_attempt_at": "2026-10-18T12:42:29.661114+00:00",
       "url": "https://www.techjuice.pk/smw5-submarine-cable-restored-internet-traffic-returns-to-normal-in-pakistan/",
       "candidate_reviews": [
@@ -18361,7 +18361,7 @@
     },
     "ea7252685ce791967d62f5939a16b0dd": {
       "queue_id": "ea7252685ce791967d62f5939a16b0dd",
-      "status": "review",
+      "status": "unresolved",
       "first_seen_at": "2026-10-24T04:47:16.703359+00:00",
       "attempts": 13,
       "initial_since": "2026-10-10",
@@ -18381,9 +18381,9 @@
       "http_status": null,
       "next_attempt_at": null,
       "cross_source": {
-        "last_attempt_at": "2026-11-12T22:22:54.355801+00:00",
-        "next_search_at": "2026-11-13T22:22:54.355801+00:00",
-        "attempts": 2,
+        "last_attempt_at": "2026-12-19T16:51:27.110931+00:00",
+        "next_search_at": "2026-12-20T16:51:27.110931+00:00",
+        "attempts": 3,
         "original_failure_reason": "short_content",
         "original_full_text_read": false,
         "sources": [],
@@ -18405,10 +18405,18 @@
           "Iran Plans Hit (submarine OR subsea OR undersea) (outage OR disruption OR fault) after:2026-10-09 before:2026-11-07"
         ],
         "evidence_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "unchanged_evidence_attempts": 2
+        "unchanged_evidence_attempts": 3
       },
       "review_at": "2026-11-12T22:22:58.099687+00:00",
-      "force_retry": false
+      "force_retry": false,
+      "resolution_history": [
+        {
+          "status": "review",
+          "reason": "cross_source_insufficient_sources",
+          "at": "2026-12-19T16:51:31.649417+00:00"
+        }
+      ],
+      "archived_at": "2026-12-19T16:51:31.649421+00:00"
     },
     "941f502102b8b7084ae89209e8b2f39b": {
       "queue_id": "941f502102b8b7084ae89209e8b2f39b",
@@ -29240,18 +29248,45 @@
           "evidence_excerpt": "Outages in 2022 and 2025 exposed the absence of an effective alternative.",
           "date_evidence_excerpt": "",
           "outcome": "rejected",
-          "reason": "unnamed_missing_date"
+          "reason": "unnamed_missing_date",
+          "cross_source": {
+            "last_attempt_at": "2026-12-19T16:51:17.779006+00:00",
+            "next_search_at": "2026-12-20T16:51:17.779006+00:00",
+            "attempts": 1,
+            "original_failure_reason": "candidates_rejected",
+            "original_full_text_read": false,
+            "sources": [],
+            "reason": "insufficient_sources",
+            "unavailable_sources": [],
+            "fetch_failures": [],
+            "queries": [
+              "Outages in 2022 and 2025 exposed the absence of an effective alternative ",
+              "alternative effective (submarine OR subsea OR undersea) (outage OR disruption OR fault) "
+            ],
+            "evidence_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "unchanged_evidence_attempts": 1
+          },
+          "recovery": {
+            "status": "review",
+            "reason": "insufficient_sources",
+            "last_attempt_at": "2026-12-19T16:51:17.779006+00:00"
+          }
         }
       ],
       "candidate_review_count": 1,
       "candidate_reviews_truncated": false,
-      "reason": "candidates_rejected",
-      "review_at": "2026-11-12T22:21:54.456248+00:00",
+      "reason": "candidate_evidence_incomplete",
+      "review_at": "2026-12-19T16:51:27.074648+00:00",
       "next_attempt_at": null,
       "force_retry": false,
       "cross_source_parents": [
         "03ad3993fa23c1c658faa48cfcb7a4d1"
-      ]
+      ],
+      "cross_source": {
+        "last_attempt_at": "2026-12-19T16:51:17.778884+00:00",
+        "next_search_at": "2026-12-20T16:51:17.778884+00:00",
+        "reason": "candidate_evidence_incomplete"
+      }
     },
     "3d63e08081317abc317c0f7ab3b32e6e": {
       "queue_id": "3d63e08081317abc317c0f7ab3b32e6e",
@@ -30018,7 +30053,7 @@
       "queue_id": "32cd14a7cc02fde07cbf2a67fb02fec0",
       "status": "retry",
       "first_seen_at": "2026-11-15T06:46:59.532363+00:00",
-      "attempts": 27,
+      "attempts": 28,
       "published_date": "2026-11-10",
       "discovered_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzZhdEtNOWRvdmxXUmx5VVBlR2dQdWN6VFhzby1rMldTYmVmSExnZm1NMUVaQzc1MEl5WWs2elpCSU1GQVpyWmZTbGI3R0JoSXlBakp1OW5fSGNMN0gwWWRhWUJ2SXllcFFSY2ZpR0JhZUtFTFFqMFluV1o1bnZjWk5QZzgwWXdmbjM2LVNZTGRPd1NuazZSUWR0YmpPMWhMY3hTQy1OS0xNMnpFRGMzMzQtcy15Sms0NVUwSExwd3hZaHVLQ2ZDZEVVV1RFVHdFbjBpWERGMF9YMlRoMEQtdER4N093eUduVS1hOHR5cHk3dw?oc=5",
       "queries": [
@@ -30029,12 +30064,12 @@
       "source": "Google News",
       "keyword": "submarine cable break",
       "last_seen_at": "2026-11-15T06:46:59.532363+00:00",
-      "last_attempt_at": "2026-12-18T15:09:13.950548+00:00",
+      "last_attempt_at": "2026-12-19T16:38:16.242258+00:00",
       "url": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/21103-chilean-navy-partners-with-cirion-gtd-and-telxius-on-subsea-cable-protection.html",
-      "reason": "google_news_decode_failed",
+      "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:14.255145+00:00"
+      "next_attempt_at": "2026-12-20T16:38:16.803153+00:00"
     },
     "41ed326699ff4cdb8a8892d89eb50287": {
       "queue_id": "41ed326699ff4cdb8a8892d89eb50287",
@@ -31304,7 +31339,7 @@
       "queue_id": "b9f1023f7f6d11d811cfdc3be3468380",
       "status": "retry",
       "first_seen_at": "2026-11-17T23:34:16.258942+00:00",
-      "attempts": 24,
+      "attempts": 25,
       "initial_since": "2026-11-03",
       "queries": [
         "undersea cable damage"
@@ -31315,12 +31350,12 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDBUNDdEZ3VzbGNCOEppNk43NDJMRTc0UUU5endjMUlFOENfbkhJbnB4SkltYi0xOGEyYkYtQnNNdnNlNnc5b19SN0RweHhyOTVhSGIySUVROEVmZ01pbzEydC1JN1YzUEVCbWt4emY5cGRJOVBzZnJCNXUtcGNDTFFZdk1Fa0tYTzEwV2F3Qktrc0Mtc3BsVEV6YTBtTFVhM2R2TlhCV3hwZw?oc=5",
       "source": "Google News",
       "last_seen_at": "2026-12-01T22:49:17.486670+00:00",
-      "last_attempt_at": "2026-12-18T15:09:14.310414+00:00",
+      "last_attempt_at": "2026-12-19T16:38:16.841141+00:00",
       "url": "https://thewhistler.ng/internet-blackouts-nigeria-seeks-joint-regional-submarine-cable-protection-repairs/",
-      "reason": "google_news_decode_failed",
+      "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:14.896932+00:00"
+      "next_attempt_at": "2026-12-20T16:38:17.383367+00:00"
     },
     "409a106b09ee1db47c4e8d9d1c2a8536": {
       "queue_id": "409a106b09ee1db47c4e8d9d1c2a8536",
@@ -32462,7 +32497,7 @@
       "queue_id": "38a0674554363be7ce2f16fe32aca0fe",
       "status": "retry",
       "first_seen_at": "2026-11-19T01:55:31.161199+00:00",
-      "attempts": 24,
+      "attempts": 25,
       "published_date": "2026-11-18",
       "queries": [
         "submarine cable fault"
@@ -32473,13 +32508,13 @@
       "keyword": "submarine cable fault",
       "source": "Google News",
       "last_seen_at": "2026-11-19T23:06:24.712425+00:00",
-      "last_attempt_at": "2026-12-18T15:09:14.947336+00:00",
+      "last_attempt_at": "2026-12-19T16:38:17.420178+00:00",
       "url": "https://english.aaj.tv/news/amp/330481213",
-      "reason": "short_content",
-      "error_type": "",
-      "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:15.460815+00:00",
-      "availability_attempts": 1
+      "reason": "publisher_access_blocked",
+      "error_type": "PublisherAccessError",
+      "http_status": 403,
+      "next_attempt_at": "2026-12-20T16:38:34.191140+00:00",
+      "availability_attempts": 2
     },
     "037a377683ec8520c7950dc6f60186df": {
       "queue_id": "037a377683ec8520c7950dc6f60186df",
@@ -32957,7 +32992,7 @@
       "queue_id": "2c289206113c37770c9458b3ace4706f",
       "status": "retry",
       "first_seen_at": "2026-11-19T01:55:31.772677+00:00",
-      "attempts": 23,
+      "attempts": 24,
       "published_date": "2026-11-18",
       "queries": [
         "submarine cable fault"
@@ -32968,12 +33003,12 @@
       "keyword": "submarine cable fault",
       "source": "Google News",
       "last_seen_at": "2026-11-28T08:02:10.942356+00:00",
-      "last_attempt_at": "2026-12-18T15:09:15.510993+00:00",
+      "last_attempt_at": "2026-12-19T16:38:34.227489+00:00",
       "url": "https://bloompakistan.com/pakistan-internet-disruption-submarine-cable-fault/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:16.053807+00:00"
+      "next_attempt_at": "2026-12-20T16:38:34.647908+00:00"
     },
     "cc91688b1b0e5e25700d6588078da6d0": {
       "queue_id": "cc91688b1b0e5e25700d6588078da6d0",
@@ -33327,7 +33362,7 @@
       "queue_id": "08de905e78237aeaee69138aa3e3c43b",
       "status": "retry",
       "first_seen_at": "2026-11-19T13:28:14.335257+00:00",
-      "attempts": 23,
+      "attempts": 24,
       "published_date": "2026-11-19",
       "queries": [
         "submarine cable fault"
@@ -33338,12 +33373,12 @@
       "source": "Google News",
       "keyword": "submarine cable fault",
       "last_seen_at": "2026-11-30T08:40:45.201788+00:00",
-      "last_attempt_at": "2026-12-18T15:09:16.104105+00:00",
+      "last_attempt_at": "2026-12-19T16:38:34.684218+00:00",
       "url": "https://tvoneusa.com/tag/submarine-cable-smw5-develops-fault-11km-off-pakistan-coast-pta-warns-of-slow-internet/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:17.037951+00:00"
+      "next_attempt_at": "2026-12-20T16:38:35.346108+00:00"
     },
     "090b5693ad8b6b3c2ce8be032623e939": {
       "queue_id": "090b5693ad8b6b3c2ce8be032623e939",
@@ -33813,7 +33848,7 @@
       "queue_id": "d348cf5b93d73e71e1d4dce3e00ef574",
       "status": "retry",
       "first_seen_at": "2026-11-19T13:28:16.993210+00:00",
-      "attempts": 23,
+      "attempts": 24,
       "published_date": "2026-11-19",
       "queries": [
         "submarine cable fault"
@@ -33824,12 +33859,12 @@
       "source": "Google News",
       "keyword": "submarine cable fault",
       "last_seen_at": "2026-11-26T00:31:18.879547+00:00",
-      "last_attempt_at": "2026-12-18T15:09:17.088623+00:00",
+      "last_attempt_at": "2026-12-19T16:38:35.382100+00:00",
       "url": "https://bloompakistan.com/pakistan-high-commission-london-suspends-nadra-passport-visa-services/",
-      "reason": "google_news_decode_failed",
+      "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:17.455517+00:00"
+      "next_attempt_at": "2026-12-20T16:38:35.720497+00:00"
     },
     "ce87ad4ef5dc60874ac7ba8899cf510e": {
       "queue_id": "ce87ad4ef5dc60874ac7ba8899cf510e",
@@ -34232,7 +34267,7 @@
       "queue_id": "69302495dc8b6e35c15ab24ac249a396",
       "status": "retry",
       "first_seen_at": "2026-11-20T07:29:03.609110+00:00",
-      "attempts": 23,
+      "attempts": 24,
       "source": "Google News",
       "discovered_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazg1c3JWR0VSQnJKRVYzallOSG5RNzNYSXk1dkROZ25YLTN1RS15S2Flb2gxOEpPZFpOblBsVjhWNUY0RkRaaDNPSnlyMWNzdDJaZ3JsS0VyZktJWUl1S0pGODlvTzF2dHJScGxLUTFXUC01QldZRi1XQ0dLZHd1X0h6LVpaOWVXczZnM2VMbVhRa1VBeFQzWXVVZnh0SXdiY05GVi1kTlF4X1F3TDRyb1lIdw?oc=5",
       "initial_since": "2026-11-06",
@@ -34243,12 +34278,12 @@
         "submarine cable fault"
       ],
       "last_seen_at": "2026-12-02T21:42:40.050709+00:00",
-      "last_attempt_at": "2026-12-18T15:09:17.505396+00:00",
+      "last_attempt_at": "2026-12-19T16:38:35.757141+00:00",
       "url": "https://www.avapress.com/en/news/371062/internet-disruption-in-pakistan-following-technical-fault-submarine-cable",
-      "reason": "google_news_decode_failed",
+      "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:17.975248+00:00"
+      "next_attempt_at": "2026-12-20T16:38:36.771328+00:00"
     },
     "5689fa0ca3736862dd8fbb0b45e8fbca": {
       "queue_id": "5689fa0ca3736862dd8fbb0b45e8fbca",
@@ -35191,7 +35226,7 @@
       "queue_id": "592a88d83c28780358f8c00ddc0bdd84",
       "status": "retry",
       "first_seen_at": "2026-11-21T12:47:27.521671+00:00",
-      "attempts": 21,
+      "attempts": 22,
       "discovered_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTdldXdTRzYwSDgyLWI3WXhJcEk5a3puaVZSTFlQUTliMlN1X0RmQ2VLYmI0cFlhVkw2MDJyeGhncHVtYU1iS1E0QmJyM2lzRnJTck5mSUpQRDRKRUhVVkcxM1dzZFd3OU8yaDhidjZlLW1pVWVLLTNQTlQwcDI0dW84UVZaeXdhSWdPRkFBaDVIZw?oc=5",
       "title": "Pakistan Internet Users May Face Slow Speeds Until December 6 - Bloom Pakistan",
       "initial_since": "2026-11-07",
@@ -35203,12 +35238,12 @@
         "undersea cable damage"
       ],
       "last_seen_at": "2026-11-26T14:00:45.249021+00:00",
-      "last_attempt_at": "2026-12-18T15:09:18.024719+00:00",
+      "last_attempt_at": "2026-12-19T16:38:36.808072+00:00",
       "url": "https://bloompakistan.com/pakistan-internet-users-may-face-slow-speeds-until-december-6/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:18.452544+00:00"
+      "next_attempt_at": "2026-12-20T16:38:37.187983+00:00"
     },
     "0e93b541df8e9b9a77a9a00368785d4b": {
       "queue_id": "0e93b541df8e9b9a77a9a00368785d4b",
@@ -35734,7 +35769,7 @@
       "queue_id": "c0919975d2362e47a9deadb143e071d9",
       "status": "retry",
       "first_seen_at": "2026-11-22T07:04:18.514444+00:00",
-      "attempts": 21,
+      "attempts": 22,
       "initial_since": "2026-11-08",
       "keyword": "subsea cable disruption",
       "discovered_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dSdTA5UzQ2Q3g4QkZrZTRwSGRTRDZtS2h4WG9CV1BRMS00LW05Z0VsUnZOcVFLSWR3dDJlWktTQzJqeHk4aWhzLTA4Y1MxdnZZVVBXRVZiV2R0bXA3bGFOd1Z6Nll6ZnFfcURDdE5hN0laRE42VGtzSlFVTUNqTEgtak1IMHJzQlNJdWt3UjU3dw?oc=5",
@@ -35745,12 +35780,12 @@
       ],
       "published_date": "2026-11-16",
       "last_seen_at": "2026-11-28T08:02:14.070222+00:00",
-      "last_attempt_at": "2026-12-18T15:09:18.502952+00:00",
+      "last_attempt_at": "2026-12-19T16:38:37.224329+00:00",
       "url": "https://w.media/vodafonethree-plans-a-subsea-cable-linking-scotland-shetland-and-norway/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:19.900013+00:00"
+      "next_attempt_at": "2026-12-20T16:38:38.579005+00:00"
     },
     "ebeff0b939275d893f4623cb06a89660": {
       "queue_id": "ebeff0b939275d893f4623cb06a89660",
@@ -36978,7 +37013,7 @@
       "queue_id": "fb5b12a6a2c45cdd2f00bc0a668d0866",
       "status": "retry",
       "first_seen_at": "2026-11-24T14:58:59.458790+00:00",
-      "attempts": 19,
+      "attempts": 20,
       "keyword": "submarine cable break",
       "initial_since": "2026-11-10",
       "title": "DW News. . US tech giants like Meta and Google are increasingly investing in, and in some cases fully owning, submarine cable systems that form the backbone of global internet connectivity. As their influence over the internet's physical infrastructure grows, w - Facebook",
@@ -36990,12 +37025,12 @@
       ],
       "source": "Google News",
       "last_seen_at": "2026-11-29T22:43:56.678537+00:00",
-      "last_attempt_at": "2026-12-18T15:09:19.952314+00:00",
+      "last_attempt_at": "2026-12-19T16:38:38.615935+00:00",
       "url": "https://www.facebook.com/deutschewellenews/videos/us-tech-giants-like-meta-and-google-are-increasingly-investing-in-and-in-some-ca/1475753184506343/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:22.024598+00:00"
+      "next_attempt_at": "2026-12-20T16:38:41.690577+00:00"
     },
     "ca418765475b75ab4d074d87b53f313c": {
       "queue_id": "ca418765475b75ab4d074d87b53f313c",
@@ -37571,7 +37606,7 @@
       "queue_id": "dfb0e0ed2584358c8112857102b58b67",
       "status": "retry",
       "first_seen_at": "2026-11-26T14:00:45.222137+00:00",
-      "attempts": 17,
+      "attempts": 18,
       "initial_since": "2026-11-12",
       "queries": [
         "undersea cable damage"
@@ -37582,12 +37617,12 @@
       "source": "Google News",
       "keyword": "undersea cable damage",
       "last_seen_at": "2026-11-28T16:58:40.452284+00:00",
-      "last_attempt_at": "2026-12-18T15:09:22.075300+00:00",
+      "last_attempt_at": "2026-12-19T16:38:41.727272+00:00",
       "url": "https://www.thesamaja.com/en/news/pani-project-to-connect-andamans-eight-islands-through-undersea-cable-network",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:22.886354+00:00"
+      "next_attempt_at": "2026-12-20T16:38:42.394621+00:00"
     },
     "dbe7942db2d2500986a14c791f675f4f": {
       "queue_id": "dbe7942db2d2500986a14c791f675f4f",
@@ -37789,7 +37824,7 @@
       "queue_id": "fdfda176a10683a9ac8426ce39254f1d",
       "status": "retry",
       "first_seen_at": "2026-11-27T00:39:59.486407+00:00",
-      "attempts": 17,
+      "attempts": 18,
       "title": "Warming oceans could expose subsea internet cables to trawling damage - Stuff",
       "initial_since": "2026-11-13",
       "queries": [
@@ -37800,12 +37835,12 @@
       "source": "Google News",
       "keyword": "undersea cable damage",
       "last_seen_at": "2026-12-10T08:53:56.064359+00:00",
-      "last_attempt_at": "2026-12-18T15:09:22.935836+00:00",
+      "last_attempt_at": "2026-12-19T16:38:42.431181+00:00",
       "url": "https://www.stuff.co.nz/nz-news/361064392/warming-oceans-could-expose-subsea-internet-cables-trawling-damage",
-      "reason": "google_news_decode_failed",
+      "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:09:23.199903+00:00"
+      "next_attempt_at": "2026-12-20T16:38:44.163053+00:00"
     },
     "b2b47af9c8eb664cb51bdbff64e3790c": {
       "queue_id": "b2b47af9c8eb664cb51bdbff64e3790c",
@@ -37942,7 +37977,7 @@
       "queue_id": "019aa42216bc450958a4fd71b57e894c",
       "status": "retry",
       "first_seen_at": "2026-11-28T00:06:37.848601+00:00",
-      "attempts": 17,
+      "attempts": 18,
       "queries": [
         "undersea cable damage"
       ],
@@ -37953,12 +37988,12 @@
       "source": "Google News",
       "discovered_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnpwaGVXRDZoQnVoZmdxTTNwdExUQkQ3Qnp5WEowZF9DTHVlaF96U29scjZQS2xKR2k4bVZTYks1TTlCWWFwajRHXzZKMUVRWTBRN0o1M09BcWZNTVlYN2l0cjFtaWZWcWFoYmZuMUJOWWlFejlzSV9qNVR1UEVrZG5oSXdmRm1sekE?oc=5",
       "last_seen_at": "2026-12-01T02:32:27.967783+00:00",
-      "last_attempt_at": "2026-12-18T15:09:23.249240+00:00",
+      "last_attempt_at": "2026-12-19T16:38:44.199515+00:00",
       "url": "https://techxplore.com/news/2026-11-climate-expose-underwater-internet-cables.html",
       "reason": "article_fetch_error",
       "error_type": "HTTPError",
       "http_status": 400,
-      "next_attempt_at": "2026-12-19T15:10:16.987665+00:00"
+      "next_attempt_at": "2026-12-20T16:39:37.203985+00:00"
     },
     "ec338a717fae52dfbf4b9341c5ff0fd1": {
       "queue_id": "ec338a717fae52dfbf4b9341c5ff0fd1",
@@ -38329,7 +38364,7 @@
         "submarine cable outage",
         "subsea cable disruption"
       ],
-      "last_seen_at": "2026-12-19T14:19:23.065029+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.157000+00:00",
       "last_attempt_at": "2026-11-28T17:05:16.842742+00:00",
       "url": "https://www.techjuice.pk/pta-confirms-restoration-of-the-smw5-submarine-cable-internet-back-to-normal/",
       "candidate_reviews": [
@@ -40588,7 +40623,7 @@
       "queue_id": "7f56b5c20a8e5dfec4bf42f58fe7435a",
       "status": "retry",
       "first_seen_at": "2026-12-02T21:42:44.523072+00:00",
-      "attempts": 13,
+      "attempts": 14,
       "source": "Google News",
       "title": "Securing Critical Undersea Infrastructure: Netherlands–Southeast Asia Cooperation for Resilient Connectivity - The Hague Centre for Strategic Studies",
       "published_date": "2026-12-02",
@@ -40599,12 +40634,12 @@
       ],
       "initial_since": "2026-11-18",
       "last_seen_at": "2026-12-16T21:13:52.079480+00:00",
-      "last_attempt_at": "2026-12-18T15:10:17.038967+00:00",
+      "last_attempt_at": "2026-12-19T16:39:37.240090+00:00",
       "url": "https://hcss.nl/report/securing-critical-undersea-infrastructure-netherlands-southeast-asia-cooperation-for-resilient-connectivity/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:10:18.392103+00:00"
+      "next_attempt_at": "2026-12-20T16:39:38.256254+00:00"
     },
     "621a9be16761977e9e205268e0dcf9ee": {
       "queue_id": "621a9be16761977e9e205268e0dcf9ee",
@@ -41417,7 +41452,7 @@
       "queue_id": "61d3f52d582c45e3ca69ee4092e63494",
       "status": "retry",
       "first_seen_at": "2026-12-04T01:13:06.263263+00:00",
-      "attempts": 13,
+      "attempts": 14,
       "keyword": "submarine cable fault",
       "initial_since": "2026-11-20",
       "source": "Google News",
@@ -41428,12 +41463,12 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xSmJ2c1ktbzFwUGcwdXV5QzBHOURxUENyaHJVRzIwN2diVkx3UGhwMDRyNVBoX3oxbXZ1T2JaU0NKUks3NnFzMW130gGiAUFVX3lxTE9jNmFKSUk0cGJjQzRzYlMtNENPLWdqNFdoV1R0N1hDMnRzbjRNNzlDeFl4a09OTGVZeHJrby1sOGh4dG1yTDRLSEdLWld0ZDR1bjB0ODFvSE9kX0Fjc3YzVTVxd051RFAzb05Cd2lsbTE0RHhDenc1cVdCdmZncUFYcGZtMm9jQjFnb2dJbngzV1gxUDQ1WFZxc0ZnRUU1WGVqQQ?oc=5",
       "title": "IT Minister Shares Good News on Pakistan Internet Disruption - ProPakistani",
       "last_seen_at": "2026-12-07T08:32:01.516666+00:00",
-      "last_attempt_at": "2026-12-18T15:10:18.442315+00:00",
+      "last_attempt_at": "2026-12-19T16:39:38.292512+00:00",
       "url": "https://propakistani.pk/?p",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:10:19.532982+00:00"
+      "next_attempt_at": "2026-12-20T16:39:39.043103+00:00"
     },
     "da5264a9590e28722dede6a5d84399e0": {
       "queue_id": "da5264a9590e28722dede6a5d84399e0",
@@ -42649,7 +42684,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ZUlDQTJ3SEdkQlIyQ1FjaHRfTVp3OXF1bDJxZ09FelNoZjNuWldFdlpoNy1nLUlQRFVkQ3N4WFJuOXBIOVJoUA?oc=5",
       "initial_since": "2026-11-24",
       "title": "PTA announces maintenance of undersea internet cable system from Dec 8 - Dawn",
-      "last_seen_at": "2026-12-19T14:19:15.558463+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.016673+00:00",
       "last_attempt_at": "2026-12-08T02:25:20.000735+00:00",
       "url": "https://www.dawn.com/news/2049670",
       "candidate_reviews": [
@@ -42698,7 +42733,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWZIM1VXdXdmUEdmZzBXY1UwQlVpZWNvSXNPR2FKTmZyWmowUEhDN0ZPbGVYb0l2dGtxY3AzR1hXVnRXQm9ZdUI1TjBFOXJVYlJHcEI2MlBkLTNZak4xQkpFeVNobEFnM1BwOS1fcDE4SEFuQVpLdFNudHpKTzhCaUM3V1NKdkhQWFpERHR6T0RuUDRFT3pRQlhlSGVEZGtrWEJUajZR?oc=5",
       "initial_since": "2026-11-24",
       "title": "TW1 undersea cable maintenance announced as Pakistan faces internet disruptions - Geo News",
-      "last_seen_at": "2026-12-19T14:19:16.638030+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.785043+00:00",
       "last_attempt_at": "2026-12-08T02:25:44.199321+00:00",
       "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
       "candidate_reviews": [
@@ -42746,7 +42781,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTFYR3RuUTB1R3IydnpGRGJDVWoxQmpfWng2cnl5T1RNU0ZUUEM2b0REbmlGNHdxY1h0ZnZvcjZaOTgyWlVNSFJCWlFhc0c3aGZDbjV4SVJkSVgyek91OFl0U1JuSFR1dk1QSUVrZFZBZ0FVWTNqQ29kMmVUVGhrQ2p6eGxKVE1GdGVNemFmLXVEOWljbnN0SFlGc19Lb3dRWVV2X3A2Y2hyUTBJV2c?oc=5",
       "initial_since": "2026-11-24",
       "title": "Pakistan Announces Submarine Cable Maintenance, Internet Users May Face Disruptions - WE News English",
-      "last_seen_at": "2026-12-19T14:19:15.708013+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.090227+00:00",
       "last_attempt_at": "2026-12-08T02:26:05.799648+00:00",
       "url": "https://wenewsenglish.com/pakistan-announces-submarine-cable-maintenance-internet-users-may-face-disruptions/",
       "candidate_reviews": [],
@@ -42867,7 +42902,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGtMQTlULVhHRm04SEZJODdmX2pnMGZ0Tlljc29zRFlVak1ZSGlfSHhJdmdwVFcwR016RC03UkJaZUVnQUFzTXF0dDZqZVRYSGZpUWpzRDUtZkdHMF85ejNwZFhHTGF0T2pHdTcyOUg0OEo2VnQ3aTI2d2xUMVZMeGtZdERMNlA0Z1M5N0pONXJ4aXJXV0xzR1h4ZV_SAaIBQVVfeXFMTjhRZnJLXzdzbmlNNDFaOS1ZOVV3Ym8tWG1yUW5JTVl5SE9mUGZDVmNDZkFuVWVENHQ5VnJSWG81WEN1clRPTW5rcnczdWNyaHA1eUFUUGE0dERyenc2cmY2aXlfV3BlN1ljNS1iQWhqYmgtVUZFZy01ZTNpVmVYbmFfWjU3Z3gtdDR4eXZTQk1aNm9LMXdJTnBBLUNQblRQSTJB?oc=5",
       "initial_since": "2026-11-24",
       "title": "Major ISP Warns of Yet Another Internet Slowdown in Pakistan - ProPakistani",
-      "last_seen_at": "2026-12-19T14:19:15.812252+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.163198+00:00",
       "last_attempt_at": "2026-12-08T02:27:23.730193+00:00",
       "url": "https://propakistani.pk/2026/12/07/major-isp-warns-of-yet-another-internet-slowdown-in-pakistan/",
       "candidate_reviews": [
@@ -43084,7 +43119,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTGdWSnY1b2t6NUpfSVp3dmFIeGV2QzEzWjh2TTk0VTZMOTNEaXQ0ZTB3R05xN2hUR3R0b2ZwUDR6S0t6Nk9nM1ZPc0FJelFXRThsRnFaYkN2SVdDZXFFX3hYNkZfZTdXQlNfQXBpWWFrRzUxY19sZk1LWHVpdw?oc=5",
       "initial_since": "2026-11-24",
       "title": "Why MTN’s network failed on December 5 – Company explains - The Sun Nigeria",
-      "last_seen_at": "2026-12-19T14:19:16.932004+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.003016+00:00",
       "last_attempt_at": "2026-12-08T02:25:33.940642+00:00",
       "url": "https://thesun.ng/why-mtns-network-failed-on-december-5-company-explains/",
       "candidate_reviews": [],
@@ -43230,7 +43265,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2czUld3Y1FKODFmRHdtVXhYWnUzZXREcFRTQzUxX0IxTG1RaEItV0lwMlJpRF90VDNqUmdSM0NCUGJaR3pGOFJBelJWNXVwRWFzeDZzRnM4aTlvTkY1cm16TXp5eFdzU2RWYnFTVUJjaFZjbmFJTlpiQW43cGJZejhUdUdRTy12eG05clctdWdxbFo3NTFIQWgyTkRYRk10ekhJaXlCc19LcnBCMGlr?oc=5",
       "initial_since": "2026-11-24",
       "title": "PTA announces TW1 submarine cable maintenance from December 8 to 19 - Investify",
-      "last_seen_at": "2026-12-19T14:19:20.801940+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.361512+00:00",
       "last_attempt_at": "2026-12-08T02:25:36.401004+00:00",
       "url": "https://www.investify.pk/news/100000164248/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
       "candidate_reviews": [],
@@ -43255,7 +43290,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXVkLWEzMDRLbWU5ZEh5Zm1oRE5DNVBaSW1CMS1KbnZQQ2U4NkFaUE1GMzRrSnZfQWlIWUZReEM5UEZlOXByZmdpdTU2dWNPNXd1aGhzVlhnc1c4ajJEMzA0QWxZYnJVNzZrYlNEYVg5RmZKV0UzQ2JYWkFwcVh0RGtIeEFYUm5pd3A5Z3BBeVFhd3lqXzFV?oc=5",
       "initial_since": "2026-11-24",
       "title": "PTA announces maintenance of TWI submarine cable from Dec 8 - The Express Tribune",
-      "last_seen_at": "2026-12-19T14:19:21.488731+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.887529+00:00",
       "last_attempt_at": "2026-12-08T02:25:39.080821+00:00",
       "url": "https://tribune.com.pk/story/2644406/pta-announces-maintenance-of-submarine-cable-from-dec-8",
       "candidate_reviews": [],
@@ -43404,7 +43439,7 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lRDJrUDJXZjNTeFJPSmRMbWF4S3FpdWxfYkdWZ2xMczJSY2YxTlhHVnVaaVpKS3dyQjlsWXZIakthSDktS3VsMG5rOWprUUVSZnFINVVXNGZGakJwNEtmdzl5ZzNvZnBaeVB3Y3dwV2ktN3FjTUFISTZuRHQ?oc=5",
       "initial_since": "2026-11-24",
       "title": "TM Tech Accepts SALAM Cable Project Designation - SubTel Forum",
-      "last_seen_at": "2026-12-19T14:19:25.414915+00:00",
+      "last_seen_at": "2026-12-19T16:36:14.028711+00:00",
       "last_attempt_at": "2026-12-08T02:26:04.023373+00:00",
       "url": "https://subtelforum.com/tm-tech-accepts-salam-cable-project-designation/",
       "candidate_reviews": [],
@@ -43538,7 +43573,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OM09IcFl1N0xsV1NrRTVtakVhQ29BeW1JcFpmWnVVZ3JWa2d6aDVObUJHazNHSnk3Sll5eklIcjFoeTBkWWFYTnZPeUs2QdIBU0FVX3lxTE40MkZNY0NTRkwwS2pzTVFxd3V1OXI0eWZ4QnJYVVo5Qjhrd0hYR0NoYW9iZlhzQXM4TkM4T3Y0WHpjZDlwWnJpRzBRQzBINlBiYUEw?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:15.760903+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.126448+00:00",
       "last_attempt_at": "2026-12-09T01:59:58.840751+00:00",
       "reason": "processed",
       "error_type": "",
@@ -43637,7 +43672,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2lzWTBSam9pWjZ4anF0Z3gyQXdSY3FOMFg2RXFlVlBRaktjZFVuZzRrSTY0R2JiYzFnUHNXUUliS3RRVG9MdS16Xy03MUszQVM0QmZDY1NTWlNwbnhLdGp2d0VyR1BuWUV4WXdGV3M5QTNFaDJEdUdNTTVpY1ppM0tBQVRIZ3htdF9hcDVR?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:16.734002+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.821234+00:00",
       "last_attempt_at": "2026-12-18T20:40:13.508356+00:00",
       "url": "https://thediplomaticinsight.com/pakistans-tw1-undersea-cable-to-undergo-maintenance/",
       "reason": "short_content",
@@ -43684,7 +43719,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vQ2liRzVFYTQ3eVhpbkN1RTc0VmRLRFJlUWpsdGJjSFNFMlNRVWlGdjMyY013MWtKRFhVUmc2bnlqZDhDWHJQSzVJTHNWNXBRMmNuS2tfc2JaRmRhMUFjZ1Z6ZEZOUVhPeC1V?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:18.481244+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.364414+00:00",
       "last_attempt_at": "2026-12-08T15:48:20.967197+00:00",
       "url": "https://www.qed.ng/mtn-explains-reasons-for-network-outage/",
       "candidate_reviews": [
@@ -43721,7 +43756,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTThJWjcteHh1SEU1SmhiZDJPRTR6SnpXTm5CNW4tZlAzc2ZYS3ZKbGExanlvb2JMSzh0QVN1YUpJUXR4dUh3MFY5Y3pMUUZyQUhKeF9PVzR3M0N1Nm5NaS1peUNzLTdWb21uQlBNOERSc29VbDljX2JNMnFYNzZsQTFjLXFXRjVmZkJURk94MEFEdVBmN2V6dDZRVTFlZVJsNTVLRktZYS1CbVo4VUpuS0JrVkk0RXJsWmFYdk5xZw?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:16.884813+00:00",
+      "last_seen_at": "2026-12-19T16:36:08.966682+00:00",
       "last_attempt_at": "2026-12-08T15:48:53.975399+00:00",
       "url": "https://www.legit.ng/business-economy/technology/1745446-mtn-finally-reveals-truth-december-5-network-outage-calls-action/",
       "candidate_reviews": [],
@@ -43746,7 +43781,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhxZEM0a3hLOWRBUFk0bm85MF9iMC1iZmJfUGpvVGwxcm04RDB0YUdJdEZOUVFTWlRxdTBxRzZZbnVvTHQ0QVMyaHBWSkt6dTNGYW82MzY4VElhU25qMVJzVU5YMFZ1cW5WTlF6X1pOYlA0ZWhZcDUyOEJiUXNEaHRaTUFnaW12RWRUOUY5SWg?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:18.268774+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.328616+00:00",
       "last_attempt_at": "2026-12-08T15:49:09.879290+00:00",
       "url": "https://www.samaa.tv/2087361718-pta-warns-of-internet-disruption-in-pakistan-from-today",
       "candidate_reviews": [],
@@ -43823,7 +43858,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHZHTjFrcVNjTmk1RExSclF6bTcwR1hEV2N1N2xlT1pRYnA0RUoxOUhoMDhHLU9WNEprem9GdE12ZTQwM05rTkF4M1NVa2luQ1hEUmtwMjlaWUF6eUlJdmlYUGxDNTNNZ2kzblRsZmtvSC1wRnptWmV2ajc5RjFPRDV6X0FDV2lpVkZPR2xQYnRKWUhGYU42SmlzTTlUWUR1aHdTMg?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:17.442051+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.184373+00:00",
       "last_attempt_at": "2026-12-08T15:49:19.742271+00:00",
       "url": "https://www.techjuice.pk/here-is-why-you-might-experience-slow-internet-in-pakistan-until-december-19/",
       "candidate_reviews": [
@@ -43954,7 +43989,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcEwtS09Fc0dYT1k0M0NpSVlNRHM2T2p4d3FRVHMxemFQcDJxNkF5NUd2MVkwQnN0WVp0YndjbW83YXlMalpLUjBtQXVVZG1XaXhoSU5iZGZNUzFpR01xUVZ4Z3NDWFB0Mk5UZ2J6dTJHR1A1NDl4MVlGdzY5YVF1d3pkVWJQaE9INHdrM3FYVVNuR1ZFQlpjMV9IMUtHdzRzZHZrRl9KMmhsR0hMS3RDLVZfTlhCU2liS3pBN2REVTZaSG96Z3ExUXByNkJsM014cWd2ZXdRRDhnZHMzWjN5QnpGRVNzV2g5alA0YWdYd3oxQmJ6NEpYc0dWMmFmbkJVS0dJbFRGc0RTbmx5YlhoZ1ZhRjYwa3hwVXg3cW5XVmFGa2xXNUNRYmtTYzFVMzhaUjA00gG4AkFVX3lxTE55dkhwencwRHZnazg2cGxWSFRJX0M0SlR2WmxHQlFJd0JqV3V4ZjA4WWg2ZmdvZkRLT3Yxdlp1UWJGeUlGeE1icDNkbXBIdzN2aVc1bUVENDZKczFCWnpLTkh1OFFrSS00d3lzRHROYkxMNGZGUl9JUUFaYlJfajlOY3g4N0ducEx2NFVUdFdCN1p4cUY2d2o2LUJ5UkZMUGZDek9rNWNWTE5idzRyUU9LSlpNT2p2V0FSSGw4U2RCUmF6NVQ4TkFCTFlWQlhRcnh0bzE5eTJwZnRkU3huU2c1YzJ0Ry1kUTA2YUNCcVFUc0ZzOUJuN2NfdmNRNlVyUWpWSjZaNVhPc3hfUmFZUURsTjZwRlN3NURWOTd6bDRQQnhnMTlBT0RmdE1WNkpsekFuZXRieUxCXw?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:22.058109+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.289905+00:00",
       "last_attempt_at": "2026-12-08T15:48:32.812488+00:00",
       "url": "https://timesofindia.indiatimes.com/technology/tech-news/jpmorgan-ceo-jamie-dimon-remembers-elon-musks-starlink-promise-on-stage-as-he-shares-his-concern-with-undersea-internet-cables/articleshow/136547043.cms",
       "candidate_reviews": [],
@@ -43979,7 +44014,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaEZQNElzMFFKeVlvcjJReFV1bGxoenZmMjNJRlRJMVllZmFJRkFQbW5qOWI5YkJSZWlmMDV3V3d6RnJtbmQ4MUxqeTBBV0ptbElGYmVmMG9qU2I2RDRaMUllVERsMUwyWVVEOHcxZ3pnMTVfVWctSXhwOXdOTm9PTEdQYmxJRUxQWEVrOW5MaWMwbklNZVZ2dUYyOThVSnVwRHpoZGZQU0tDX1ZlZ0JwZzRkMWM3NHB4bmEzdFZxOEk1NFZTNEN3NzZXeWx5cXdhRTg3ZDJwYw?oc=5",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:23.788573+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.740557+00:00",
       "last_attempt_at": "2026-12-08T15:47:58.383577+00:00",
       "url": "https://www.bailiwickexpress.com/news-ge/doing-nothing-is-not-an-option-but-should-guernsey-choose-a-second-electricity-cable-or-renewables/",
       "candidate_reviews": [
@@ -44112,7 +44147,7 @@
       ],
       "published_date": "2026-12-08",
       "title": "MTN Links Recent Network Disruptions To Massive Vandalism - New Telegraph",
-      "last_seen_at": "2026-12-19T14:19:18.698104+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.400379+00:00",
       "last_attempt_at": "2026-12-09T02:00:13.465782+00:00",
       "url": "https://newtelegraphng.com/mtn-links-recent-network-disruptions-to-massive-vandalism/",
       "candidate_reviews": [],
@@ -44137,7 +44172,7 @@
       ],
       "published_date": "2026-12-08",
       "title": "Musk Claims Starlink V4 Will Beat Undersea Cables - Gadget Review",
-      "last_seen_at": "2026-12-19T14:19:21.818280+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.144900+00:00",
       "last_attempt_at": "2026-12-09T01:59:50.923933+00:00",
       "url": "https://www.gadgetreview.com/musk-claims-starlink-v4-will-beat-undersea-cables",
       "candidate_reviews": [],
@@ -44162,7 +44197,7 @@
       ],
       "published_date": "2026-12-09",
       "title": "Digital economy: Breaking Lagos cable dominance to boost internet resilience - The Sun Nigeria",
-      "last_seen_at": "2026-12-19T14:19:22.679935+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.864651+00:00",
       "last_attempt_at": "2026-12-09T01:59:38.065936+00:00",
       "url": "https://thesun.ng/digital-economy-breaking-lagos-cable-dominance-to-boost-internet-resilience/",
       "candidate_reviews": [
@@ -44199,7 +44234,7 @@
       ],
       "published_date": "2026-12-08",
       "title": "Internet outage among some providers not thought to be related to subsea cable - Shetland News",
-      "last_seen_at": "2026-12-19T14:19:22.728146+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.900905+00:00",
       "last_attempt_at": "2026-12-09T01:59:53.749587+00:00",
       "url": "https://www.shetnews.co.uk/2026/12/08/internet-outage-among-providers-thought/",
       "candidate_reviews": [],
@@ -44379,10 +44414,10 @@
         "submarine cable outage"
       ],
       "title": "Can the Gulf achieve digital sovereignty without digital resilience? - Al Jazeera",
-      "keyword": "submarine cable fault",
+      "keyword": "submarine cable outage",
       "discovered_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeG5KRlYyU1Vxc0x6dVF6bnpkbng4NnhMcGk3U1NfZDhVN2M1VXVhTzBCaGJkMnloeVJjWldSTmhKT2toampjZFRSbmlmQnA2STEyUFc0ZEdrVjczUm5IWWVlanFYTTlDZHNvN0FMRURnSTdkSWF3bHkwSTRBRmJxSnJ3cXpvUVR0LW5Hb1RreDVqS21wbkNKMUpvZ2Nod1NJVXBHWkNLV09IbkFYQVJmUzRR0gG3AUFVX3lxTFBjWk9XMk9odmtZQnFGc254dDRpYkdjbjRsWXdCT291TkU1R3B2LVlZZi1SY25HV3YyVmg4TUJrSnBMNHY5ak5SeGp4WXd1ekppYUJrZWhKbW4xMVdtT1RpdXNRNkdlZWZ1YkN1VDd6RE5pdUhtSWl6NWc2UllSd3ZWa1lub2NqbVlkUV9YMzNDYXB2bEgtSlpEc0thVGI4bDlOY2hjbnRUSWVLSHo2LXRPTHVwc3dlOA?oc=5",
       "initial_since": "2026-11-25",
-      "last_seen_at": "2026-12-19T14:19:17.028919+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.075490+00:00",
       "last_attempt_at": "2026-12-09T18:07:59.905295+00:00",
       "url": "https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience",
       "candidate_reviews": [
@@ -44587,7 +44622,7 @@
       "keyword": "undersea cable damage",
       "discovered_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZjEzRy01OEE3SEk2YU9Cdng2SnA3MDAySmt6Y2ZIVmV3QVpDcGNPejJ5WVNVaklldDBjRFRkVktpUE5tWDZBal9mNU04aWNIaUxJemNDUXl4aVQxUUhLc1FteWlDX3RJM0lURA?oc=5",
       "initial_since": "2026-11-25",
-      "last_seen_at": "2026-12-11T05:58:16.364355+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.398931+00:00",
       "last_attempt_at": "2026-12-09T18:08:19.863699+00:00",
       "url": "https://x.com/MarioNawfal/status/2130588266407887087",
       "candidate_reviews": [],
@@ -44755,7 +44790,7 @@
         "site:subtelforum.com (fault OR outage OR cut OR repair OR disruption)",
         "submarine cable outage"
       ],
-      "last_seen_at": "2026-12-19T14:19:25.155767+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.881594+00:00",
       "last_attempt_at": "2026-12-18T05:47:45.862654+00:00",
       "url": "https://subtelforum.com/pakistan-tw1-cable-maintenance-december-2026/",
       "reason": "already_processed",
@@ -44820,7 +44855,7 @@
       "initial_since": "2026-11-27",
       "keyword": "submarine cable break",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.550471+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.179164+00:00",
       "last_attempt_at": "2026-12-18T15:20:48.878129+00:00",
       "url": "https://islandsbusiness.com/news-break/taiwan-commits-1-48-million-annually-to-sustain-tuvalus-submarine-cable/",
       "candidate_reviews": [],
@@ -44833,9 +44868,9 @@
     },
     "c00dedd00d19cd7e856cac178214839c": {
       "queue_id": "c00dedd00d19cd7e856cac178214839c",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-11T05:58:15.720615+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "queries": [
         "submarine cable break"
       ],
@@ -44845,20 +44880,25 @@
       "initial_since": "2026-11-27",
       "keyword": "submarine cable break",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.741721+00:00",
-      "last_attempt_at": "2026-12-18T20:41:26.802958+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.325102+00:00",
+      "last_attempt_at": "2026-12-19T16:47:16.857608+00:00",
       "url": "https://islandsbusiness.com/news-break/tuvalu-bank-replaces-1995-platform-with-embank-system/",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-18T20:46:28.691817+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:47:28.858394+00:00",
+      "force_retry": false
     },
     "25370d4c5c91069c7ea52b12af882add": {
       "queue_id": "25370d4c5c91069c7ea52b12af882add",
-      "status": "retry",
+      "status": "unresolved",
       "first_seen_at": "2026-12-11T05:58:15.755721+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "queries": [
         "submarine cable break"
       ],
@@ -44869,19 +44909,28 @@
       "keyword": "submarine cable break",
       "source": "Google News",
       "last_seen_at": "2026-12-12T19:48:49.997908+00:00",
-      "last_attempt_at": "2026-12-18T15:10:38.286655+00:00",
+      "last_attempt_at": "2026-12-19T16:39:39.079607+00:00",
       "url": "https://en.tempo.co/amp/2125402/what-are-indonesias-plans-to-speed-up-data-center-growth-by-2030",
-      "availability_attempts": 2,
+      "availability_attempts": 3,
       "error_type": "PublisherAccessError",
       "http_status": 403,
       "reason": "publisher_access_blocked",
-      "next_attempt_at": "2026-12-19T15:10:55.304163+00:00"
+      "next_attempt_at": null,
+      "resolution_history": [
+        {
+          "status": "retry",
+          "reason": "publisher_access_blocked",
+          "at": "2026-12-19T16:39:55.854381+00:00"
+        }
+      ],
+      "archived_at": "2026-12-19T16:39:55.854386+00:00",
+      "force_retry": false
     },
     "44d29ae24f39712579346360fcdfbea5": {
       "queue_id": "44d29ae24f39712579346360fcdfbea5",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-11T05:58:15.838384+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "queries": [
         "submarine cable break"
       ],
@@ -44891,20 +44940,25 @@
       "initial_since": "2026-11-27",
       "keyword": "submarine cable break",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.850175+00:00",
-      "last_attempt_at": "2026-12-18T20:41:30.238760+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.397897+00:00",
+      "last_attempt_at": "2026-12-19T16:47:36.847603+00:00",
       "url": "https://islandsbusiness.com/news-break/samoa-launches-regional-youth-app/",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-18T20:46:31.402081+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:47:49.089093+00:00",
+      "force_retry": false
     },
     "3088fcbb63511a22e9c014f86a2b672b": {
       "queue_id": "3088fcbb63511a22e9c014f86a2b672b",
-      "status": "pending",
+      "status": "done",
       "first_seen_at": "2026-12-11T05:58:16.227885+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "queries": [
         "undersea cable damage"
       ],
@@ -44914,7 +44968,16 @@
       "initial_since": "2026-11-27",
       "keyword": "undersea cable damage",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:21.582764+00:00"
+      "last_seen_at": "2026-12-19T16:36:10.961599+00:00",
+      "last_attempt_at": "2026-12-19T16:47:28.896075+00:00",
+      "url": "https://www.khaleejtimes.com/uae/uae-expert-warns-solar-storm-damaged-undersea-cable-digital-pandemic",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "reason": "no_candidates",
+      "completed_at": "2026-12-19T16:47:36.213723+00:00",
+      "next_attempt_at": null,
+      "force_retry": false
     },
     "f6733579d8159881391da4f38a86fbf0": {
       "queue_id": "f6733579d8159881391da4f38a86fbf0",
@@ -45017,7 +45080,7 @@
       "initial_since": "2026-11-27",
       "keyword": "undersea cable damage",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:21.913116+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.181189+00:00",
       "last_attempt_at": "2026-12-17T08:16:26.354827+00:00",
       "url": "https://www.unian.info/en/weapons/russia-is-purchasing-underwater-robots-from-china-for-sabota-5756",
       "candidate_reviews": [
@@ -45224,9 +45287,9 @@
     },
     "17735cab4322464f858bee025d4e20f6": {
       "queue_id": "17735cab4322464f858bee025d4e20f6",
-      "status": "pending",
+      "status": "done",
       "first_seen_at": "2026-12-12T01:38:11.092005+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "initial_since": "2026-11-28",
       "published_date": "2026-12-11",
       "discovered_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFIwZVdvR1pHVnQyT2FMLXo2RENtR1JLOWw3UFZiZVFhYmR4andLbDNxV0p4ZlVvZEZBZDdELWNHM2Jhd0xBQXRISTlxZjRmUWx3SFlkXzQ2WG9RdkgwWHVjbWtqaFdWbHprTXJWNV9Wel8yVkZqTThVUXhSZVY3LU9SOTZTQ2NVak1nMlJ1a2h1RkZE?oc=5",
@@ -45236,7 +45299,16 @@
       "title": "How a Solar Storm or Damaged Cable Could Trigger a Digital Pandemic - Periskopi",
       "source": "Google News",
       "keyword": "undersea cable damage",
-      "last_seen_at": "2026-12-19T14:19:22.154136+00:00"
+      "last_seen_at": "2026-12-19T16:36:11.362922+00:00",
+      "last_attempt_at": "2026-12-19T16:50:33.072681+00:00",
+      "url": "https://periskopi.com/en/2026/12/solar-storm-damaged-cable-trigger-digital-pandemic-c3b6c2",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "reason": "no_candidates",
+      "completed_at": "2026-12-19T16:50:38.110122+00:00",
+      "next_attempt_at": null,
+      "force_retry": false
     },
     "355f1b16986f8933ed29b380909b71af": {
       "queue_id": "355f1b16986f8933ed29b380909b71af",
@@ -45253,7 +45325,7 @@
       "title": "Kalypso Selected for Grimsby Subsea Cable Hub Funding - SubTel Forum",
       "source": "Google News",
       "keyword": "submarine cable outage",
-      "last_seen_at": "2026-12-19T14:19:25.106625+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.845085+00:00",
       "last_attempt_at": "2026-12-18T05:47:44.606203+00:00",
       "url": "https://subtelforum.com/kalypso-grimsby-subsea-cable-hub-funding/",
       "reason": "already_processed",
@@ -45287,7 +45359,7 @@
       "queue_id": "10ded06f778679def62091968dbb78ae",
       "status": "retry",
       "first_seen_at": "2026-12-12T19:48:48.989633+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "initial_since": "2026-11-28",
       "keyword": "submarine cable outage",
       "queries": [
@@ -45299,13 +45371,13 @@
       "source": "Google News",
       "discovered_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE1XeHlMWTlLdzFFd0VHTUZFV3A2cXdpd0g1eXlBWW5wTVc5VS1DMXNpcDI2U3FBQnQ3VktmRlk1QmNLQ2haS3M5cDlIQ2NhblJDSnV2Y19SRHVTeUl4b0w5V3JwdnVFTEhaRVpUYVhuLVRsQU9TTndhNVlOZEI3aWpB?oc=5",
       "published_date": "2026-12-12",
-      "last_seen_at": "2026-12-19T14:19:23.480990+00:00",
-      "last_attempt_at": "2026-12-18T20:41:05.064078+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.557256+00:00",
+      "last_attempt_at": "2026-12-19T16:48:14.499341+00:00",
       "url": "https://www.indrastra.com/2026/12/europes-seabed-defense-runs-out-where.html",
-      "reason": "google_news_decode_failed",
-      "error_type": "",
+      "reason": "request_timeout",
+      "error_type": "ExtractionUnavailable",
       "http_status": null,
-      "next_attempt_at": "2026-12-18T21:01:05.670636+00:00",
+      "next_attempt_at": "2026-12-19T17:30:16.188496+00:00",
       "model_provider": "metaordo"
     },
     "157ab2126e6eb28babc6d7602fa938c7": {
@@ -45347,7 +45419,7 @@
       "source": "Google News",
       "discovered_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ZDA3NDY0bm1DT3YwbjEyWW1Ob1E1eTRtR0VwY2lHNkRIMGdkRlNubVUxMmNNbXVWN3Q2NU1zaDV0aUZ4ZjNkdW9QeE5TcVlIcTFMUnFyWm92R2NyY3hXaXFWTXlrbzB1?oc=5",
       "published_date": "2026-12-11",
-      "last_seen_at": "2026-12-19T14:19:21.629969+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.998124+00:00",
       "last_attempt_at": "2026-12-17T08:19:35.100697+00:00",
       "url": "https://www.iar-gwu.org/blog/beyond-hormuz-megan-mulligan",
       "candidate_reviews": [
@@ -45384,7 +45456,7 @@
         "submarine cable break"
       ],
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.692147+00:00"
+      "last_seen_at": "2026-12-19T16:36:10.288721+00:00"
     },
     "2c932f8c6842d49bee096d5c3499d696": {
       "queue_id": "2c932f8c6842d49bee096d5c3499d696",
@@ -45510,7 +45582,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:23.528280+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.593806+00:00",
       "last_attempt_at": "2026-12-17T15:23:11.939023+00:00",
       "url": "https://en.yenisafak.com/technology/turkiye-expands-digital-bridge-role-through-undersea-cables-3726709",
       "candidate_reviews": [],
@@ -45535,7 +45607,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:19.171175+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.472408+00:00",
       "last_attempt_at": "2026-12-17T15:26:43.490546+00:00",
       "url": "https://www.urdupoint.com/en/technology/pta-grants-201-internet-service-licences-in-5-2311812.html",
       "candidate_reviews": [],
@@ -45589,7 +45661,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-13",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:18.935953+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.436450+00:00",
       "last_attempt_at": "2026-12-17T15:16:39.711861+00:00",
       "reason": "no_candidates",
       "error_type": "",
@@ -45606,7 +45678,7 @@
       "queue_id": "d0e65c199c26b43ae69e5a4d545cdb9a",
       "status": "retry",
       "first_seen_at": "2026-12-14T21:08:40.917786+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "queries": [
         "submarine cable break",
         "submarine cable outage"
@@ -45617,13 +45689,13 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.433644+00:00",
-      "last_attempt_at": "2026-12-19T05:31:04.958458+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.142680+00:00",
+      "last_attempt_at": "2026-12-19T16:46:36.818619+00:00",
       "url": "https://www.facebook.com/abscbnNEWS/posts/based-on-user-reports-the-platforms-became-unavailable-at-around-12-noon-via-anc/1811879117654003/",
       "reason": "article_fetch_error",
       "error_type": "HTTPError",
       "http_status": 400,
-      "next_attempt_at": "2026-12-19T05:51:08.601688+00:00"
+      "next_attempt_at": "2026-12-19T17:26:40.149537+00:00"
     },
     "295a044e3e8f582cf3a28a6344d15e7d": {
       "queue_id": "295a044e3e8f582cf3a28a6344d15e7d",
@@ -45664,9 +45736,9 @@
     },
     "01ad102fca627f0ab0a2941487356b90": {
       "queue_id": "01ad102fca627f0ab0a2941487356b90",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-14T21:08:42.084512+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "queries": [
         "undersea cable damage"
       ],
@@ -45676,14 +45748,19 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:21.394865+00:00",
-      "last_attempt_at": "2026-12-19T05:31:29.544569+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.777560+00:00",
+      "last_attempt_at": "2026-12-19T16:46:44.256664+00:00",
       "url": "https://ua.news/en/dovkolo-svitu/turechchina-rozshiriuie-rol-tsifrovogo-mostu-cherez-pidvodni-kabeli-anadolu-agency",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-19T05:41:31.759960+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:46:50.624462+00:00",
+      "force_retry": false
     },
     "c223fa6ba620a3719a59172c8519fc2e": {
       "queue_id": "c223fa6ba620a3719a59172c8519fc2e",
@@ -45700,7 +45777,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:22.106397+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.326529+00:00",
       "last_attempt_at": "2026-12-19T05:31:11.938381+00:00",
       "url": "https://www.botasot.info/en/evrope-bota/2278435/finlanda-raporton-demtime-ne-kabllon-e-energjise-nenujore-me-estonine/",
       "availability_attempts": 1,
@@ -45724,7 +45801,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:23.883183+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.813687+00:00",
       "last_attempt_at": "2026-12-17T08:21:13.274654+00:00",
       "url": "https://geosirius.ifz.ru/pm-modi-sundar-pichai-talking-hardware-miami-changes-everything-india",
       "candidate_reviews": [],
@@ -45749,7 +45826,7 @@
       "initial_since": "2026-11-30",
       "published_date": "2026-12-14",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:25.317595+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.991995+00:00",
       "last_attempt_at": "2026-12-17T15:23:59.330795+00:00",
       "url": "https://subtelforum.com/medusa-cable-lands-misrata-libya/",
       "candidate_reviews": [],
@@ -45800,7 +45877,7 @@
       "initial_since": "2026-12-01",
       "published_date": "2026-12-14",
       "discovered_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVpkb2xRaTNQSkw3Tk82MlZtT3g1cFdTdjd5R2sxRFdFX1R0aFJQQzZZVFhTYVhuVWxWY3J1dHJmSVFzS1oxaTdWLXZVS25qUFN4SDdFVjhYcHc0djBzSzdEVDdlMFBXRnBqOTlQdmpzZXh4TkRlOTc1VWtSbHhRdjhlNlNNS1RfNVE1aE5vQWtzanQ3YmptSFBiMVFqUjVhRGNJcHlQd3RYNm1SMWlfTA?oc=5",
-      "last_seen_at": "2026-12-19T14:19:23.835986+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.777422+00:00",
       "last_attempt_at": "2026-12-17T08:21:35.859689+00:00",
       "url": "https://en.yenisafak.com/technology/meta-services-recover-after-outage-hits-tens-of-thousands-worldwide-3726702",
       "candidate_reviews": [],
@@ -45863,7 +45940,7 @@
       "initial_since": "2026-12-01",
       "published_date": "2026-12-07",
       "discovered_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11cXRCeWY2UlNFZlZfV3hrODZHQXZSRWF4S0d3eHQwMENUUTBwZHJqTjJ5d3JsMjVzT1FMaWUteGNLaHp0c2gyd1BrRVExS09pWlB6eEdYUEhaR2Z3VldRN3pLYmJMZw?oc=5",
-      "last_seen_at": "2026-12-19T14:19:23.931029+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.850177+00:00",
       "last_attempt_at": "2026-12-18T15:20:12.782989+00:00",
       "url": "https://3news.com/tech/apps-hosted-abroad-ghana-latency",
       "candidate_reviews": [
@@ -45911,7 +45988,7 @@
       "initial_since": "2026-12-01",
       "published_date": "2026-12-14",
       "discovered_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40dlBsSFBEbmFHT0ctT1dXc0hzRXZxM2U2bEN3TF9HUjQ2VFVzRFpMNDlCNExidFh1ZDUwSTJvQTVsRW9MUWl0Zkw1SThVU2o3SEp4WF9zejhGeXREcFdZ?oc=5",
-      "last_seen_at": "2026-12-19T14:19:20.193403+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.068849+00:00",
       "last_attempt_at": "2026-12-18T15:18:53.003398+00:00",
       "url": "https://www.nature.com/articles/s43247-026-04259-4",
       "candidate_reviews": [
@@ -46021,7 +46098,7 @@
       "queue_id": "e9f6d9406fe20edc3747212595eade30",
       "status": "retry",
       "first_seen_at": "2026-12-15T19:39:39.876249+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "title": "What if Europe’s seabed data cables were cut? - Chatham House",
       "keyword": "subsea cable disruption",
       "source": "Google News",
@@ -46031,14 +46108,14 @@
       "initial_since": "2026-12-01",
       "published_date": "2026-12-14",
       "discovered_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEoteVp1b1dnbjdhVjVHbmVWaE0zV2NBejM1R0N4eUdzMTNWSmxfRDVZaGZsUVlkLXgydFpZOVFmZExFR1hYODVIQzBkc0puSWRTamkyRjBESnc1U2NEQl9pczVXYmVuNjhzNlhvc2Rub0lPUnRVcjFkZDFGMU8yamhjc3hLcVZsQldxUTd1U1p0QUtPaXJnSXktUlpMbmt3VmhNOGlNNEZScDEtSHc?oc=5",
-      "last_seen_at": "2026-12-19T14:19:22.486580+00:00",
-      "last_attempt_at": "2026-12-18T15:18:35.592759+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.705228+00:00",
+      "last_attempt_at": "2026-12-19T16:46:19.933010+00:00",
       "url": "https://www.chathamhouse.org/publications/the-world-today/2026-12/what-if-europes-seabed-data-cables-were-cut",
-      "availability_attempts": 1,
+      "availability_attempts": 2,
       "error_type": "PublisherAccessError",
       "http_status": 403,
       "reason": "publisher_access_blocked",
-      "next_attempt_at": "2026-12-19T15:18:52.951734+00:00"
+      "next_attempt_at": "2026-12-20T16:46:36.781859+00:00"
     },
     "724d04e3ae0e4cc48866c578953c96f6": {
       "queue_id": "724d04e3ae0e4cc48866c578953c96f6",
@@ -46108,7 +46185,7 @@
         "undersea cable damage"
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjZGOTEwSXJEV1RjeEt0dFJraXgwSTJvU215eUxZYmRmWllta0M3SnBUMlMwYnVxY3V3SjlvV201YmxueER4RzREYWFaazIwajZVYzZ2QVNJMVBScGVLQWhzUDlXWk5MVmhiZ3I0dk9uU1U2Tl9iMTN4dklSbDFnZ1M5RWQ3ZmJzbWc5OERzQWU3MjFmR3RLcG1ia0ViZ0E?oc=5",
-      "last_seen_at": "2026-12-19T14:19:23.433445+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.520807+00:00",
       "last_attempt_at": "2026-12-17T20:42:10.332275+00:00",
       "url": "https://www.ejiltalk.org/cables-satellites-and-the-continuity-of-international-telecommunications/",
       "reason": "candidates_rejected",
@@ -46244,7 +46321,7 @@
         "undersea cable damage"
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkNzUTd5N2FGSFJLSVRDNzJZdXN1U3hkeUVjbXpKVVFKZ2dYcE5qd2c5ZnZtOWE3bHZQbURFaDNsY3piV0dyUlFuV3FUUTFBakpWZmhTYXg2WHpRRGV6LTRHMEpZdWhrcUxOTFFtcXJBV1hEY1h2TnZodDIyUFd5ckltTWlQemFabmJZNVRnRUctZw?oc=5",
-      "last_seen_at": "2026-12-19T14:19:21.253371+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.704674+00:00",
       "last_attempt_at": "2026-12-18T05:46:17.402238+00:00",
       "url": "https://www.prospectmagazine.co.uk/culture/75935/undersea-internet-cables-security-books",
       "reason": "candidates_rejected",
@@ -46350,7 +46427,7 @@
         "subsea cable disruption"
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHFBbGZsSkx2RkJXVFRxdVdSR29YMUxSSFFOM3N5VDFOVlNtQlQzRGNWQzBndTExS2tfTXkwZ1ZOa2pxSmNTTWFpaGdCUEtsTWI3Z1dWNk5wS01vUFljYzdtZDNwNVRHcHVLOTNXLXhpalJpV1d2cGdKSTI1c3hyVlVMNjZlXzRUWTQtOFlHa2NOSkNPTGxyZW9fN2FlYlJzLTZpQmdxRlBTR3JzanIzbEs4Q0g0YzlSeDJLWUtSTEY?oc=5",
-      "last_seen_at": "2026-12-19T14:19:22.583134+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.789596+00:00",
       "last_attempt_at": "2026-12-18T05:44:41.372125+00:00",
       "url": "https://www.telcotitans.com/orangewatch/orange-adds-capacity-and-markets-to-west-african-terrestrial-backbone/11184.article",
       "reason": "candidates_rejected",
@@ -46415,7 +46492,7 @@
         "undersea cable outage"
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHVCMmFoS2dXOUpKUDJNaUN5bHdqR09OY3pHbm5jUlUtcHpCVHRBLUhJZXVoWE5qOVg2VUlFSGdXZ21ieDc0UHZlMGJiY3RhaDVjdUN3NHp2YXJoN3NlZ0lvQ2ljWmo4MWEwVVZnOUVqTGpIWFRvc20yN3hIdVBOUUprc05jaHI1a1Jnb1UxdGc0TjNGNlBFaVpWdHBJUQ?oc=5",
-      "last_seen_at": "2026-12-19T14:19:23.575913+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.630542+00:00",
       "last_attempt_at": "2026-12-17T15:25:33.826225+00:00",
       "url": "https://www.intellinews.com/ghana-summons-mtn-over-nationwide-outage-amid-calls-for-compensation/",
       "candidate_reviews": [],
@@ -46442,7 +46519,7 @@
       "initial_since": "2026-12-03",
       "published_date": "2026-12-08",
       "title": "‘Slow internet’ from today as cable maintenance begins - Dawn",
-      "last_seen_at": "2026-12-19T14:19:23.662651+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.667272+00:00",
       "last_attempt_at": "2026-12-18T05:49:05.682837+00:00",
       "url": "https://www.dawn.com/news/2049781",
       "candidate_reviews": [
@@ -46504,7 +46581,7 @@
       "initial_since": "2026-12-03",
       "published_date": "2026-12-17",
       "title": "Questions from the deep: Was Samal's undersea cable laid with consent — and at what cost to its reefs? - Davao Today",
-      "last_seen_at": "2026-12-19T14:19:21.348043+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.741244+00:00",
       "last_attempt_at": "2026-12-17T15:21:20.763502+00:00",
       "url": "https://davaotoday.com/headline/questions-from-the-deep-was-samals-undersea-cable-laid-with-consent-and-at-what-cost-to-its-reefs/",
       "candidate_reviews": [
@@ -46540,9 +46617,9 @@
     },
     "aebdca1a12d4ea559437bd1093205d9d": {
       "queue_id": "aebdca1a12d4ea559437bd1093205d9d",
-      "status": "pending",
+      "status": "retry",
       "first_seen_at": "2026-12-17T06:06:07.095039+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source": "Google News",
       "queries": [
         "subsea cable disruption"
@@ -46552,13 +46629,19 @@
       "initial_since": "2026-12-03",
       "published_date": "2026-12-08",
       "title": "HCSS Paper Series | Protecting Critical Underwater Infrastructure - The Hague Centre for Strategic Studies",
-      "last_seen_at": "2026-12-19T14:19:22.775863+00:00"
+      "last_seen_at": "2026-12-19T16:36:11.827836+00:00",
+      "last_attempt_at": "2026-12-19T16:46:50.662897+00:00",
+      "url": "https://hcss.nl/news/hcss-paper-series-protecting-critical-underwater-infrastructure/",
+      "reason": "short_content",
+      "error_type": "",
+      "http_status": null,
+      "next_attempt_at": "2026-12-19T16:51:51.339545+00:00"
     },
     "6cc545005cddd2edf3bc07e93862d059": {
       "queue_id": "6cc545005cddd2edf3bc07e93862d059",
       "status": "retry",
       "first_seen_at": "2026-12-17T06:06:07.144816+00:00",
-      "attempts": 5,
+      "attempts": 6,
       "source": "Google News",
       "queries": [
         "subsea cable disruption"
@@ -46569,12 +46652,12 @@
       "published_date": "2026-12-15",
       "title": "Telecom Italia, Buyers Discuss Sparkle Price Cut Amid US Deal Delay - Global Banking & Finance Review",
       "last_seen_at": "2026-12-18T20:37:23.252778+00:00",
-      "last_attempt_at": "2026-12-19T14:22:17.802627+00:00",
+      "last_attempt_at": "2026-12-19T16:39:55.890766+00:00",
       "url": "https://www.globalbankingandfinance.com/telecom-italia-buyers-subsea-unit-discuss-price-cut-sources/",
       "reason": "short_content",
       "error_type": "",
       "http_status": null,
-      "next_attempt_at": "2026-12-19T15:42:18.402316+00:00"
+      "next_attempt_at": "2026-12-19T19:19:56.556081+00:00"
     },
     "3459f640336df106d6db50b5848b6afb": {
       "queue_id": "3459f640336df106d6db50b5848b6afb",
@@ -46590,7 +46673,7 @@
       "initial_since": "2026-12-03",
       "published_date": "2026-12-15",
       "title": "Maritime Security Under Pressure: Coercion, Asymmetric Threats, and Their Impact on Regional Actors - International Institute for Counter-Terrorism",
-      "last_seen_at": "2026-12-19T14:19:22.824062+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.937520+00:00",
       "last_attempt_at": "2026-12-18T05:48:43.797550+00:00",
       "url": "https://ict.org.il/maritime-security-under-pressure-coercion-asymmetric-threats-and-their-impact-on-regional-actors/",
       "candidate_reviews": [],
@@ -46616,7 +46699,7 @@
       "initial_since": "2026-12-03",
       "published_date": "2026-12-17",
       "title": "PRIMA and Vanuatu Sign Agreements for US$15 Million in Free TamTam Cable Capacity - Submarine Networks",
-      "last_seen_at": "2026-12-19T14:19:24.772817+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.561325+00:00",
       "last_attempt_at": "2026-12-17T15:21:06.036424+00:00",
       "url": "https://www.submarinenetworks.com/en/systems/australia-usa/tamtam/prima-and-vanuatu-sign-agreements-for-us$15-million-in-free-tamtam-cable-capacity",
       "candidate_reviews": [],
@@ -46704,7 +46787,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwQVRsQV9xQk9kdDNsWWpSbnNKRlR3RW9BazZ2eHB5b3IxZW94SC1LZ0xYZmxROEVJQkNIVmVsNm8taGw1cDk3bU5TYWlXWG4yMmNNTGotdzlDRndDYmgxOV9DcVd0MnNWYVE?oc=5",
       "initial_since": "2026-12-03",
-      "last_seen_at": "2026-12-19T14:19:22.872037+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.974322+00:00",
       "last_attempt_at": "2026-12-17T15:24:14.101199+00:00",
       "url": "https://africa.dailynewsegypt.com/orange-djoliba-capacity/",
       "candidate_reviews": [
@@ -46741,7 +46824,7 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXdHMy1lMktJSU9Cc0tvVHVsQm9lMzAzX1UzQzFJMDd5eFdocHl5VWlJTzMtZkd0WVdyM0c4dVdzYlhlMklKVTRUNG9hUDFGVUduTG04LThOZm1paVNxZTVScmN5NkVlMjJEcHdOYXpXalRjX3RvM3Y1WVlya2h3bHMwbTRPeFFCNTNRMFVHU25TOWs1M1BucllQQzA?oc=5",
       "initial_since": "2026-12-03",
-      "last_seen_at": "2026-12-19T14:19:20.318398+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.106052+00:00",
       "last_attempt_at": "2026-12-18T05:49:18.906884+00:00",
       "url": "https://www.socialnetlink.org/2026/12/17/orange-djoliba-terrestrial-fibre-west-africa-2-4-tbits/",
       "candidate_reviews": [
@@ -46766,9 +46849,9 @@
     },
     "c13de09d7c84810050a5307018bf6f7d": {
       "queue_id": "c13de09d7c84810050a5307018bf6f7d",
-      "status": "pending",
+      "status": "review",
       "first_seen_at": "2026-12-17T15:12:01.321554+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "keyword": "subsea cable disruption",
       "source": "Google News",
       "title": "Up to 70% of Europe-Asia traffic hit: What the Red Sea cuts taught RETN - Capacity Media",
@@ -46778,7 +46861,28 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91MkhiX2V3RlRkV3hhU2g5aGp3NU1CZDVOQjUtNjM0Q1BaVDVBdDd0clVlVUpnYzZldHV0QU81bTJSZ2ZMT21ndVh2Yjk4bWRLVW14aThtOEJUM0xoSldjNDlsYjRmdU1qY19DQ2FISVRTTlQ4?oc=5",
       "initial_since": "2026-12-03",
-      "last_seen_at": "2026-12-19T14:19:22.920947+00:00"
+      "last_seen_at": "2026-12-19T16:36:12.010999+00:00",
+      "last_attempt_at": "2026-12-19T16:47:49.127573+00:00",
+      "url": "https://capacityglobal.com/news/what-the-red-sea-cuts-taught-retn/",
+      "candidate_reviews": [
+        {
+          "candidate_index": 0,
+          "cable_name": "",
+          "accident_location": "Red Sea",
+          "occurrence_date": null,
+          "claimed_occurrence_date": "",
+          "evidence_excerpt": "When subsea cables in the Red Sea were damaged in February 2024 , the impact on Europe-Asia connectivity was immediate.",
+          "date_evidence_excerpt": "",
+          "outcome": "rejected",
+          "reason": "unnamed_missing_date"
+        }
+      ],
+      "candidate_review_count": 1,
+      "candidate_reviews_truncated": false,
+      "reason": "candidates_rejected",
+      "review_at": "2026-12-19T16:48:14.462976+00:00",
+      "next_attempt_at": null,
+      "force_retry": false
     },
     "55c690f0b930ca22b90648fe43276f62": {
       "queue_id": "55c690f0b930ca22b90648fe43276f62",
@@ -46878,7 +46982,7 @@
       "initial_since": "2026-12-03",
       "keyword": "submarine cable break",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:20.103898+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.032237+00:00",
       "last_attempt_at": "2026-12-18T05:47:47.150171+00:00",
       "url": "https://breakbulk.news/prysmian-expands-offshore-installation-capacity-with-19000-tonne-cable-laying-vessel/",
       "candidate_reviews": [],
@@ -46903,7 +47007,7 @@
       "initial_since": "2026-12-03",
       "keyword": "undersea cable damage",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:21.676742+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.034602+00:00",
       "last_attempt_at": "2026-12-18T05:47:53.822313+00:00",
       "url": "https://thediplomat.com/2026/12/china-and-the-geopolitics-of-undersea-war/",
       "candidate_reviews": [
@@ -47000,7 +47104,7 @@
       "queue_id": "149a1980f7620dcee381d05f0217a923",
       "status": "retry",
       "first_seen_at": "2026-12-17T20:39:07.219503+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "title": "European AI Sovereignty Is Incomplete Without Subsea Resilience - Unite.AI",
       "queries": [
         "undersea cable damage"
@@ -47010,19 +47114,19 @@
       "initial_since": "2026-12-03",
       "keyword": "undersea cable damage",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:21.960983+00:00",
-      "last_attempt_at": "2026-12-19T05:31:29.156710+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.217244+00:00",
+      "last_attempt_at": "2026-12-19T16:46:40.185241+00:00",
       "url": "https://www.unite.ai/europe-ai-sovereignty-subsea-cables/",
-      "reason": "google_news_decode_failed",
-      "error_type": "",
-      "http_status": null,
-      "next_attempt_at": "2026-12-19T05:51:29.490417+00:00"
+      "reason": "article_fetch_error",
+      "error_type": "HTTPError",
+      "http_status": 520,
+      "next_attempt_at": "2026-12-19T17:26:44.220353+00:00"
     },
     "a42a8c9592f2673e64efb12ba0fd765e": {
       "queue_id": "a42a8c9592f2673e64efb12ba0fd765e",
-      "status": "pending",
+      "status": "retry",
       "first_seen_at": "2026-12-17T20:39:08.089568+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "title": "How AI Data Centers Are Changing Subsea Cable Landing Decisions in Asia - Telecom Review Asia",
       "queries": [
         "subsea cable disruption"
@@ -47032,7 +47136,13 @@
       "initial_since": "2026-12-03",
       "keyword": "subsea cable disruption",
       "source": "Google News",
-      "last_seen_at": "2026-12-19T14:19:22.967846+00:00"
+      "last_seen_at": "2026-12-19T16:36:12.047570+00:00",
+      "last_attempt_at": "2026-12-19T16:47:36.251878+00:00",
+      "url": "https://www.telecomreviewasia.com/news/featured-articles/30979-how-ai-data-centers-are-changing-subsea-cable-landing-decisions-in-asia/",
+      "reason": "short_content",
+      "error_type": "",
+      "http_status": null,
+      "next_attempt_at": "2026-12-19T16:52:36.811012+00:00"
     },
     "c799669bd4b86e89e952547607027f70": {
       "queue_id": "c799669bd4b86e89e952547607027f70",
@@ -47085,7 +47195,7 @@
         "submarine cable fault"
       ],
       "initial_since": "2026-12-04",
-      "last_seen_at": "2026-12-19T14:19:15.457255+00:00",
+      "last_seen_at": "2026-12-19T16:36:07.942230+00:00",
       "last_attempt_at": "2026-12-18T05:43:45.376929+00:00",
       "url": "https://navalinstitute.com.au/work-on-undersea-cable-security-needed/",
       "candidate_reviews": [
@@ -47145,7 +47255,7 @@
         "site:subtelforum.com (fault OR outage OR cut OR repair OR disruption)"
       ],
       "initial_since": "2026-12-04",
-      "last_seen_at": "2026-12-19T14:19:25.252285+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.955132+00:00",
       "last_attempt_at": "2026-12-18T05:44:30.827753+00:00",
       "url": "https://subtelforum.com/vanuatu-prima-tamtam-cable-capacity-agreements/",
       "candidate_reviews": [],
@@ -47170,7 +47280,7 @@
         "undersea cable damage"
       ],
       "initial_since": "2026-12-04",
-      "last_seen_at": "2026-12-19T14:19:21.723940+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.071198+00:00",
       "last_attempt_at": "2026-12-18T15:11:55.476078+00:00",
       "url": "https://www.gisreportsonline.com/r/undersea-hybrid-threats/",
       "reason": "candidates_rejected",
@@ -47257,7 +47367,7 @@
         "subsea cable disruption"
       ],
       "initial_since": "2026-12-04",
-      "last_seen_at": "2026-12-19T14:19:23.113367+00:00"
+      "last_seen_at": "2026-12-19T16:36:12.193557+00:00"
     },
     "609fdb0c1c294e36aab2e29d483cdbc7": {
       "queue_id": "609fdb0c1c294e36aab2e29d483cdbc7",
@@ -47273,7 +47383,7 @@
         "undersea cable outage"
       ],
       "initial_since": "2026-12-04",
-      "last_seen_at": "2026-12-19T14:19:23.711293+00:00",
+      "last_seen_at": "2026-12-19T16:36:12.704056+00:00",
       "last_attempt_at": "2026-12-18T05:45:26.006018+00:00",
       "url": "https://cajnewsafrica.com/2026/12/18/mtn-ghana-outage-triggers-political-fallout/",
       "candidate_reviews": [
@@ -47310,7 +47420,7 @@
       "source": "Google News",
       "keyword": "undersea cable damage",
       "title": "IWCity's appeal in RM76.56m TNB undersea cable suit set for Jan 4 - EdgeProp",
-      "last_seen_at": "2026-12-19T14:19:21.441977+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.851000+00:00",
       "last_attempt_at": "2026-12-18T15:13:39.511372+00:00",
       "url": "https://www.edgeprop.my/content/1918819/iwcitys-appeal-rm7656m-tnb-undersea-cable-suit-set-jan-4",
       "candidate_reviews": [
@@ -47335,9 +47445,9 @@
     },
     "cfca462aba47e98ac13747206c0a39bb": {
       "queue_id": "cfca462aba47e98ac13747206c0a39bb",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-18T15:06:26.879327+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "published_date": "2026-12-14",
       "initial_since": "2026-12-04",
       "discovered_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ra3JURVc3M3dtb2s0YTU3YTNaYmR0VWZ0T3BkLVNVQVNfZjZjM1R4ZHB3dE9UdzJEekI2ZEE5WF8wQU5WcFg3WHFZay1YRm9vSlRJNWdzOA?oc=5",
@@ -47347,14 +47457,19 @@
       "source": "Google News",
       "keyword": "undersea cable damage",
       "title": "Ex-president urges Taiwan, Japan, US to jointly protect undersea cables - Focus Taiwan",
-      "last_seen_at": "2026-12-19T14:19:21.770743+00:00",
-      "last_attempt_at": "2026-12-18T20:40:25.210139+00:00",
+      "last_seen_at": "2026-12-19T16:36:11.108182+00:00",
+      "last_attempt_at": "2026-12-19T16:46:51.376479+00:00",
       "url": "https://focustaiwan.tw/politics/202612140006",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-18T20:45:28.611987+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:47:16.819473+00:00",
+      "force_retry": false
     },
     "5ec3e938d2d36de137de4316ebad1863": {
       "queue_id": "5ec3e938d2d36de137de4316ebad1863",
@@ -47371,7 +47486,7 @@
       "source": "Google News",
       "keyword": "subsea cable disruption",
       "title": "Orange Plans Sixfold Djoliba Capacity Increase - SubTel Forum",
-      "last_seen_at": "2026-12-19T14:19:25.204068+00:00",
+      "last_seen_at": "2026-12-19T16:36:13.918673+00:00",
       "last_attempt_at": "2026-12-18T15:14:09.852580+00:00",
       "url": "https://subtelforum.com/orange-djoliba-capacity-increase-west-africa/",
       "candidate_reviews": [
@@ -47499,7 +47614,7 @@
         "submarine cable outage"
       ],
       "published_date": "2026-12-07",
-      "last_seen_at": "2026-12-18T20:37:18.514473+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.508526+00:00",
       "last_attempt_at": "2026-12-19T05:30:50.644167+00:00",
       "url": "https://en.dailypakistan.com.pk/07-Dec-2026/internet-services-in-pakistan-may-be-affected-from-december-8-pta",
       "candidate_reviews": [],
@@ -47514,7 +47629,7 @@
       "queue_id": "411b48005889eb03f1f3374200f3381d",
       "status": "retry",
       "first_seen_at": "2026-12-18T20:37:24.305859+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "title": "Pakistani Lawmaker Questions Internet Speed Claims Amid Meta Outage - NewzTodays",
       "keyword": "undersea cable outage",
       "source": "Google News",
@@ -47525,11 +47640,11 @@
       ],
       "published_date": "2026-12-15",
       "last_seen_at": "2026-12-18T20:37:24.305859+00:00",
-      "last_attempt_at": "2026-12-19T14:22:18.450476+00:00",
-      "reason": "provider_unavailable",
-      "error_type": "ExtractionUnavailable",
-      "http_status": 502,
-      "next_attempt_at": "2026-12-19T14:42:20.550420+00:00",
+      "last_attempt_at": "2026-12-19T16:39:56.592326+00:00",
+      "reason": "article_fetch_error",
+      "error_type": "TimeoutError",
+      "http_status": null,
+      "next_attempt_at": "2026-12-19T17:25:16.450887+00:00",
       "url": "https://newztodays.com/pakistani-lawmaker-questions-internet-speed-claims-amid-meta-outage/",
       "model_provider": "metaordo"
     },
@@ -47547,13 +47662,13 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fN25ENGlhYkJVa0lRSUhNeUFoQ2pjVjB0dE05NUtMVDl6VHFTM05PVU83ZFRTQ2xpMnNuSTU1ck9OZ0xDN1ZoR2F5OWF3enZFUDlFNzRuQ2k1SGVO?oc=5",
       "source": "Google News",
       "initial_since": "2026-12-05",
-      "last_seen_at": "2026-12-19T14:19:16.686271+00:00"
+      "last_seen_at": "2026-12-19T16:36:08.893893+00:00"
     },
     "03edb6d67ce449ee13f413fddd9efeb4": {
       "queue_id": "03edb6d67ce449ee13f413fddd9efeb4",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-19T05:27:09.245164+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "published_date": "2026-12-18",
       "title": "EU targets €26 billion grid congestion risk with mandatory infrastructure investment - Breakbulk.News",
       "queries": [
@@ -47563,20 +47678,25 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmUtNHU1UHRGaDNVcmdZZjZzcklBVUo4ZnlCQkJpRFhGcWlzNWJud3dwRlRUcFJZU0xLcG5oTEU1eHB2WTZCMll2VzdvVkNpbVJvQmZOTS1RTURJd2FMQU1YWVBQdkVmTUtOTFlLNk5nd3AxdFNFaTFnRVVScGVTT01HWnpoVHVXeHl1NmxpcVNrSkx3UVZnaEdrOENEa2VmV05aS0hJc2poRkI2?oc=5",
       "source": "Google News",
       "initial_since": "2026-12-05",
-      "last_seen_at": "2026-12-19T14:19:20.597844+00:00",
-      "last_attempt_at": "2026-12-19T05:31:08.657942+00:00",
+      "last_seen_at": "2026-12-19T16:36:10.215670+00:00",
+      "last_attempt_at": "2026-12-19T16:46:15.002418+00:00",
       "url": "https://breakbulk.news/eu-targets-e26-billion-grid-congestion-risk-with-mandatory-infrastructure-investment/",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-19T05:36:11.881529+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:46:19.895267+00:00",
+      "force_retry": false
     },
     "13fb766c7969cffc849194d9516032ca": {
       "queue_id": "13fb766c7969cffc849194d9516032ca",
-      "status": "pending",
+      "status": "retry",
       "first_seen_at": "2026-12-19T05:27:10.055502+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "published_date": "2026-12-10",
       "title": "Anthropic prohibits use of Claude to break encryption - New Age BD",
       "queries": [
@@ -47586,13 +47706,20 @@
       "discovered_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sdzdRbWVPV0tBQVpUMF9iVWNLZ0lfWkpZWlJ3aGRCTG1GR0o1dF9iUm1HdU1kbUNqVS1DSzJVZmlmSkdIZDlKbURxTzdseW5UTjg2NkpwQTdlWGhacW1xV1RVdjNSMkVTMC1LUW1wbVVQRWtMM0lQQjhSTElSZw?oc=5",
       "source": "Google News",
       "initial_since": "2026-12-05",
-      "last_seen_at": "2026-12-19T14:19:20.645080+00:00"
+      "last_seen_at": "2026-12-19T14:19:20.645080+00:00",
+      "last_attempt_at": "2026-12-19T16:45:16.487187+00:00",
+      "url": "https://www.newagebd.net/post/telecom/326196/articlelist/136/todays-paper",
+      "availability_attempts": 1,
+      "error_type": "PublisherAccessError",
+      "http_status": 403,
+      "reason": "publisher_access_blocked",
+      "next_attempt_at": "2026-12-20T16:45:33.345370+00:00"
     },
     "aef5532e9ff19a0c32a75914e5c77d5a": {
       "queue_id": "aef5532e9ff19a0c32a75914e5c77d5a",
-      "status": "retry",
+      "status": "review",
       "first_seen_at": "2026-12-19T05:27:11.955549+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "published_date": "2026-12-18",
       "title": "From cable cuts to Quantum encryption: Why connectivity must become Africa’s next basic utility - CitiNewsroom.com",
       "queries": [
@@ -47603,19 +47730,36 @@
       "source": "Google News",
       "initial_since": "2026-12-05",
       "last_seen_at": "2026-12-19T05:27:11.955549+00:00",
-      "last_attempt_at": "2026-12-19T14:22:20.598744+00:00",
+      "last_attempt_at": "2026-12-19T16:45:33.381435+00:00",
       "url": "https://www.citinewsroom.com/2026/12/from-cable-cuts-to-quantum-encryption-why-connectivity-must-become-africas-next-basic-utility/",
-      "reason": "provider_unavailable",
+      "reason": "candidates_rejected",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-19T14:32:22.960906+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [
+        {
+          "candidate_index": 0,
+          "cable_name": "",
+          "accident_location": "off the coast of West Africa",
+          "occurrence_date": null,
+          "claimed_occurrence_date": "",
+          "evidence_excerpt": "Few events have demonstrated the vulnerability of modern West African commerce quite like the subsea cable disruptions earlier this year. When key undersea lines severed off the coast of West Africa, banks, retailers, and public services across Ghana were brought to a sudden halt, laying bare an uncomfortable truth: in the 21st century, digital pipelines are as vital to national security and trade",
+          "date_evidence_excerpt": "",
+          "outcome": "rejected",
+          "reason": "unnamed_missing_date"
+        }
+      ],
+      "candidate_review_count": 1,
+      "candidate_reviews_truncated": false,
+      "review_at": "2026-12-19T16:45:52.935273+00:00",
+      "force_retry": false
     },
     "14d13eca1b2559f5c7900f7a33c03dce": {
       "queue_id": "14d13eca1b2559f5c7900f7a33c03dce",
-      "status": "pending",
+      "status": "retry",
       "first_seen_at": "2026-12-19T14:19:16.543018+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source": "Google News",
       "published_date": "2026-12-17",
       "keyword": "submarine cable outage",
@@ -47625,13 +47769,20 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkVBNGwxM1o4R2ZHM3MwdHRReXhYanVNazI0Y3hYbU5TazIxUGJMdk5ER1VzYTdPLTlzTGJiMDRZaWR5TFNMNzVqcFRVbnRiSW5sSEFSUjhHWnpROWNJRE90TkkySjcxeGN0aDU5LV9HZzZFVkFlaWFFeFpuc1ZWeV80VGVBV0RYeDZDYkpCb1FGX3JCRS16WGtyUGxSRGN4Y056ZkVB?oc=5",
       "title": "Submarine Fiber Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
-      "last_seen_at": "2026-12-19T14:19:16.543018+00:00"
+      "last_seen_at": "2026-12-19T16:36:09.148256+00:00",
+      "last_attempt_at": "2026-12-19T16:45:58.138854+00:00",
+      "url": "https://www.indexbox.io/store/russia-submarine-fiber-market-analysis-forecast-size-trends-and-insights/",
+      "availability_attempts": 1,
+      "error_type": "PublisherAccessError",
+      "http_status": 403,
+      "reason": "publisher_access_blocked",
+      "next_attempt_at": "2026-12-20T16:46:14.965702+00:00"
     },
     "567a193663bf167251f434484e6483ee": {
       "queue_id": "567a193663bf167251f434484e6483ee",
-      "status": "retry",
+      "status": "done",
       "first_seen_at": "2026-12-19T14:19:17.262117+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source": "Google News",
       "published_date": "2026-12-19",
       "keyword": "submarine cable outage",
@@ -47641,14 +47792,79 @@
       ],
       "discovered_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkZyUnh1MHFzb3YyQ1B5OU4tMXFackhFbFZOZ3ZrVmNoYUoxSDNHQzRqOHZReEpaR3owVFVQekdLOWJpbUU1c2JZWVVyZEFVOG1UMnFDalVfcmw1ODE2QjBad0c5c296bEthQmxSZjF6SzdYV3dlNlZxdW1NWWNubG84TjFsRFkyZE0zY1dZSWpROXM?oc=5",
       "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on - Yahoo Tech",
-      "last_seen_at": "2026-12-19T14:19:17.262117+00:00",
-      "last_attempt_at": "2026-12-19T14:22:23.009565+00:00",
+      "last_seen_at": "2026-12-19T16:36:09.111807+00:00",
+      "last_attempt_at": "2026-12-19T16:45:52.972554+00:00",
       "url": "https://tech.yahoo.com/gaming/articles/dean-hall-submarine-management-game-001102551.html",
-      "reason": "provider_unavailable",
+      "reason": "no_candidates",
       "error_type": "ExtractionUnavailable",
       "http_status": 502,
-      "next_attempt_at": "2026-12-19T14:27:24.123006+00:00",
-      "model_provider": "metaordo"
+      "next_attempt_at": null,
+      "model_provider": "metaordo",
+      "candidate_reviews": [],
+      "candidate_review_count": 0,
+      "candidate_reviews_truncated": false,
+      "completed_at": "2026-12-19T16:45:58.100915+00:00",
+      "force_retry": false
+    },
+    "aa8b82952f0a34ddfdce70782d40e022": {
+      "queue_id": "aa8b82952f0a34ddfdce70782d40e022",
+      "status": "retry",
+      "first_seen_at": "2026-12-19T16:36:10.252322+00:00",
+      "attempts": 1,
+      "source": "Google News",
+      "queries": [
+        "submarine cable break"
+      ],
+      "title": "Anthropic prohibits use of Claude to break encryption - New Age BD",
+      "discovered_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93TkFkVlZGdExVTzJyRk1vM29NVmRvY0hWZHEyRmtXQ2gwOGNmeHpVUnJ5Q3hISHBuZXRadzNhcUt3NEV3dmdFeWFIdGxOTE51R19jd1ozNDYxMkdqVnozQ2lDY0ZPSE0yaXNNTHZDRVlQaDc3VXc?oc=5",
+      "keyword": "submarine cable break",
+      "initial_since": "2026-12-05",
+      "published_date": "2026-12-10",
+      "last_seen_at": "2026-12-19T16:36:10.252322+00:00",
+      "last_attempt_at": "2026-12-19T16:50:16.225204+00:00",
+      "url": "https://www.newagebd.net/post/telecom/326196/articlelist/136/latest",
+      "availability_attempts": 1,
+      "error_type": "PublisherAccessError",
+      "http_status": 403,
+      "reason": "publisher_access_blocked",
+      "next_attempt_at": "2026-12-20T16:50:33.035877+00:00"
+    },
+    "22b28469930a9baccb8393655924e090": {
+      "queue_id": "22b28469930a9baccb8393655924e090",
+      "status": "review",
+      "first_seen_at": "2026-12-19T16:36:12.084431+00:00",
+      "attempts": 1,
+      "source": "Google News",
+      "queries": [
+        "subsea cable disruption"
+      ],
+      "title": "Russia’s shadow fleet, sabotage and cable attacks expose Baltic Sea vulnerabilities - Defence24.com",
+      "discovered_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWVQWWZGMUJYLW4wTzVCeTF4TmRvUUl4Q1RrSGJrdFFlZjlIclFKdnQ0N0J2dDNqa2xCT3h3LUVHbzI3NnU5Z3dqY0JDY2RYNUtFVDFkdURYZVBhZDZpUWJERUtyanU4YkdEa1hmZUZaYlJUQ3U1M1I4SnBWU1dCeEFFZmdMcEhHbm4wYjRqZjA0UGNIQnZkU2RjUnhBeHdHWWNXb1BEWXp5MlVDT2VIRXg3Xy1ndw?oc=5",
+      "keyword": "subsea cable disruption",
+      "initial_since": "2026-12-05",
+      "published_date": "2026-12-06",
+      "last_seen_at": "2026-12-19T16:36:12.084431+00:00",
+      "last_attempt_at": "2026-12-19T16:50:38.148560+00:00",
+      "url": "https://defence24.com/geopolitics/russias-shadow-fleet-sabotage-and-cable-attacks-expose-baltic-sea-vulnerabilities",
+      "candidate_reviews": [
+        {
+          "candidate_index": 0,
+          "cable_name": "",
+          "accident_location": "Baltic Sea",
+          "occurrence_date": null,
+          "claimed_occurrence_date": "",
+          "evidence_excerpt": "Physical damage to pipelines and subsea cables between 2023 and 2025 demonstrated the immense importance of protecting critical infrastructure in the Baltic.",
+          "date_evidence_excerpt": "",
+          "outcome": "rejected",
+          "reason": "unnamed_missing_date"
+        }
+      ],
+      "candidate_review_count": 1,
+      "candidate_reviews_truncated": false,
+      "reason": "candidates_rejected",
+      "review_at": "2026-12-19T16:51:17.722566+00:00",
+      "next_attempt_at": null,
+      "force_retry": false
     }
   },
   "cursors": {
@@ -47661,9 +47877,9 @@
     "google_query:海缆故障": "2026-12-19",
     "google_query:海底电缆故障": "2026-12-19",
     "coverage_since:SubTel Forum": "2026-09-30",
-    "SubTel Forum": "https://subtelforum.com/category/cable-faults-maintenance/page/35/",
+    "SubTel Forum": null,
     "coverage_since:Submarine Networks": "2026-09-30",
-    "Submarine Networks": 129,
+    "Submarine Networks": 141,
     "google_query:site:submarinenetworks.com (fault OR outage OR cut OR repair OR disruption)": "2026-12-19",
     "google_query:site:subtelforum.com (fault OR outage OR cut OR repair OR disruption)": "2026-12-19",
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/north-sea-connect": {},
@@ -47682,30 +47898,22 @@
       "retry_at": 1797776533.0754905,
       "reason": "directory_access_blocked"
     },
-    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/albania-crossing": {
-      "http_status": 202,
-      "retry_at": 1797498982.6652877,
-      "reason": "directory_access_blocked"
-    },
+    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/albania-crossing": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/italy-albania": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/ionian": {},
-    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/ig1": {
-      "http_status": 202,
-      "retry_at": 1797499012.0942917,
-      "reason": "directory_access_blocked"
-    },
+    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/ig1": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/oteglobe-kokkini-bari": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/balalink": {},
-    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/canalink": {
-      "http_status": 202,
-      "retry_at": 1797499043.5395088,
-      "reason": "directory_access_blocked"
-    },
+    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/canalink": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/bt-north-sea": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/tangerine": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/zeus": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/nibble": {},
-    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/scylla": {},
+    "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/scylla": {
+      "http_status": 202,
+      "retry_at": 1797784696.1331177,
+      "reason": "directory_access_blocked"
+    },
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/super-highway-1": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/havhingsten": {},
     "directory_retry:https://www.submarinenetworks.com/en/systems/intra-europe/apollo-east-and-apollo-west": {},
