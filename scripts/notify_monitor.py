@@ -80,7 +80,10 @@ def detail_report(summary, workflow_status, summary_error, run_url):
         explanation = "；来源网站或上游网关暂时不可用" if code in {502, 503, 504} else ""
         add("runtime", (item.get("stage"), url, reason, code),
             f"运行故障：{item.get('source') or item.get('stage')}；{label}" + (f"；HTTP {code}" if code else "") + explanation + f"；{url}")
-    model_keys = [key for key in base.conditions if key.startswith("model_")]
+    # A persisted retry is diagnostic only, even if the circuit opened.
+    health = summary.get("model_health")
+    deferred = runtime == "success" and isinstance(health, dict) and health.get("retry_scheduled")
+    model_keys = [key for key in base.conditions if key.startswith("model_") and not deferred]
     for key in model_keys:
         label = next((line for line in base.body.splitlines() if line.startswith("- ") and ("模型" in line or "SiliconFlow" in line)), key)
         add("model", key, label.removeprefix("- "))

@@ -199,7 +199,10 @@ class CrossSourceRecovery:
             reason = row.get("reason", "")
             if row["status"] not in {"retry", "review"}:
                 continue
-            if reason == "request_timeout":
+            if reason == "request_timeout" or (
+                row.get("error_type") == "ExtractionUnavailable"
+                and reason in {"provider_unavailable", "connection_failed", "rate_limited"}
+            ):
                 # A fetched original still awaits inference. Do not send it
                 # through a second recovery path because of stale source history.
                 continue

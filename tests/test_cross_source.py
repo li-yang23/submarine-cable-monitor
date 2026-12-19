@@ -327,6 +327,8 @@ class CrossSourceTests(unittest.TestCase):
         self.parent["cross_source"] = {"original_failure_reason": "article_fetch_error"}
         self.queue.mark_retry(self.parent,'request_timeout')
         self.assertEqual(self.recovery.eligible(),[])
+        self.queue.mark_retry(self.parent, "provider_unavailable", error_type="ExtractionUnavailable", http_status=502)
+        self.assertEqual(self.recovery.eligible(), [])
 
     def test_dry_run_does_not_change_persisted_queue_store_or_cache(self):
         self.queue.dry_run=True; self.recovery.dry_run=True
@@ -384,6 +386,28 @@ class CrossSourceTests(unittest.TestCase):
         self.assertEqual(row["cross_source"]["reason"], "request_timeout")
         self.assertGreater(datetime.fromisoformat(row["cross_source"]["next_search_at"]), datetime.now(timezone.utc))
         self.assertFalse(ArticleState.from_config(self.config).is_processed(row["url"]))
+
+    def test_gateway_error_reschedules_review_without_losing_its_original_state(self):
+        self.queue.mark_review(self.parent, "cross_source_insufficient_sources")
+        other = self.queue.enqueue(dict(source="Google News", url="https://mb.com.ph/other",
+                                        title="AAG outage Vietnam", published_date="2026-10-03"))
+        self.queue.mark_review(other, "cross_source_insufficient_sources")
+        self.queue.persist()
+        error = ExtractionUnavailable("provider_unavailable", http_status=502, retryable=True)
+        scraper = SimpleNamespace(scrape_articles=lambda **k: [])
+        pipeline = MonitorPipeline(self.config, self.store, self.extractor)
+        with patch("src.pipeline.SCRAPER_CLASSES", {"fixture": lambda c: scraper}), \
+             patch.object(CrossSourceRecovery, "retrieve", return_value=(articles(), "ready")), \
+             patch.object(self.extractor, "review_cross_sources", side_effect=[error, review()]):
+            summary = pipeline.run(["fixture"])
+        self.assertEqual((summary.status, summary.runtime_status, summary.provider_deferrals), ("degraded", "success", 1))
+        self.assertEqual(summary.model_health["reason"], "inference_succeeded")
+        queue = ArticleQueue.from_config(self.config)
+        self.assertEqual(queue.get(other)["status"], "done")
+        row = queue.get(self.parent)
+        self.assertEqual((row["status"], row["reason"]), ("review", "cross_source_insufficient_sources"))
+        self.assertEqual(row["cross_source"]["reason"], "provider_unavailable")
+        self.assertGreater(datetime.fromisoformat(row["cross_source"]["next_search_at"]), datetime.now(timezone.utc))
 
     def test_model_402_during_recovery_pauses_all_further_calls(self):
         other=self.queue.enqueue(dict(source='Google News',url='https://mb.com.ph/other',title='AAG outage Vietnam',published_date='2026-10-03'))

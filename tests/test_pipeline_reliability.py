@@ -441,6 +441,89 @@ class PipelineReliabilityTests(unittest.TestCase):
         self.assertEqual(summary["model_timeouts"], 2)
         self.assertFalse(Path(self.config.article_state_path).exists())
 
+    def test_cli_502_keeps_diagnostic_and_defers_only_the_failed_article(self):
+        from src.main import main
+        from scripts.notify_monitor import build_report
+        from src import notification_policy as policy
+        items = [article(key=str(i)) for i in range(3)]
+        scraper = QueueScraper("first", items, self.trace)
+        extractor = EventExtractor()
+        extractor.api_key = "test-only"
+        extractor.provider = "metaordo"
+        error = requests.HTTPError(response=SimpleNamespace(status_code=502))
+        with patch("sys.argv", ["monitor", "--run", "--sources", "first"]), \
+             patch("src.main.Config.from_yaml", return_value=self.config), \
+             patch("src.pipeline.SCRAPER_CLASSES", {"first": lambda c: scraper}), \
+             patch("src.pipeline.EventExtractor", return_value=extractor), \
+             patch.object(extractor, "_extract_with_llm", side_effect=[error, [], error]):
+            self.assertEqual(main(), 0)
+        summary = json.loads((Path(self.config.audit_dir) / "latest-summary.json").read_text())
+        self.assertEqual((summary["status"], summary["runtime_status"]), ("degraded", "success"))
+        self.assertEqual((summary["errors"], summary["provider_deferrals"], summary["model_timeouts"]), (0, 2, 0))
+        self.assertEqual(summary["counts"]["extract.deferred.provider_unavailable"], 2)
+        self.assertFalse(summary["model_health"]["available"])
+        self.assertFalse(build_report(summary).active)
+        queue = ArticleQueue.from_config(self.config)
+        self.assertEqual([queue.get(a)["status"] for a in items], ["retry", "done", "retry"])
+        self.assertEqual(queue.due(), [])
+        state = {}
+        ledger = policy.reconcile(state, summary, list(queue.items.values()), [], 100)
+        self.assertEqual(policy.plan(ledger, "email", 100), [])
+        self.assertEqual([m["type"] for m in policy.plan(ledger, "email", 100 + policy.WEEK)], ["digest"])
+        with patch("src.storage.article_queue.utcnow", return_value=datetime(2099, 1, 1, tzinfo=timezone.utc)):
+            recovered = self.run_pipeline({"first": []}, self.extractor())
+        self.assertEqual((recovered.articles, recovered.queue["done"]), (2, 3))
+        ledger = policy.reconcile(state, recovered.to_dict(), [], [], 200)
+        self.assertEqual(policy.plan(ledger, "email", 100 + policy.WEEK), [])
+
+    def test_temporary_service_error_does_not_mask_another_failure(self):
+        gateway = ExtractionUnavailable("provider_unavailable", http_status=503, retryable=True)
+        for i, other in enumerate((ExtractionUnavailable("invalid_response", retryable=True),
+                                   ExtractionUnavailable("authentication_failed", http_status=401),
+                                   ExtractionUnavailable("balance_exhausted", http_status=402))):
+            with self.subTest(reason=other.reason):
+                items = [article(key=f"{i}-{j}") for j in range(2)]
+                result = self.run_pipeline({"first": items}, self.extractor(side_effect=[gateway, other]))
+                self.assertEqual((result.runtime_status, result.errors, result.provider_deferrals), ("degraded", 1, 1))
+                self.assertEqual(result.model_health["reason"], other.reason)
+
+    def test_audit_error_before_gateway_error_still_fails_runtime(self):
+        def broken(item):
+            emit("fetch", "failed", source="first", reason="fetch_bug", error_type="AttributeError")
+            raise ExtractionUnavailable("provider_unavailable", http_status=502, retryable=True)
+        result = self.run_pipeline({"first": [article()]}, self.extractor(side_effect=broken))
+        self.assertEqual((result.provider_deferrals, result.runtime_status), (1, "degraded"))
+
+    def test_unsaved_model_failures_are_not_quiet(self):
+        gateway = ExtractionUnavailable("provider_unavailable", http_status=503, retryable=True)
+        for dry_run in (True, False):
+            with self.subTest(dry_run=dry_run):
+                if not dry_run:
+                    self.config.article_queue_path = ""
+                result = self.run_pipeline({"first": [article()]}, self.extractor(side_effect=gateway), dry_run=dry_run)
+                self.assertEqual((result.runtime_status, result.provider_deferrals), ("degraded", 0))
+
+    def test_gateway_retry_write_error_keeps_last_checkpoint_and_fails_runtime(self):
+        original = ArticleQueue.persist
+        def fail_retry_save(queue):
+            if queue.counts()["retry"]:
+                raise OSError("disk full")
+            original(queue)
+        gateway = ExtractionUnavailable("provider_unavailable", http_status=502, retryable=True)
+        with patch.object(ArticleQueue, "persist", fail_retry_save), self.assertRaises(OSError):
+            self.run_pipeline({"first": [article()]}, self.extractor(side_effect=gateway))
+        summary = json.loads((Path(self.config.audit_dir) / "latest-summary.json").read_text())
+        self.assertEqual((summary["runtime_status"], summary["provider_deferrals"]), ("failed", 0))
+        self.assertEqual(ArticleQueue.from_config(self.config).get(article())["status"], "pending")
+
+    def test_temporary_connection_failure_and_rate_limit_require_no_user_action(self):
+        errors = [ExtractionUnavailable("connection_failed", retryable=True),
+                  ExtractionUnavailable("rate_limited", http_status=429, retryable=True)]
+        items = [article(key=str(i)) for i in range(3)]
+        result = self.run_pipeline({"first": items}, self.extractor(side_effect=errors))
+        self.assertEqual((result.runtime_status, result.provider_deferrals), ("success", 2))
+        self.assertEqual((result.queue["retry"], result.queue["pending"]), (2, 1))
+
     def test_retry_auth_failure_keeps_real_problem_visible(self):
         errors = [ExtractionUnavailable("request_timeout", provider="metaordo"),
                   ExtractionUnavailable("authentication_failed", provider="metaordo", http_status=401)]
@@ -499,6 +582,11 @@ class PipelineReliabilityTests(unittest.TestCase):
         self.assertEqual(summary.queue["retry"], 3)
         self.assertEqual(summary.queue["pending"], 3)
         self.assertEqual(summary.model_health["available"], False)
+        self.assertEqual((summary.status, summary.runtime_status), ("degraded", "success"))
+        self.assertEqual((summary.provider_deferrals, summary.errors), (3, 0))
+        audit = json.loads((Path(summary.audit_path) / "summary.json").read_text())
+        self.assertEqual(audit["counts"]["model_health.deferred.circuit_open"], 1)
+        self.assertEqual(audit["failure_details"], [])
 
     def test_dry_run_never_acknowledges_or_writes_queued_work(self):
         item = article()

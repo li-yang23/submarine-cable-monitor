@@ -37,6 +37,7 @@ class PipelineSummary:
     warnings: int = 0
     model_timeouts: int = 0
     timeout_retries: int = 0
+    provider_deferrals: int = 0
     status: str = "success"
     runtime_status: str = "success"
     review_status: str = "clear"
@@ -267,16 +268,13 @@ class MonitorPipeline:
                                 timed_out[row["queue_id"]] = article
                             self._record_timeout(summary, audit, row, exc, row["next_attempt_at"], "llm")
                             continue
-                        summary.errors += 1
                         consecutive_model_failures += 1
-                        audit.emit("extract", "failed", **fields, reason=exc.reason, provider=exc.provider, http_status=exc.http_status)
-                        summary.model_health.update(status="unavailable", available=False, reason=exc.reason,
-                                                    provider=exc.provider, http_status=exc.http_status, low_balance=False)
+                        outcome = self._record_model_error(summary, audit, queue, row, exc, "llm")
                         if exc.reason == "balance_exhausted":
                             summary.model_health.update(queue.model_pause)
                         if exc.reason in {"balance_exhausted", "authentication_failed", "missing_api_key", "rate_limited"} or consecutive_model_failures >= 3:
                             model_available = False
-                            audit.emit("model_health", "failed", reason="circuit_open", provider=exc.provider, http_status=exc.http_status)
+                            audit.emit("model_health", outcome, reason="circuit_open", provider=exc.provider, http_status=exc.http_status)
                     except OSError:
                         # Store/queue disk failures are fatal: leave the durable URL
                         # unacknowledged and prevent later writes of partial state.
@@ -313,6 +311,7 @@ class MonitorPipeline:
                     try:
                         result = recovery.process(row)
                         if result.get("model_succeeded"):
+                            consecutive_model_failures = 0
                             summary.articles += int(not retrying)
                             summary.model_health = {"status": "available", "available": True, "low_balance": False,
                                 "reason": "inference_succeeded", "provider": getattr(self.extractor, "provider", "unknown")}
@@ -323,33 +322,36 @@ class MonitorPipeline:
                         summary.merged += result.get("merged", 0)
                     except ExtractionUnavailable as exc:
                         summary.articles += int(not retrying)
-                        if exc.reason == "request_timeout":
+                        if exc.reason == "request_timeout" or self._temporary_provider_error(exc):
                             # Preserve the original review/fetch state, including
                             # any verified candidates. Only reschedule the review.
                             retry_at = (datetime.now(timezone.utc) + timedelta(minutes=5)).isoformat()
-                            row.setdefault("cross_source", {}).update(reason=exc.reason, next_search_at=retry_at)
+                            row.setdefault("cross_source", {}).update(reason=exc.reason, next_search_at=retry_at,
+                                                                    http_status=exc.http_status, provider=exc.provider)
                             queue.persist()
-                            self._record_timeout(summary, audit, row, exc, retry_at, "cross_source")
-                            if not retrying:
-                                reviews.append((row, True))
+                            if exc.reason == "request_timeout":
+                                self._record_timeout(summary, audit, row, exc, retry_at, "cross_source")
+                                if not retrying:
+                                    reviews.append((row, True))
+                                continue
+                            consecutive_model_failures += 1
+                            outcome = self._record_model_error(summary, audit, queue, row, exc, "cross_source")
+                            if exc.reason == "rate_limited" or consecutive_model_failures >= 3:
+                                audit.emit("model_health", outcome, reason="circuit_open", provider=exc.provider, http_status=exc.http_status)
+                                break
                             continue
-                        summary.errors += 1
-                        queue.mark_retry(row, exc.reason, http_status=exc.http_status,
+                        queue.mark_retry(row, exc.reason, error_type=type(exc).__name__, http_status=exc.http_status,
                                          delay_seconds=0 if exc.reason == "balance_exhausted" else None)
                         row["model_provider"] = exc.provider
                         if exc.reason == "balance_exhausted":
                             queue.pause_for_balance(exc.provider)
-                        queue.persist()
-                        audit.emit("extract", "failed", **article_fields(row), reason=exc.reason,
-                                   provider=exc.provider, http_status=exc.http_status, method="cross_source")
-                        summary.model_health.update(status="unavailable", available=False, reason=exc.reason,
-                                                    provider=exc.provider, http_status=exc.http_status, low_balance=False)
-                        if exc.reason == "balance_exhausted":
-                            summary.model_health.update(queue.model_pause)
                         row["cross_source"]["reason"] = exc.reason
                         row["cross_source"]["next_search_at"] = (queue.model_pause["retry_at"] if exc.reason == "balance_exhausted"
                             else (datetime.now(timezone.utc) + timedelta(minutes=5)).isoformat())
                         queue.persist()
+                        self._record_model_error(summary, audit, queue, row, exc, "cross_source")
+                        if exc.reason == "balance_exhausted":
+                            summary.model_health.update(queue.model_pause)
                         # Other model failures still stop recovery for this run.
                         break
         except Exception as exc:
@@ -377,14 +379,47 @@ class MonitorPipeline:
                     elif queue_before.get(key, (None,))[0] in outstanding:
                         summary.queue_changes["closed_unresolved" if row["status"] == "unresolved" else "resolved"].append(item)
                 summary.review_status = "needs_review" if summary.queue.get("review") else "unresolved_archived" if summary.queue.get("unresolved") else "clear"
+            # Actions checks runtime durability separately from upstream health.
+            unavailable = summary.model_health.get("available") is False and not summary.model_health.get("retry_scheduled")
             summary.runtime_status = ("failed" if summary.status == "failed" or summary.errors and not summary.articles
-                                      else "degraded" if summary.errors or audit.runtime_failures or summary.model_health.get("available") is False
+                                      else "degraded" if summary.errors or audit.runtime_failures or unavailable
                                       else "success")
             summary.status = summary.runtime_status
+            if summary.provider_deferrals and summary.runtime_status == "success":
+                summary.status = "degraded"
             audit.emit("run", "completed", status=summary.status, errors=summary.errors, warnings=summary.warnings)
             audit.finish(summary.to_dict())
             self.logger.info("Audit run %s: %s (%s)", audit.run_id, summary.status, audit.path)
         return summary
+
+    @staticmethod
+    def _temporary_provider_error(exc):
+        return exc.retryable and (
+            (exc.reason == "provider_unavailable" and 500 <= (exc.http_status or 0) < 600)
+            or (exc.reason == "rate_limited" and exc.http_status == 429)
+            or (exc.reason == "connection_failed" and exc.http_status is None)
+        )
+
+    @classmethod
+    def _record_model_error(cls, summary, audit, queue, row, exc, method):
+        # Called only after persist() succeeds. A dry run or in-memory queue
+        # cannot guarantee a retry on the next scheduled run.
+        if method == "cross_source":
+            retry_at = row["cross_source"].get("next_search_at")
+        else:
+            retry_at = row.get("next_attempt_at") if row["status"] == "retry" else None
+        if cls._temporary_provider_error(exc) and retry_at and queue.path and not queue.dry_run:
+            summary.provider_deferrals += 1
+            outcome = "deferred"
+        else:
+            summary.errors += 1
+            outcome = "failed"
+        summary.model_health.update(status="unavailable", available=False, reason=exc.reason,
+                                    retry_scheduled=outcome == "deferred", provider=exc.provider,
+                                    http_status=exc.http_status, low_balance=False)
+        audit.emit("extract", outcome, **article_fields(row), reason=exc.reason, provider=exc.provider,
+                   http_status=exc.http_status, method=method, retry_at=retry_at)
+        return outcome
 
     @staticmethod
     def _record_timeout(summary, audit, row, exc, retry_at, method):
