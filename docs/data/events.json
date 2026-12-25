@@ -1,6 +1,59 @@
 [
   {
     "TrustWorthy": "rule_verified",
+    "accident_location": "Section C off eastern Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Taiwan's international connectivity on the EAC1 route linking Taiwan with Japan, South Korea, Hong Kong, and mainland China",
+    "cable_name": "East Asia Crossing 1 (EAC1)",
+    "created_at": "2026-12-25T18:53:30+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORE84Tko0THAtY09UNFNXSEd0c3Nnb0FmMDR6TDJaeW5PN2ZndFVXTHdhNEI1d0QwY3pkU2NEX1hpMWJySFVRT2txY2RGVTdESzN0SnZZSmtnRS0yYnNSTFpiN0VHUWlBUTZfU1RtbDJ2dXRUTnZQcEJzSzQ0M0NTTGg2T1BTckdLWXJhMTV6YkJwT1ZfQ2FqWWVUWXc?oc=5",
+    "event_uid": "evt_c9b48999457ffafed10c",
+    "evidence_urls": [
+      "https://circleid.com/posts/why-taiwan-needs-more-than-subsidies-to-speed-up-subsea-cable-repairs"
+    ],
+    "normalized_cable_id": "EAST ASIA CROSSING 1 (EAC1)",
+    "occurrence_date": null,
+    "original_text": "On December 9, Taiwan’s Ministry of Digital Affairs (MODA) recorded the repair of damaged fibers on East Asia Crossing 1 (EAC1) , an international submarine cable linking Taiwan with Japan, South Korea, Hong Kong and mainland China. Taiwan’s Maritime Port Bureau separately reported that emergency work on EAC1’s Section C off eastern Taiwan finished on December 8. The fault dated to late August. It was a partial fiber failure, and the official notices did not attribute it to sabotage.",
+    "original_text_zh": "12月9日，台湾数字发展部（MODA）记录了对东亚横贯电缆1号（EAC1）受损光纤的修复情况；这条国际海底电缆连接台湾与日本、韩国、香港和中国大陆。台湾航港局另行报告称，EAC1位于台湾以东外海的C段应急工作已于12月8日完成。故障可追溯到8月下旬。这是一次部分光纤故障，官方通知未将其归因于蓄意破坏。",
+    "published_date": "2026-12-25",
+    "raw_data": {
+      "article": {
+        "content": "Welcome: Login | Sign Up | About CircleID Follow: | | WARNING: JavaScript is either disabled or not supported by your browser. You may encounter problems using various features on CircleID. Home Topics Access Providers Artificial Intelligence Blockchain Brand Protection Broadband Censorship Cloud Computing Cyberattack Cybercrime Cybersecurity Data Center DDoS Attack DNS DNS Security Domain Management Domain Names Email Enum Gaming ICANN Internet Governance Internet of Things Internet Protocol IPv4 Markets IPTV IPv6 Transition Law Malware Mobile Internet Multilinguism Net Neutrality Networks New TLDs P2P Policy & Regulation Privacy Regional Registries Registry Services Satellite Internet Spam Telecom Threat Intelligence UDRP VoIP VPN Web White Space Whois Wireless Display Options: List by Popularity Chart by Popularity Blogs Latest Recently Discussed Most Discussed Most Viewed News Latest Recently Discussed Most Discussed Most Viewed Community Recently Featured Most Featured Most Active Most Read Recent Members Top 100 Leaderboard Alphabetical View Random View Recent Comments Industry Latest Posts Most Viewed Leaderboard CircleID Members: CSC Brand Registry Group DigiCert DNIB.com Hello Registry i2Coalition Godaddy Registry Internet Commerce Association IPv4.Global Radix Registry Threat Intelligence Platform (TIP) Verisign WhoisXML API Home / Blogs Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs By Charles Mok Research Scholar at the Global Digital Policy Incubator in Stanford University December 25, 2026 Views: 834 Add Comment On December 9, Taiwan’s Ministry of Digital Affairs (MODA) recorded the repair of damaged fibers on East Asia Crossing 1 (EAC1) , an international submarine cable linking Taiwan with Japan, South Korea, Hong Kong and mainland China. Taiwan’s Maritime Port Bureau separately reported that emergency work on EAC1’s Section C off eastern Taiwan finished on December 8. The fault dated to late August. It was a partial fiber failure, and the official notices did not attribute it to sabotage. Public record does not break down the reason for the three-plus months between fault and repair. While rerouting of traffic with other working cables keeps traffic moving for Taiwan, during the long wait for repair, the network has less room to absorb the another fault if it happens. For the outlying islands of Taiwan, such as Matsu and Penghu, where alternatives are fewer, the consequences can be more immediate. When both Taiwan—Matsu cables failed in February 2023, backup links including microwave kept some services running, but normal connectivity took roughly 50 days to return. (This article from Taiwan media The Reporter in early 2025 is a good reference of Taiwan’s situation.) Taiwan Has Made Repairs Easier to Fund, Not More Ships to Dispatch Taiwan’s policy response has been to strengthen backup links and give operators a financial reason to finish repairs sooner. In August 2026, MODA published its historical benchmarks : 37 days to repair international cables and 108 days for domestic cables , on average, from August 2022 through December 2025. Its resilience subsidy offers tiered support for faster repairs. MODA reported only one approved case in 2025, under a category that combines cable warning and repair measures, but without details. It is fair to say that up to now the uptake of the government support has been far from spectacular. A reward for finishing faster may be useful where operators can actually find ways to expedite a repair. But it does not help when, as in most cases, immediate help isn’t available anyway. Such reward does not help reserve a berth from a repair fleet, or guarantee any priority in a regional queue. The push for a dedicated Taiwan-based fleet, meanwhile, has yet to produce a publicly documented commitment from any domestic telecom operator. A 2025 ministry briefing to the Legislative Yuan said there was no plan for a dedicated vessel and cited an industry estimate of roughly NT$4 billion to acquire one, plus NT$600—800 million a year to maintain it. Those figures help explain why the government chose to implement an incentive tied to individual repairs rather than a long-term fleet commitment. Chunghwa’s Commercial Logic Leaves a National Gap Chunghwa Telecom, Taiwan’s quasi-state-owned incumbent telecom carrier, is central to Taiwan’s repair arrangements. It draws on two international maintenance pools : the Yokohama Zone and the Southeast Asia and Indian Ocean Cable Maintenance Agreement (SEAIOCMA). The ministry told legislators in November 2025 that the two arrangements gave Chunghwa access to six vessels registered in Japan, South Korea, Singapore and Indonesia—but only on a sharing basis, rather than being exclusively on standby for Taiwan. The system did work when Chunghwa called on SEAIOCMA for two Taiwan—Matsu No. 2 repairs completed in February 2026, even though rough seas forced the repair ship to temporarily take shelter in Keelung. Chunghwa’s chairman, Chien Chih-cheng, has publicly questioned whether building an in-house repair fleet would make economic sense. That is a defensible commercial judgment. A dedicated ship and specialist crew are expensive, especially when idle, and sharing regional capacity spreads the cost. But such arrangement also increases the risks when incidents happen across the region leading to competition for repair resources when they are needed. Taiwan’s problem is letting one operator’s investment calculus set the ceiling for national preparedness. Chunghwa can reasonably prefer shared ships, new cables, microwave links and satellite backup. The government has to ask a few different questions. What happens if several cables fail at once and operators elsewhere need the same ships? When will such scenario become a national and economic security issue? Buy Guaranteed Readiness and Train the Crew Fortunately, Taiwan has more options now than it did after the 2023 Matsu outage. ATE Energy’s cable-laying vessel Oceanus 1 arrived in Kaohsiung in September 2026. Dong Fang Offshore, which won Chunghwa’s NT$2.58 billion Taiwan—Penghu—Kinmen—Matsu No. 4 construction contract, reported that three support vessels under construction were designed with cable-repair capability and that it was developing a maintenance base at Taichung Port. While these are meaningful industrial investments, they do not mean that a Taiwan-based team can be mobilized for deep-water telecommunications repairs. Leveraging vessels for offshore wind cable-laying vessel may be a starting point, but hardly self-sufficient for subsea telecommunications cable repair requirements. Before a solution for a domestic repair fleet can be found, two shorter-term options exist for Taiwan. First, it needs to research, explore, and negotiate the possibility of the procurement of a guaranteed readiness for cable repair, by competitively contracting for locally based vessels and qualified crew to mobilize within an agreed short window, with scheduled drills and compatible spare parts such as cables, joints and repeaters on hand in Taiwan. With the private investment into energy cable deployment, this option may be feasible relatively shortly for most near-shore communications cable repairs. The other medium term option will require closer partnership with regional allies such as Japan and the Philippines, and their regional carrier operators to support training, joint exercises and access to more vessels. Pre-arranged permits, port access and coast guard coordination would facilitate a standby contract for rapid deployment. However, there is one aspect of any local or regional preparedness program that cannot be overlooked or underestimated—the need for a sustained program to train qualified optical jointing crews, and attracting new blood into the profession, very likely in coordination with regional partners. Taiwan’s authorities should also study and publish three separate measures to better understand the issue of cable repair delays: how long it takes to mobilize after a fault, how long the vessel takes to reach the site, and how long the repair takes once it arrives. A single aggregate number average does not help policymakers and researchers find the real bottleneck, and whether resources should be better spent on standby time, guaranteed contracts, spare parts or more regional alliances. With the EAC1 back, it is high time for Taiwan to take stock of its repair support strategy and determine where to take the next step. By Charles Mok , Research Scholar at the Global Digital Policy Incubator in Stanford University Filed Under Access Providers Broadband Telecom Comments COMMENT PREVIEW Notify me of follow-up comments We encourage you to post comments and engage in discussions that advance this post through relevant opinion, anecdotes, links and data. If you see a comment that you believe is irrelevant or inappropriate, you can report it using the link at the end of each comment. Views expressed in the comments do not represent those of CircleID. For more information on our comment policy, see Codes of Conduct. CircleID Newsletter The Weekly Wrap More and more professionals are choosing to publish critical posts on CircleID from all corners of the Internet industry. If you find it hard to keep up daily, consider subscribing to our weekly digest. We will provide you a convenient summary report once a week sent directly to your inbox. It's a quick and easy read. Related Starlink Says Latest Satellite Launch Will Add Up to 24 Tbps of Network Capacity CircleID Reporter Dec 22, 2026 12:39 PM MST Views: 2,323 The Wisdom of “Don’t Fix It” in an Age of Continuous Change: Governing Critical Internet Infrastructure Kenny Huang Dec 14, 2026 7:24 AM MST Views: 2,129 Another Broken 5G Business Model Doug Dawson Dec 03, 2026 9:51 AM MST Views: 2,031 Africa’s Digital Sovereignty: When Experts Follow Headlines Instead of Research Abubakari Saddiq Adams Dec 02, 2026 1:11 PM MST Views: 4,708 ITU Sets Four-Year Priorities for Network Resilience, Connectivity and AI Standards CircleID Reporter Nov 28, 2026 10:30 AM MST Views: 4,606 Japan Weighs ISP Blocking of Websites Publishing Stolen Personal Data CircleID Reporter Nov 20, 2026 5:20 PM MST Views: 4,828 DNS and IP Blocking: Technical Limitations and Regulatory Challenges Thomas Rickert Nov 19, 2026 11:11 AM MST Views: 3,100 GTA VI Launch Pushes Internet Traffic to Record Highs Across Global Networks CircleID Reporter Nov 19, 2026 8:42 AM MST Views: 4,724 FAA Nationwide Ground Stop Raises Concerns Over Aging Telecommunications Infrastructure CircleID Reporter Nov 14, 2026 6:37 AM MST Views: 4,330 ITU Meeting in Doha to Consider Proposals Affecting Global Internet Governance CircleID Reporter Nov 08, 2026 9:12 AM MST Views: 9,755 More Topics Cybersecurity Sponsored by Verisign DNS Security Sponsored by WhoisXML API New TLDs Sponsored by Radix Brand Protection Sponsored by CSC DNS Sponsored by DNIB.com IPv4 Markets Sponsored by IPv4.Global Domain Names Sponsored by Verisign View All Topics A World-Renowned Source for Internet Developments. Serving Since 2002. FOLLOW CIRCLEID: About | Contact Us SECTIONS: Home | Topics | Featured Blogs | News Briefs | Industry Updates | Community TERMS OF USE: Codes of Conduct | Privacy Policy | Terms of Use Copyright © 2002-2026 CircleID. All rights reserved unless where otherwise noted. Local Time: Friday, December 25, 2026 11:53 AM MST – Page Load: 0.1879 Sec.",
+        "discovered_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORE84Tko0THAtY09UNFNXSEd0c3Nnb0FmMDR6TDJaeW5PN2ZndFVXTHdhNEI1d0QwY3pkU2NEX1hpMWJySFVRT2txY2RGVTdESzN0SnZZSmtnRS0yYnNSTFpiN0VHUWlBUTZfU1RtbDJ2dXRUTnZQcEJzSzQ0M0NTTGg2T1BTckdLWXJhMTV6YkJwT1ZfQ2FqWWVUWXc?oc=5",
+        "keyword": "submarine cable fault",
+        "published_date": "2026-12-25",
+        "queue_id": "35606972e8898a99337f0aa40c0fcf14",
+        "source": "Google News",
+        "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
+        "url": "https://circleid.com/posts/why-taiwan-needs-more-than-subsidies-to-speed-up-subsea-cable-repairs"
+      },
+      "extracted": {
+        "accident_location": "Section C off eastern Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Taiwan's international connectivity on the EAC1 route linking Taiwan with Japan, South Korea, Hong Kong, and mainland China",
+        "cable_name": "East Asia Crossing 1 (EAC1)",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "On December 9, Taiwan’s Ministry of Digital Affairs (MODA) recorded the repair of damaged fibers on East Asia Crossing 1 (EAC1) , an international submarine cable linking Taiwan with Japan, South Korea, Hong Kong and mainland China. Taiwan’s Maritime Port Bureau separately reported that emergency work on EAC1’s Section C off eastern Taiwan finished on December 8. The fault dated to late August. It was a partial fiber failure, and the official notices did not attribute it to sabotage.",
+        "original_text_zh": "12月9日，台湾数字发展部（MODA）记录了对东亚横贯电缆1号（EAC1）受损光纤的修复情况；这条国际海底电缆连接台湾与日本、韩国、香港和中国大陆。台湾航港局另行报告称，EAC1位于台湾以东外海的C段应急工作已于12月8日完成。故障可追溯到8月下旬。这是一次部分光纤故障，官方通知未将其归因于蓄意破坏。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "East Asia Crossing 1 (EAC1)",
+    "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
+    "updated_at": "2026-12-25T18:53:30+00:00",
+    "url": "https://circleid.com/posts/why-taiwan-needs-more-than-subsidies-to-speed-up-subsea-cable-repairs",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
     "accident_location": "",
     "accident_type": "Limit",
     "affected_area": "countrywide",
@@ -103,6 +156,112 @@
     "title": "Busting the shark myth, securing the seabed: Pakistan's undersea cables need protection",
     "updated_at": "2026-12-24T19:03:48+00:00",
     "url": "https://tribune.com.pk/article/98237/busting-the-shark-myth-securing-the-seabed-pakistans-undersea-cables-need-protection",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Between Finland and Estonia",
+    "accident_type": "Cut",
+    "affected_area": "Finland and Estonia",
+    "cable_name": "Estlink 2",
+    "created_at": "2026-12-25T18:54:14+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+    "event_uid": "evt_d6e8faa428a0ff7280f4",
+    "evidence_urls": [
+      "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage"
+    ],
+    "normalized_cable_id": "ESTLINK 2",
+    "occurrence_date": null,
+    "original_text": "In December 2024, Finnish national electricity grid operator Fingrid reported damage to the Estlink 2 undersea power cable, which connected Finland and Estonia.",
+    "original_text_zh": "2024年12月，芬兰国家电网运营商Fingrid报告称，连接芬兰和爱沙尼亚的Estlink 2海底电力电缆受损。",
+    "published_date": "2026-12-24",
+    "raw_data": {
+      "article": {
+        "content": "Finland Prevents Fresh Baltic Sea Cable Damage Finland Prevents Fresh Baltic Sea Cable Damage 24 December, 21:12 Finland has prevented possible damage to an undersea cable in the Baltic Sea, allegedly planned by a vessel from Russia’s “shadow fleet”. The incident nearly occurred this month, European Pravda reports, citing Foreign Policy. A sailor warned Finnish authorities that a “shadow” tanker planned to drag its anchor across cables in the Gulf of Finland. The news caused serious concern after a lull of almost a year in such incidents in the region. The tanker was just leaving a Russian port. Finland contacted its allies, and the vessel was placed under surveillance as soon as it entered the Baltic Sea. The tanker’s crew knew they were being watched. Monitoring continued as the vessel passed through the Danish straits and the North Sea. Only when the tanker entered the Atlantic Ocean were Finnish authorities satisfied that the immediate threat had passed. In December 2024, Finnish national electricity grid operator Fingrid reported damage to the Estlink 2 undersea power cable, which connected Finland and Estonia. In November of the same year, the C-Lion1 undersea telecommunications cable between Finland and Germany was damaged. Source LB.ua EN Share the story Incidents Incidents in Ukraine Crime Road accidents Incidents worldwide 25 homes burned down because of a rowdy party thrown by young men in the US; Ukrainians or Russians are reportedly among those accused UNN 2 hours ago Operation Fortress: Court Remands Suspect Accused of Passing Bribe to Reconstruction Official LB.ua EN 3 minutes ago Reuters: 19 Killed in Nigeria Crush After False Reports of Christmas Rice Giveaway LB.ua EN 33 minutes ago Suspected Missile Debris Found in Romanian Cemetery LB.ua EN 2 hours ago Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire LB.ua EN 2 hours ago Woman Killed After Man Detonates Grenade During Gathering in Odesa Region LB.ua EN 3 hours ago Kyiv Border Guard Suspected of Organising $52,000 Draft Evasion Scheme LB.ua EN 5 hours ago Lightning strikes near football pitch during tournament in South Africa — six people killed UNN 6 hours ago Kyiv Suspect Detained Over Registration of 66 Starlink Terminals for Russians LB.ua EN 8 hours ago",
+        "discovered_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+        "keyword": "undersea cable damage",
+        "published_date": "2026-12-24",
+        "queue_id": "3ee8b9078c8a8dc6441e8d658c6d6260",
+        "source": "Google News",
+        "title": "Finland Prevents Fresh Baltic Sea Cable Damage",
+        "url": "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage"
+      },
+      "extracted": {
+        "accident_location": "Between Finland and Estonia",
+        "accident_type": "Cut",
+        "affected_area": "Finland and Estonia",
+        "cable_name": "Estlink 2",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "In December 2024, Finnish national electricity grid operator Fingrid reported damage to the Estlink 2 undersea power cable, which connected Finland and Estonia.",
+        "original_text_zh": "2024年12月，芬兰国家电网运营商Fingrid报告称，连接芬兰和爱沙尼亚的Estlink 2海底电力电缆受损。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "Estlink 2",
+    "title": "Finland Prevents Fresh Baltic Sea Cable Damage",
+    "updated_at": "2026-12-25T18:54:14+00:00",
+    "url": "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Between Finland and Germany",
+    "accident_type": "Cut",
+    "affected_area": "Finland and Germany",
+    "cable_name": "C-Lion1",
+    "created_at": "2026-12-25T18:54:14+00:00",
+    "discovered_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+    "event_uid": "evt_f33a2c3f7d7220307bd1",
+    "evidence_urls": [
+      "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage"
+    ],
+    "normalized_cable_id": "C-LION1",
+    "occurrence_date": null,
+    "original_text": "In November of the same year, the C-Lion1 undersea telecommunications cable between Finland and Germany was damaged.",
+    "original_text_zh": "同年11月，芬兰和德国之间的C-Lion1海底通信电缆受损。",
+    "published_date": "2026-12-24",
+    "raw_data": {
+      "article": {
+        "content": "Finland Prevents Fresh Baltic Sea Cable Damage Finland Prevents Fresh Baltic Sea Cable Damage 24 December, 21:12 Finland has prevented possible damage to an undersea cable in the Baltic Sea, allegedly planned by a vessel from Russia’s “shadow fleet”. The incident nearly occurred this month, European Pravda reports, citing Foreign Policy. A sailor warned Finnish authorities that a “shadow” tanker planned to drag its anchor across cables in the Gulf of Finland. The news caused serious concern after a lull of almost a year in such incidents in the region. The tanker was just leaving a Russian port. Finland contacted its allies, and the vessel was placed under surveillance as soon as it entered the Baltic Sea. The tanker’s crew knew they were being watched. Monitoring continued as the vessel passed through the Danish straits and the North Sea. Only when the tanker entered the Atlantic Ocean were Finnish authorities satisfied that the immediate threat had passed. In December 2024, Finnish national electricity grid operator Fingrid reported damage to the Estlink 2 undersea power cable, which connected Finland and Estonia. In November of the same year, the C-Lion1 undersea telecommunications cable between Finland and Germany was damaged. Source LB.ua EN Share the story Incidents Incidents in Ukraine Crime Road accidents Incidents worldwide 25 homes burned down because of a rowdy party thrown by young men in the US; Ukrainians or Russians are reportedly among those accused UNN 2 hours ago Operation Fortress: Court Remands Suspect Accused of Passing Bribe to Reconstruction Official LB.ua EN 3 minutes ago Reuters: 19 Killed in Nigeria Crush After False Reports of Christmas Rice Giveaway LB.ua EN 33 minutes ago Suspected Missile Debris Found in Romanian Cemetery LB.ua EN 2 hours ago Russian Drone Attacks Man on Moped in Kherson Region During Ceasefire LB.ua EN 2 hours ago Woman Killed After Man Detonates Grenade During Gathering in Odesa Region LB.ua EN 3 hours ago Kyiv Border Guard Suspected of Organising $52,000 Draft Evasion Scheme LB.ua EN 5 hours ago Lightning strikes near football pitch during tournament in South Africa — six people killed UNN 6 hours ago Kyiv Suspect Detained Over Registration of 66 Starlink Terminals for Russians LB.ua EN 8 hours ago",
+        "discovered_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+        "keyword": "undersea cable damage",
+        "published_date": "2026-12-24",
+        "queue_id": "3ee8b9078c8a8dc6441e8d658c6d6260",
+        "source": "Google News",
+        "title": "Finland Prevents Fresh Baltic Sea Cable Damage",
+        "url": "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage"
+      },
+      "extracted": {
+        "accident_location": "Between Finland and Germany",
+        "accident_type": "Cut",
+        "affected_area": "Finland and Germany",
+        "cable_name": "C-Lion1",
+        "occurrence_date": null,
+        "occurrence_date_evidence": "",
+        "original_text": "In November of the same year, the C-Lion1 undersea telecommunications cable between Finland and Germany was damaged.",
+        "original_text_zh": "同年11月，芬兰和德国之间的C-Lion1海底通信电缆受损。",
+        "reason": null,
+        "repair_date": null
+      }
+    },
+    "reason": "",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "C-Lion1",
+    "title": "Finland Prevents Fresh Baltic Sea Cable Damage",
+    "updated_at": "2026-12-25T18:54:14+00:00",
+    "url": "https://my.ua/en/news/cluster/2026-12-24-finland-prevents-fresh-baltic-sea-cable-damage",
     "verification_status": "rule_verified"
   },
   {
