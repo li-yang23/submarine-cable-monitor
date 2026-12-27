@@ -29381,6 +29381,430 @@
     "verification_status": "rule_verified"
   },
   {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "APCN",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_c8286100e29e448da331",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "APCN",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "APCN",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "APCN",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "APCN-2",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_8d1fa1fa2fb2ab7dd03f",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "APCN-2",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "APCN-2",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "APCN-2",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "C2C",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_f52f7ec0b57437f2cf55",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "C2C",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "C2C",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "C2C",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "China-US CN",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_d557b9262302508f6fd7",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "CHINA-US CN",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "China-US CN",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "China-US CN",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "EAC",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_d38116499daab61d5b1e",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "EAC",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "EAC",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "EAC",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "FLAG FEA",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_6ce8923d618340c44eb4",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "FLAG FEA",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "FLAG FEA",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FLAG FEA",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "FNAL/RNAL",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_ccef586c07c6041b6429",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "FNAL/RNAL",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "FNAL/RNAL",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "FNAL/RNAL",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Taiwan",
+    "accident_type": "Cut",
+    "affected_area": "Asia",
+    "cable_name": "SMW3",
+    "created_at": "2026-12-27T06:02:25+00:00",
+    "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "event_uid": "evt_f6bcb6edc70120a36ce7",
+    "evidence_urls": [
+      "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+    ],
+    "normalized_cable_id": "SEA-ME-WE 3",
+    "occurrence_date": "2006-12-26",
+    "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+    "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+    "published_date": "2011-03-19",
+    "raw_data": {
+      "article": {
+        "content": "× Select your language English (UK) 简体中文(中国) Search Submarine Cables Cut after Taiwan Earthquake in Dec 2006 Details By Winston Qiu Winston Qiu Category: News 19 March 2011 On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries. Financial transactions, particularly in the foreign exchange market were seriously affected as well. The 2006 Taiwan Earthquak renderred significant impacts on submarine networks. Submarine Cables and Landing Stations in Taiwan As of Dec 2006, there are 8 international submarine cables connecting Taiwan, including APCN , APCN-2 , C2C , China-US CN , EAC , FLAG FEA , FNAL /RNAL and SMW3 , landing at Fangshan, Toucheng, Tanshui and Pali cable landing stations. Geophically, Taiwan locates in the circum-Pacific seismic belt, and the south and east coast of Taiwan are crowded with submarine cables, which makes the Taiwan coast a highly risk area in the submarine networks. Cables Cut in the 2006 Hengchun, Taiwan earthquake After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts Significant Impacts on Communications As results of the earthquake and multiple cable cuts, international communications over submarine networks were seriously disrupted, its impacts were immediately apparent and widely reported over the news media: Chunghwa Telecom, the largest operator in Taiwan, reported Internet outage of 100% to HK and South East Asia and 74% to Mainland China, though withouth impact to its northward traffic to Japan and the USA. PCCW, the largest operator in Hong Kong, reported more than 50% data capacity down. China Telecom and China Unicom, the top 2 Internet service providers in China, reported outage of more than 90% of traffic to the USA and Europe as most of their traffic going through Hong Kong and then northward to Japan and the USA. The MSN, Hotmail and Yahoo were completed disrupted. Singtel, KDDI etc. also reported seriously impact. The 2006 Taiwan Earthquake renderred on the telecommunications industry not just a disaster, to some extent, far more positive and significant impacts on the submarne networks and the industry: the importance of submarine networks to daily life and business worldwide was massively recognized. the whole industry are reviewing the safety, diversity and resiliency of submarine networks, and preparing corresponding measures. Latest Articles FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Japan Allocates ¥34.3 Billion for Subsea Cable Protection Under Larger ¥83.2 Billion FY2027 Package South Korea Conditionally Approves SK Broadband’s Spin-Off of Subsea Cable and Data Center Unit ‘SK Horizon’ FCC Grants Transfer of Control for Sparkle Acquisition by Italy’s MEF and Retelit Google Begins Laying Alisios Subsea Cable to Panama, Building Four-Cable Digital Hub in Colón Humboldt Subsea Cable Lands in Santo Domingo, Chile Southern Cross’ Tasman Express (SX-TX) Hits Contract in Force, Targets Q1 2029 RFS U.S. Commerce Department Moves to Vacate and Remand RETN Network Ban Pending Mitigation Review",
+        "discovered_url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+        "keyword": "cross_source",
+        "published_date": "2011-03-19",
+        "queue_id": "2597d3646fa694c244155bf78f8d0261",
+        "source": "Google News",
+        "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+        "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006"
+      },
+      "extracted": {
+        "accident_location": "Taiwan",
+        "accident_type": "Cut",
+        "affected_area": "Asia",
+        "cable_name": "SMW3",
+        "occurrence_date": "2006-12-26",
+        "occurrence_date_evidence": "On Tuesday December 26, 2006 at 12:25 UTC (20:25 local time ), a maganitude 7.0 earthquake struck off the southwest coast of Taiwan, approximately 22.8 km west southwest of Hengchun, Pingtung County, Taiwan ( the 2006 Hengchun/Taiwan earthquake ). Eight submarine cables were cut after the earthquake and its aftershocks, catastrophically disrupted Internet services in Asia, affecting many Asian countries.",
+        "original_text": "After the earthquake and its aftershocks, 8 submarine cable systems were cut, with 18 cable cuts: APCN , 2 cuts APCN-2 , 2 cuts C2C , 3 cuts China-US CN , 3 cuts EAC , 3 cuts FLAG FEA , 1 cut FNAL/RNAL , 2 cuts SMW3 , 2 cuts",
+        "original_text_zh": "地震及其余震发生后，8个海底电缆系统被切断，共有18处电缆切断：APCN，2处切断；APCN-2，2处切断；C2C，3处切断；China-US CN，3处切断；EAC，3处切断；FLAG FEA，1处切断；FNAL/RNAL，2处切断；SMW3，2处切断。",
+        "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+        "repair_date": null
+      }
+    },
+    "reason": "Earthquake and its aftershocks (2006 Hengchun/Taiwan earthquake)",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "SMW3",
+    "title": "Submarine Cables Cut after Taiwan Earthquake in Dec 2006",
+    "updated_at": "2026-12-27T06:02:25+00:00",
+    "url": "https://www.submarinenetworks.com/en/nv/news/cables-cut-after-taiwan-earthquake-2006",
+    "verification_status": "rule_verified"
+  },
+  {
     "TrustWorthy": "imported",
     "accident_location": "35 kilometres (22 mi) south of Karachi",
     "accident_type": "Cut",
