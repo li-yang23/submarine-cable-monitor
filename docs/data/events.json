@@ -25550,6 +25550,59 @@
     "verification_status": "Mentioned"
   },
   {
+    "TrustWorthy": "rule_verified",
+    "accident_location": "Not specified (cable connecting Shetland to mainland Scotland)",
+    "accident_type": "Cut",
+    "affected_area": "Shetland islands; mobile services, internet, some landlines, Sumburgh airport network/mobile links, cashpoints, and council landlines were affected.",
+    "cable_name": "",
+    "created_at": "2026-12-30T16:35:19+00:00",
+    "discovered_url": "https://www.theguardian.com/uk-news/2022/oct/21/telephone-and-internet-restored-in-shetland-after-cable-damage",
+    "event_uid": "evt_37d457a3edefd22e7e55",
+    "evidence_urls": [
+      "https://www.theguardian.com/uk-news/2022/oct/21/telephone-and-internet-restored-in-shetland-after-cable-damage"
+    ],
+    "normalized_cable_id": "",
+    "occurrence_date": "2022-10-20",
+    "original_text": "Telephone and internet services have been restored to Shetland after two subsea cables were damaged , leaving the islands nearly cut off from the outside world. Police Scotland declared a major incident on Thursday after the cable connecting Shetland to mainland Scotland was affected early that morning, leaving many islanders without mobile services, internet and in some cases landlines.",
+    "original_text_zh": "在两条海底电缆受损、使这些岛屿几乎与外界隔绝之后，设得兰的电话和互联网服务已经恢复。苏格兰警方周四宣布发生重大事件，此前连接设得兰与苏格兰大陆的电缆在当天清晨受到影响，导致许多岛民无法使用移动服务、互联网，部分情况下也无法使用固定电话。",
+    "published_date": "2022-10-21",
+    "raw_data": {
+      "article": {
+        "content": "Fair Isle which lies south of the Shetlands. Photograph: Murdo Macleod/The Guardian View image in fullscreen Fair Isle which lies south of the Shetlands. Photograph: Murdo Macleod/The Guardian This article is more than 4 years old Telephone and internet restored in Shetland after cable damage This article is more than 4 years old On Thursday cable connecting islands to mainland Scotland was affected leaving residents cut off Telephone and internet services have been restored to Shetland after two subsea cables were damaged , leaving the islands nearly cut off from the outside world. Police Scotland declared a major incident on Thursday after the cable connecting Shetland to mainland Scotland was affected early that morning, leaving many islanders without mobile services, internet and in some cases landlines. Engineers had already been waiting to repair another subsea cable to the mainland, running via the Faroe islands, which had been damaged last week. There were fears the connections might not be restored until Saturday. BT Group said its engineers had reinstated services with a temporary fix but were continuing to work “flat out” to fully repair the breaks, blamed by UK and Faroese officials on fishing vessels trawling or dredging for catch. “While both cable links are being repaired by subsea engineers, engineers were able to reconnect all services via a temporary solution on Thursday afternoon,” a spokesperson said. “Further testing and monitoring overnight has shown that broadband services have remained stable, and we will continue to monitor this. As a precaution, we have specialist teams in Shetland with satellite backup links should either of the subsea cables fail while they are being repaired.” Faeroese Telecom’s head of infrastructure, Páll Vesturbú, said the damage to the mainland link had affected fibres in the cable, but “they were not cut off”. “We have reason to believe that the cable was damaged by a fishing vessel,” he told the BBC. “There was also an incident last week, and we also believe that this was caused by a fishing vessel.” On Thursday, police had put on extra high visibility patrols across the islands and had urged residents to check on vulnerable or elderly neighbours and relatives, in case they needed help. The outage left Shetland Islands council without landline services. Cashpoints stopped working. Aircraft continued to operate from Sumburgh airport on Thursday but all network and mobile links at the airport had failed. Explore more on these topics Scotland BT news Share Reuse this content",
+        "discovered_url": "https://www.theguardian.com/uk-news/2022/oct/21/telephone-and-internet-restored-in-shetland-after-cable-damage",
+        "keyword": "cross_source",
+        "published_date": "2022-10-21",
+        "queue_id": "75d454071dbbd1cc8629497afd96e0e5",
+        "source": "Google News",
+        "title": "Telephone and internet restored in Shetland after cable damage",
+        "url": "https://www.theguardian.com/uk-news/2022/oct/21/telephone-and-internet-restored-in-shetland-after-cable-damage"
+      },
+      "extracted": {
+        "accident_location": "Not specified (cable connecting Shetland to mainland Scotland)",
+        "accident_type": "Cut",
+        "affected_area": "Shetland islands; mobile services, internet, some landlines, Sumburgh airport network/mobile links, cashpoints, and council landlines were affected.",
+        "cable_name": "",
+        "occurrence_date": "2022-10-20",
+        "occurrence_date_evidence": "Police Scotland declared a major incident on Thursday after the cable connecting Shetland to mainland Scotland was affected early that morning, leaving many islanders without mobile services, internet and in some cases landlines.",
+        "original_text": "Telephone and internet services have been restored to Shetland after two subsea cables were damaged , leaving the islands nearly cut off from the outside world. Police Scotland declared a major incident on Thursday after the cable connecting Shetland to mainland Scotland was affected early that morning, leaving many islanders without mobile services, internet and in some cases landlines.",
+        "original_text_zh": "在两条海底电缆受损、使这些岛屿几乎与外界隔绝之后，设得兰的电话和互联网服务已经恢复。苏格兰警方周四宣布发生重大事件，此前连接设得兰与苏格兰大陆的电缆在当天清晨受到影响，导致许多岛民无法使用移动服务、互联网，部分情况下也无法使用固定电话。",
+        "reason": "Alleged: UK and Faroese officials blamed the breaks on fishing vessels trawling or dredging for catch; Faroese Telecom said it had reason to believe the cable was damaged by a fishing vessel.",
+        "repair_date": null
+      }
+    },
+    "reason": "Alleged: UK and Faroese officials blamed the breaks on fishing vessels trawling or dredging for catch; Faroese Telecom said it had reason to believe the cable was damaged by a fishing vessel.",
+    "repair_date": null,
+    "source": "Google News",
+    "sources": [
+      "Google News"
+    ],
+    "submarine_name": "",
+    "title": "Telephone and internet restored in Shetland after cable damage",
+    "updated_at": "2026-12-30T16:35:19+00:00",
+    "url": "https://www.theguardian.com/uk-news/2022/oct/21/telephone-and-internet-restored-in-shetland-after-cable-damage",
+    "verification_status": "rule_verified"
+  },
+  {
     "TrustWorthy": "imported",
     "accident_location": "Madang",
     "accident_type": "Fluctuate",
